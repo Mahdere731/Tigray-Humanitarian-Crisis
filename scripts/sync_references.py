@@ -191,6 +191,33 @@ def ensure_section(lines: List[str], section_title: str) -> None:
     lines.extend([f"## {section_title}", ""])
 
 
+def load_ignore_list(path: Path) -> Set[str]:
+    """Normalized URLs or bare domains (one per line, '#' comments) the sync must never add."""
+    entries: Set[str] = set()
+    if not path.exists():
+        return entries
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if not line:
+            continue
+        if "://" in line:
+            record, _ = normalize_url(line)
+            if record is not None:
+                entries.add(record.normalized)
+        else:
+            entries.add(line.lower().removeprefix("www."))
+    return entries
+
+
+def is_ignored(record: UrlRecord, ignored: Set[str]) -> bool:
+    return record.normalized in ignored or record.domain in ignored
+
+
+def publisher_name(section_title: str) -> str:
+    name = section_title.strip().strip("*").strip()
+    return re.sub(r"\s*\([^)]*\)\s*$", "", name).strip()
+
+
 def friendly_title_from(record: UrlRecord, provided_title: Optional[str]) -> str:
     """Return a human-friendly title for the reference, preferring the provided title.
     Avoid returning the raw URL as the title to prevent the [url](url) duplication.
@@ -227,17 +254,21 @@ def insert_urls_into_section(lines: List[str], section_title: str, url_tuples: L
     insert_at = end
     while insert_at > 0 and lines[insert_at - 1].strip() == "":
         insert_at -= 1
-    if insert_at > 0 and lines[insert_at - 1].strip() == "---":
-        insert_at -= 1
 
+    # Match the library's entry format: "- ### [Publisher – _Title_](url)" then a "---" rule.
+    publisher = publisher_name(section_title)
     new_lines: List[str] = []
     for normalized_url, title in url_tuples:
         record, _ = normalize_url(normalized_url)
         if record is None:
             continue
         title_text = friendly_title_from(record, title)
-        new_lines.append(f"- [{title_text}]({record.normalized})")
-    lines[insert_at:insert_at] = new_lines + [""]
+        if section_title == "Needs Review":
+            entry = f"- ### [{title_text}]({record.normalized})"
+        else:
+            entry = f"- ### [{publisher} – _{title_text}_]({record.normalized})"
+        new_lines += ["", entry, "", "---"]
+    lines[insert_at:insert_at] = new_lines
 
 
 def sync_references(repo_root: Path, references_file: Path, report_path: Path, dry_run: bool = False) -> Dict[str, object]:
@@ -245,7 +276,7 @@ def sync_references(repo_root: Path, references_file: Path, report_path: Path, d
     library_lines = library_text.splitlines()
 
     domain_to_category, categories_with_urls = infer_domain_category_map(library_lines)
-    fallback_category = "Uncategorized"
+    fallback_category = "Needs Review"
 
     all_urls_total = 0
     malformed_urls: List[str] = []
@@ -255,8 +286,18 @@ def sync_references(repo_root: Path, references_file: Path, report_path: Path, d
 
     markdown_files = list(iter_markdown_files(repo_root))
 
-    existing_reference_urls: Set[str] = set()
     references_dir = references_file.parent.resolve()
+    ignored = load_ignore_list(references_dir / "sync-ignore.txt")
+
+    # Collect every URL already in the references directory FIRST, so a link is
+    # recognised as present no matter which markdown file is scanned first.
+    existing_reference_urls: Set[str] = set()
+    for md_file in markdown_files:
+        if references_dir in md_file.resolve().parents:
+            for raw_url, _ in extract_urls(md_file.read_text(encoding="utf-8", errors="ignore")):
+                record, err = normalize_url(raw_url)
+                if record is not None:
+                    existing_reference_urls.add(record.normalized)
 
     for md_file in markdown_files:
         text = md_file.read_text(encoding="utf-8", errors="ignore")
@@ -272,11 +313,11 @@ def sync_references(repo_root: Path, references_file: Path, report_path: Path, d
                 duplicate_hits += 1
                 continue
             seen_normalized.add(record.normalized)
+            if is_ignored(record, ignored):
+                continue
             # prefer the first non-empty title encountered for this normalized URL
             saved_title = provided_title if provided_title else None
             all_valid_records[record.normalized] = (record, saved_title)
-            if references_dir in md_file.resolve().parents:
-                existing_reference_urls.add(record.normalized)
 
     missing_keys = [key for key in sorted(all_valid_records.keys()) if key not in existing_reference_urls]
 
@@ -299,7 +340,7 @@ def sync_references(repo_root: Path, references_file: Path, report_path: Path, d
         # insert tuples of (normalized_url, title)
         insert_urls_into_section(library_lines, category, sorted(additions_by_category[category]))
 
-    updated_text = "\n".join(library_lines) + "\n"
+    updated_text = "\n".join(library_lines).rstrip("\n") + "\n"
     modified = updated_text != library_text
 
     if modified and not dry_run:
