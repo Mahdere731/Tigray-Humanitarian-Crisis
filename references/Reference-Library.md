@@ -69,15 +69,15 @@
 
 - ### [Ethiopia: Persecution of Tigrayans Unrelenting](https://hrw.org/news/2026/04/22/ethiopia-persecution-of-tigrayans-unrelenting)
 
-***
+---
 
 - ### [Human Rights Watch – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://hrw.org/news/2022/04/06/ethiopia-crimes-against-humanity-western-tigray-zone)
 
-***
+---
 
 - ### [Human Rights Watch – _Ethnic Cleansing Persists Under Tigray Truce_ (2023)](https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce)
 
-***
+---
 
 - ### [Ethiopia: Indiscriminate Airstrikes in Tigray]([https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray&ved=2ahUKEwj9ztGHzpSXAxWDLzQIHc6gHeMQxfQBKAB6BAgKEAE&usg=AOvVaw0gOSyj1tRQ0_TRG1lLzsYN](https://www.bbc.com/news/articles/cry8zwwq21pxo)
 
@@ -160,6 +160,7 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ## **United Nations Office for the Coordination of Humanitarian Affairs (OCHA)**
 
 - ### [Ethiopia](https://www.unocha.org/ethiopia)
+
   ***
 
 - [UNOCHA – Ethiopia Humanitarian Needs Overview (2024)](https://unocha.org/publications/report/ethiopia/ethiopia-humanitarian-needs-overview-2024-february-2024)
@@ -209,6 +210,7 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 - ### [Awakening from the Shadow of War: Our Aid Efforts in the Tigray Region in Ethiopia](https://reliefweb.int/report/ethiopia/awakening-shadow-war-our-aid-efforts-tigray-region-ethiopia)
   ***
 - ### [HC–AI Statement on the Killing of 23 Aid Workers in Tigray Region Since Start of Crisis](https://reliefweb.int/report/ethiopia/hc-ai-statement-killing-23-aid-workers-tigray-region-start-crisis)
+
   ***
 
 - [Relief Web - Statement on the killing of 23 aid workers in the Tigray region since the start of the crisis](https://reliefweb.int/report/ethiopia/hc-ai-statement-killing-23-aid-workers-tigray-region-start-crisis)
@@ -297,7 +299,6 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ## Amnesty International
 
-
 - ### [The Massacre in Axum](https://amnesty.org/en/documents/afr25/4569/2021/en)
 
   ***
@@ -307,9 +308,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
   ***
 
 - ### [Ethiopia: Troops and Militia Rape, Abduct Women and Girls in Tigray Conflict – New Report](https://amnesty.org/en/latest/news/2021/08/ethiopia-troops-and-militia-rape-abduct-women-and-girls-in-tigray-conflict-new-report)
+
   ***
 
--  ### [Amnesty International – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
+- ### [Amnesty International – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
 
 - ### [Amnesty International – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
 
@@ -397,6 +399,7 @@ This section contains geospatial resources, humanitarian mapping projects, confl
 ---
 
 - ### [UNOCHA – Ethiopia Humanitarian Needs Overview (2024)](https://www.unocha.org/publications/report/ethiopia/ethiopia-humanitarian-needs-overview-2024-february-2024)
+
   ***
 
 - [GEOGLAM Crop Monitor – Conflict and Food Insecurity Reports (2021–2022)](https://cropmonitor.org/conflict-reports)
@@ -551,6 +554,7 @@ This section contains geospatial resources, humanitarian mapping projects, confl
   ***
 
 - ### [Ethiopia’s Tigray Conflict: UN Warns of Worsening Humanitarian Crisis](https://bbc.com/news/world-africa-59288744)
+
   ***
 
 - [Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears](https://bbc.com/news/articles/c24me64n31qo)
@@ -803,9 +807,3 @@ Below are the previously uncategorized links from the repository, grouped first 
 - [MSF – Assessment of Internal Review into the Killing of Three MSF Staff in Tigray (2021)](https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray)
 - [SHIELDS](https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg)](https:/creativecommons.org/licenses/by-nc-nd/4.0)
 - [MSF – Assessment of Internal Review into the Killing of Three MSF Staff in Tigray (2021)](https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray)
-
-
-
-
-
-
