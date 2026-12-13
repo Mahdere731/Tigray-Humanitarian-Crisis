@@ -1,10 +1,13 @@
-# Python analysis dependencies
-pandas
-matplotlib
-numpy
-geopandas
-shapely
-pyproj
-fiona
-rasterio
-jupyter
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
