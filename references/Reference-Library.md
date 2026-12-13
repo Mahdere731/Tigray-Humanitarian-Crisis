@@ -38,8 +38,9 @@
 
 ## How to Use This Library
 
-- **Part 1: Browse by Source** lists every source once, grouped by the organization or outlet that published it, oldest first.
-- **Part 2: Browse by Event** groups the same sources by type of event, so each event can be read across multiple outlets. Each event is split by outlet, oldest first.
+- **Part 1: Browse by Source** lists every source once, grouped by the organization or outlet that published it.
+- **Part 2: Browse by Event** groups the same sources by type of event, so each event can be read across multiple outlets. Each event is split by outlet.
+- Within every outlet, entries run in chronological order by publication date, oldest first. Organization homepages, datasets, and pages without a publication date are listed last.
 - Organization homepages, datasets, and general explainers appear in Part 1 only.
 
 ---
@@ -60,7 +61,11 @@
 
 ---
 
-- ### [Amnesty International – _The Massacre in Axum_ (2021)](https://amnesty.org/en/documents/afr25/4569/2021/en)
+- ### [Amnesty International – _Ethiopia: The Massacre in Axum_ (2021)](https://www.amnesty.org/en/documents/afr25/3730/2021/en/)
+
+---
+
+- ### [Amnesty International – _Ethiopia: “I don’t know if they realized I was a person”: Rape and sexual violence in the conflict in Tigray, Ethiopia_ (2021)](https://amnesty.org/en/documents/afr25/4569/2021/en)
 
 ---
 
@@ -69,6 +74,18 @@
 ---
 
 - ### [Amnesty International – _Ethiopia: Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
+
+---
+
+- ### [Amnesty International – _Ethiopia: Tigray residents at renewed risk of human rights violations as violence returns to the region_ (2026)](https://www.amnesty.org/en/latest/news/2026/08/ethiopia-tigray-residents-at-renewed-risk/)
+
+---
+
+- ### [Amnesty International – _Ethiopia: African Union Must Convene Emergency Session on Ethiopia as New Conflict Expands_ (2026)](https://www.amnestyusa.org/press-releases/ethiopia-african-union-must-convene-emergency-session-on-ethiopia-as-new-conflict-expands/)
+
+---
+
+- ### [Amnesty International – _Ethiopia: Lethal Artillery Strikes on Civilian Neighborhoods in Tigray’s Alamata City Must Be Investigated as War Crimes_ (2026)](https://www.amnestyusa.org/press-releases/ethiopia-lethal-artillery-strikes-on-civilian-neighborhoods-in-tigrays-alamata-city-must-be-investigated-as-war-crimes/)
 
 ---
 
@@ -102,7 +119,23 @@
 
 ---
 
+- ### [Human Rights Watch – _Ethiopia: Tigray Authorities Forcibly Recruiting Civilians_ (2026)](https://www.hrw.org/news/2026/07/06/ethiopia-tigray-authorities-forcibly-recruiting-civilians)
+
+---
+
+- ### [Human Rights Watch – _Rising Tigray Tensions Test African Union_ (2026)](https://www.hrw.org/news/2026/09/09/rising-tigray-tensions-test-african-union)
+
+---
+
+- ### [Human Rights Watch – _Ethiopia: Renewed Tigray Fighting Shows Need to Protect Civilians_ (2026)](https://www.hrw.org/news/2026/09/24/ethiopia-renewed-tigray-fighting-shows-need-to-protect-civilians)
+
+---
+
 - ### [Human Rights Watch – _Ethiopia: Indiscriminate Airstrike in Tigray_ (2026)](https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray)
+
+---
+
+- ### [Human Rights Watch – _Ethiopia: Unlawful Shelling Kills Civilians in Southern Tigray_ (2026)](https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray)
 
 ---
 
@@ -124,6 +157,10 @@
 
 Omna Tigray is a global, nonpartisan nonprofit organization founded by international Tigrayan professionals in response to the war in Tigray
 
+- ### [Omna Tigray – _OMNA TIGRAY – MARCH 2026 QUARTERLY SITUATION REPORT_ (2026)](https://omnatigray.org/?p=16212)
+
+---
+
 - ### [Omna Tigray – _Omna Tigray_](https://omnatigray.org/)
 
 ---
@@ -139,6 +176,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [Médecins Sans Frontières – _MSF internal review finds three staff members were deliberately targeted and killed in Tigray, Ethiopia in 2021_ (2025)](https://www.doctorswithoutborders.org/latest/ethiopia-msf-releases-findings-internal-review-2021-tigray-killing-three-staff-members)
+
+---
+
+- ### [Médecins Sans Frontières – _Ethiopia: Hospitals see surge in war-wounded patients as fighting resumes_ (2026)](https://www.doctorswithoutborders.org/latest/ethiopia-hospitals-see-surge-war-wounded-patients-fighting-resumes)
 
 ---
 
@@ -172,11 +213,7 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ## **ReliefWeb**
 
-- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
-
----
-
-- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
+- ### [ReliefWeb – _Unsafe and Overcrowded: The Shelter Crisis Facing Displaced Families in Tigray (April 2025)_](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)
 
 ---
 
@@ -184,7 +221,11 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
-- ### [ReliefWeb – _Unsafe and Overcrowded: The Shelter Crisis Facing Displaced Families in Tigray (April 2025)_](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)
+- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
+
+---
+
+- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
 
 ---
 
@@ -268,7 +309,7 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
-- ### [Refugees International – _Ethiopian, Tigrayan Forces Must Pull Back from the Brink_](https://www.refugeesinternational.org/statements-and-news/ethiopian-tigrayan-forces-must-pull-back-from-the-brink/)
+- ### [Refugees International – _Ethiopian, Tigrayan Forces Must Pull Back from the Brink_ (2026)](https://www.refugeesinternational.org/statements-and-news/ethiopian-tigrayan-forces-must-pull-back-from-the-brink/)
 
 ---
 
@@ -282,9 +323,15 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+## **International Commission of Human Rights Experts on Ethiopia (ICHREE)**
+
+- ### [ICHREE – _Report of the International Commission of Human Rights Experts on Ethiopia_ (2023)](https://documents.un.org/doc/undoc/gen/g23/186/75/pdf/g2318675.pdf)
+
+---
+
 # Research, Data & Mapping
 
-Geospatial resources, conflict datasets, academic research, and independent analysis relevant to the Tigray humanitarian crisis.
+Geospatial resources, conflict datasets, academic research, government reports, and independent analysis relevant to the Tigray humanitarian crisis.
 
 ## **ACLED (Armed Conflict Location & Event Data Project)**
 
@@ -352,15 +399,41 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
-## **World Peace Foundation**
+## **London School of Hygiene & Tropical Medicine**
 
-- ### [World Peace Foundation – _In Memoriam: Seyoum Mesfin, Ethiopian Peacemaker and Patriot_ (2021)](https://worldpeacefoundation.org/blog/in-memoriam-seyoum-mesfin-ethiopian-peacemaker-and-patriot)
+- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_](https://researchonline.lshtm.ac.uk/4676134)
 
 ---
 
 ## **Martin Plaut**
 
+- ### [Martin Plaut – _New estimate of the Tigray death toll_ (2022)](https://martinplaut.com/2022/10/19/new-estimate-of-the-tigray-death-toll)
+
+---
+
 - ### [Martin Plaut – _Shererina, West Tigray: The Test That Proved Ethiopia's Prosperity Party Narrative Wrong_ (2026)](https://martinplaut.com/2026/08/10/shererina-west-tigray-the-test-that-proved-ethiopias-prosperity-party-narrative-wrong)
+
+---
+
+## **Peace Agreements Database (PA-X)**
+
+- ### [PA-X – _Agreement for Lasting Peace through a Permanent Cessation of Hostilities between the Government of the Federal Democratic Republic of Ethiopia and the Tigray People’s Liberation Front (TPLF)_ (2022)](https://www.peaceagreements.org/view/2443/)
+
+---
+
+## **UK Home Office**
+
+- ### [UK Home Office – _Country bulletin, Ethiopia: security situation in Tigray, October 2026 (accessible)_ (2026)](https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible)
+
+---
+
+- ### [UK Home Office – _Country bulletin, Ethiopia: humanitarian situation in Tigray (accessible)_ (2026)](https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-humanitarian-situation-in-tigray-accessible)
+
+---
+
+## **World Peace Foundation**
+
+- ### [World Peace Foundation – _In Memoriam: Seyoum Mesfin, Ethiopian Peacemaker and Patriot_ (2021)](https://worldpeacefoundation.org/blog/in-memoriam-seyoum-mesfin-ethiopian-peacemaker-and-patriot)
 
 ---
 
@@ -375,6 +448,12 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ## **The Africa Report**
 
 - ### [The Africa Report – _Ethiopia: ‘Mekelle takeover proves Abiy has little control in Tigray’_ (2021)](https://theafricareport.com/104783/ethiopia-mekele-takeover-proves-abiy-has-little-control-in-tigray)
+
+---
+
+## **Africanews**
+
+- ### [Africanews – _Drone strike wounds 13 in Tigray capital as fears of renewed war grow_ (2026)](https://africanews.com/2026/08/21/drone-strike-wounds-13-in-tigray-capital-as-fears-of-renewed-war-grow)
 
 ---
 
@@ -404,7 +483,75 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
+- ### [Al Jazeera – _UN: Warring sides committing atrocities in Ethiopia’s Tigray_ (2022)](https://www.aljazeera.com/news/2022/9/19/un-warring-sides-committing-atrocities-in-ethiopias-tigray)
+
+---
+
+- ### [Al Jazeera – _Ethiopia: Government, Tigrayan forces agree to end two-year war_ (2022)](https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au)
+
+---
+
+- ### [Al Jazeera – _Hunger, death, devastation: No respite in Tigray a year after US aid cuts_ (2026)](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts)
+
+---
+
+- ### [Al Jazeera – _Drone strikes in Ethiopia’s Tigray kill one amid fears of renewed conflict_ (2026)](https://www.aljazeera.com/news/2026/1/31/drone-strikes-in-ethiopias-tigray-kill-one-amid-fears-of-renewed-conflict)
+
+---
+
+- ### [Al Jazeera – _Fighting breaks out in western Tigray as Ethiopia and TPLF trade blame_ (2026)](https://www.aljazeera.com/news/2026/8/1/fighting-breaks-out-in-western-tigray-as-ethiopia-and-tplf-trade-blame)
+
+---
+
+- ### [Al Jazeera – _When atrocities return: The cost of failed accountability in Tigray_ (2026)](https://www.aljazeera.com/news/2026/8/6/when-atrocities-return-the-cost-of-failed-accountability-in-tigray)
+
+---
+
+- ### [Al Jazeera – _Fighting widens across Ethiopia as Tigray clashes escalate_ (2026)](https://www.aljazeera.com/news/2026/9/24/fighting-widens-across-ethiopia-as-tigray-clashes-escalate)
+
+---
+
+- ### [Al Jazeera – _Young men flee Tigray amid fears of forced recruitment_ (2026)](https://www.aljazeera.com/news/2026/9/25/young-men-flee-tigray-amid-fears-of-forced-recruitment)
+
+---
+
+- ### [Al Jazeera – _Fighting in Ethiopia intensifies: What’s the latest?_ (2026)](https://aljazeera.com/news/2026/9/29/fighting-in-ethiopia-intensifies-whats-the-latest)
+
+---
+
+- ### [Al Jazeera – _Ethiopian gov’t forces advance in Tigray as rebels retreat: What to know_ (2026)](https://www.aljazeera.com/news/2026/10/3/ethiopian-govt-forces-advance-in-tigray-as-rebels-retreat-what-to-know)
+
+---
+
+- ### [Al Jazeera – _Ethiopia’s forces retake Mekelle amid renewed Tigray fighting_ (2026)](https://aljazeera.com/news/2026/10/5/ethiopias-forces-retake-mekelle-amid-renewed-tigray-fighting)
+
+---
+
+- ### [Al Jazeera – _Ethiopian forces enter strategic Tigray town of Adwa, witnesses say_ (2026)](https://www.aljazeera.com/news/2026/10/12/ethiopian-troops-capture-adwa-without-a-fight-witnesses-say)
+
+---
+
+- ### [Al Jazeera – _Violence in northern Ethiopia pushing health system towards collapse: WHO_ (2026)](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who)
+
+---
+
+- ### [Al Jazeera – _Tigray displaced families fear renewed war as hopes of returning home fade_ (2026)](https://aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade)
+
+---
+
+- ### [Al Jazeera – _Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray_ (2026)](https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray)
+
+---
+
 ## **AP**
+
+- ### [AP – _Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war_ (2026)](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
+
+---
+
+- ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
+
+---
 
 - ### [AP – _Eritrea, Ethiopia Massacres Reported in Kenya_](https://apnews.com/article/eritrea-ethiopia-massacres-kenya-a5c50540f673f7527d1f7cae9aa3c0da)
 
@@ -516,11 +663,15 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ## **The Guardian**
 
+- ### [The Guardian – _Diplomats Back Claims Eritrean Troops Have Joined Ethiopia Conflict_ (2020)](https://theguardian.com/world/2020/dec/08/diplomats-back-claims-eritrean-troops-have-joined-ethiopia-conflict)
+
+---
+
 - ### [The Guardian – _‘Slaughtered Like Chickens’: Eritrea Heavily Involved in Tigray Conflict, Say Eyewitnesses_ (2020)](https://theguardian.com/global-development/2020/dec/21/slaughtered-like-chickens-eritrea-heavily-involved-in-tigray-conflict-say-eyewitnesses)
 
 ---
 
-- ### [The Guardian – _Diplomats Back Claims Eritrean Troops Have Joined Ethiopia Conflict_ (2020)](https://theguardian.com/world/2020/dec/08/diplomats-back-claims-eritrean-troops-have-joined-ethiopia-conflict)
+- ### [The Guardian – _Hundreds Died in Axum Massacre During Tigray War, Says Amnesty_ (2021)](https://theguardian.com/world/2021/feb/26/hundreds-died-in-axum-massacre-during-tigray-war-says-amnesty)
 
 ---
 
@@ -532,15 +683,11 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
-- ### [The Guardian – _Hundreds Died in Axum Massacre During Tigray War, Says Amnesty_ (2021)](https://theguardian.com/world/2021/feb/26/hundreds-died-in-axum-massacre-during-tigray-war-says-amnesty)
+- ### [The Guardian – _Video of Armed Men Burning Man Alive in Western Ethiopia Sparks Outrage_ (2022)](https://theguardian.com/world/2022/mar/15/video-of-armed-men-burning-man-alive-in-western-ethiopia-sparks-outrage)
 
 ---
 
 - ### [The Guardian – _Ethiopia: Tigray rebels agree ‘cessation of hostilities’ after government truce_ (2022)](https://www.theguardian.com/world/2022/mar/25/ethiopia-tigray-rebels-agree-cessation-of-hostilities-after-government-truce)
-
----
-
-- ### [The Guardian – _Video of Armed Men Burning Man Alive in Western Ethiopia Sparks Outrage_ (2022)](https://theguardian.com/world/2022/mar/15/video-of-armed-men-burning-man-alive-in-western-ethiopia-sparks-outrage)
 
 ---
 
@@ -551,6 +698,10 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ## **The New Humanitarian**
 
 - ### [The New Humanitarian – _Ethiopian forces and backers committed genocide in Tigray, report finds_ (2024)](https://www.thenewhumanitarian.org/news/2024/06/04/ethiopian-forces-and-backers-committed-genocide-tigray)
+
+---
+
+- ### [The New Humanitarian – _Tigray faces a double catastrophe: War and worsening hunger_ (2026)](https://www.thenewhumanitarian.org/analysis/2026/10/08/tigray-faces-double-catastrophe-war-and-worsening-hunger)
 
 ---
 
@@ -566,11 +717,23 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ## **Reuters**
 
-- ### [Reuters – _Death toll from Tigray air strike at over 50, health official says_ (2021)](https://reuters.com/world/africa/death-toll-tigray-air-strike-over-50-health-official-says-2021-06-24)
+- ### [https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
+
+---
+
+- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
+
+---
+
+- ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
 
 ---
 
 - ### [https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
+
+---
+
+- ### [Reuters – _Death toll from Tigray air strike at over 50, health official says_ (2021)](https://reuters.com/world/africa/death-toll-tigray-air-strike-over-50-health-official-says-2021-06-24)
 
 ---
 
@@ -582,18 +745,6 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
-- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
-
----
-
-- ### [https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
-
----
-
-- ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
-
----
-
 ## **The Telegraph**
 
 - ### [The Telegraph – _‘Should Have Finished Him’: Survivors Say Ethiopian Army Implicated in Brutal Attack_ (2021)](https://telegraph.co.uk/news/2021/02/19/should-have-finished-survivors-ethiopian-army-implicated-brutal)
@@ -601,6 +752,24 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ---
 
 - ### [The Telegraph – _Ethiopia Vows to Investigate ‘Extremely Savage’ Act After Footage Emerges_](https://telegraph.co.uk/global-health/terror-and-security/ethiopia-vows-investigate-extremely-savage-act-footage-shows)
+
+---
+
+## **UN News**
+
+- ### [UN News – _Ethiopia: Civilians again mired in intractable and deadly war, Human Rights Council hears_ (2022)](https://news.un.org/en/story/2022/09/1127481)
+
+---
+
+- ### [UN News – _Ethiopia: Victims ‘left in limbo’ as rights probe mandate ends_ (2023)](https://news.un.org/en/story/2023/10/1142297)
+
+---
+
+- ### [UN News – _Ethiopia: Türk fears new crisis in Tigray amid renewed fighting_ (2026)](https://news.un.org/en/story/2026/02/1166930)
+
+---
+
+- ### [UN News – _UN voices grave concern as fighting spreads across northern Ethiopia_ (2026)](https://news.un.org/en/story/2026/09/1168450)
 
 ---
 
@@ -644,7 +813,7 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
-- ### [Amnesty International – _The Massacre in Axum_ (2021)](https://amnesty.org/en/documents/afr25/4569/2021/en)
+- ### [Amnesty International – _Ethiopia: The Massacre in Axum_ (2021)](https://www.amnesty.org/en/documents/afr25/3730/2021/en/)
 
 ---
 
@@ -706,6 +875,18 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
+## **London School of Hygiene & Tropical Medicine**
+
+- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_](https://researchonline.lshtm.ac.uk/4676134)
+
+---
+
+## **Martin Plaut**
+
+- ### [Martin Plaut – _New estimate of the Tigray death toll_ (2022)](https://martinplaut.com/2022/10/19/new-estimate-of-the-tigray-death-toll)
+
+---
+
 ## **The Telegraph**
 
 - ### [The Telegraph – _‘Should Have Finished Him’: Survivors Say Ethiopian Army Implicated in Brutal Attack_ (2021)](https://telegraph.co.uk/news/2021/02/19/should-have-finished-survivors-ethiopian-army-implicated-brutal)
@@ -718,9 +899,29 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 # Airstrikes & Drone Strikes
 
+## **Africanews**
+
+- ### [Africanews – _Drone strike wounds 13 in Tigray capital as fears of renewed war grow_ (2026)](https://africanews.com/2026/08/21/drone-strike-wounds-13-in-tigray-capital-as-fears-of-renewed-war-grow)
+
+---
+
 ## **Al Jazeera**
 
 - ### [Al Jazeera – _Airstrike Kills Dozens in Ethiopia’s Tigray Region, Say Witnesses_ (2021)](https://aljazeera.com/news/2021/6/23/airstrike-kills-dozens-in-ethiopias-tigray-region-say-witnesses)
+
+---
+
+- ### [Al Jazeera – _Drone strikes in Ethiopia’s Tigray kill one amid fears of renewed conflict_ (2026)](https://www.aljazeera.com/news/2026/1/31/drone-strikes-in-ethiopias-tigray-kill-one-amid-fears-of-renewed-conflict)
+
+---
+
+- ### [Al Jazeera – _Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray_ (2026)](https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray)
+
+---
+
+## **Amnesty International**
+
+- ### [Amnesty International – _Ethiopia: Lethal Artillery Strikes on Civilian Neighborhoods in Tigray’s Alamata City Must Be Investigated as War Crimes_ (2026)](https://www.amnestyusa.org/press-releases/ethiopia-lethal-artillery-strikes-on-civilian-neighborhoods-in-tigrays-alamata-city-must-be-investigated-as-war-crimes/)
 
 ---
 
@@ -750,13 +951,17 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
-## **Reuters**
-
-- ### [Reuters – _Death toll from Tigray air strike at over 50, health official says_ (2021)](https://reuters.com/world/africa/death-toll-tigray-air-strike-over-50-health-official-says-2021-06-24)
+- ### [Human Rights Watch – _Ethiopia: Unlawful Shelling Kills Civilians in Southern Tigray_ (2026)](https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray)
 
 ---
 
+## **Reuters**
+
 - ### [https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
+
+---
+
+- ### [Reuters – _Death toll from Tigray air strike at over 50, health official says_ (2021)](https://reuters.com/world/africa/death-toll-tigray-air-strike-over-50-health-official-says-2021-06-24)
 
 ---
 
@@ -773,6 +978,10 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 # Sexual & Reproductive Violence
 
 ## **Amnesty International**
+
+- ### [Amnesty International – _Ethiopia: “I don’t know if they realized I was a person”: Rape and sexual violence in the conflict in Tigray, Ethiopia_ (2021)](https://amnesty.org/en/documents/afr25/4569/2021/en)
+
+---
 
 - ### [Amnesty International – _Ethiopia: Troops and Militia Rape, Abduct Women and Girls in Tigray Conflict – New Report_ (2021)](https://amnesty.org/en/latest/news/2021/08/ethiopia-troops-and-militia-rape-abduct-women-and-girls-in-tigray-conflict-new-report)
 
@@ -828,6 +1037,12 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 # Detentions, Disappearances & Persecution
 
+## **Al Jazeera**
+
+- ### [Al Jazeera – _Young men flee Tigray amid fears of forced recruitment_ (2026)](https://www.aljazeera.com/news/2026/9/25/young-men-flee-tigray-amid-fears-of-forced-recruitment)
+
+---
+
 ## **CNN**
 
 - ### [https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl](https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl)
@@ -844,6 +1059,10 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
+- ### [Human Rights Watch – _Ethiopia: Tigray Authorities Forcibly Recruiting Civilians_ (2026)](https://www.hrw.org/news/2026/07/06/ethiopia-tigray-authorities-forcibly-recruiting-civilians)
+
+---
+
 ## **Reuters**
 
 - ### [https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
@@ -855,6 +1074,16 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ## **Addis Standard**
 
 - ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2023)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
+
+---
+
+## **Al Jazeera**
+
+- ### [Al Jazeera – _Hunger, death, devastation: No respite in Tigray a year after US aid cuts_ (2026)](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts)
+
+---
+
+- ### [Al Jazeera – _Violence in northern Ethiopia pushing health system towards collapse: WHO_ (2026)](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who)
 
 ---
 
@@ -900,6 +1129,22 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
+- ### [Médecins Sans Frontières – _Ethiopia: Hospitals see surge in war-wounded patients as fighting resumes_ (2026)](https://www.doctorswithoutborders.org/latest/ethiopia-hospitals-see-surge-war-wounded-patients-fighting-resumes)
+
+---
+
+## **The New Humanitarian**
+
+- ### [The New Humanitarian – _Tigray faces a double catastrophe: War and worsening hunger_ (2026)](https://www.thenewhumanitarian.org/analysis/2026/10/08/tigray-faces-double-catastrophe-war-and-worsening-hunger)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _OMNA TIGRAY – MARCH 2026 QUARTERLY SITUATION REPORT_ (2026)](https://omnatigray.org/?p=16212)
+
+---
+
 ## **Refugees International**
 
 - ### [Refugees International – _Scars of War and Deprivation: An Urgent Call to Reverse Tigray’s Humanitarian Crisis_ (2024)](https://www.refugeesinternational.org/reports-briefs/scars-of-war-and-deprivation-an-urgent-call-to-reverse-tigrays-humanitarian-crisis/)
@@ -908,11 +1153,11 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ## **ReliefWeb**
 
-- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
+- ### [ReliefWeb – _Ethiopia situation update (25 June 2025)_](https://reliefweb.int/report/ethiopia/ethiopia-situation-update-25-june-2025)
 
 ---
 
-- ### [ReliefWeb – _Ethiopia situation update (25 June 2025)_](https://reliefweb.int/report/ethiopia/ethiopia-situation-update-25-june-2025)
+- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
 
 ---
 
@@ -921,6 +1166,12 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ---
 
 - ### [ReliefWeb – _Awakening from the Shadow of War: Our Aid Efforts in the Tigray Region in Ethiopia_](https://reliefweb.int/report/ethiopia/awakening-shadow-war-our-aid-efforts-tigray-region-ethiopia)
+
+---
+
+## **UK Home Office**
+
+- ### [UK Home Office – _Country bulletin, Ethiopia: humanitarian situation in Tigray (accessible)_ (2026)](https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-humanitarian-situation-in-tigray-accessible)
 
 ---
 
@@ -943,6 +1194,12 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ---
 
 # Displacement & Refugees
+
+## **Al Jazeera**
+
+- ### [Al Jazeera – _Tigray displaced families fear renewed war as hopes of returning home fade_ (2026)](https://aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade)
+
+---
 
 ## **International Organization for Migration (IOM)**
 
@@ -1008,9 +1265,25 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 # Genocide Findings, Accountability & Justice
 
+## **Al Jazeera**
+
+- ### [Al Jazeera – _UN: Warring sides committing atrocities in Ethiopia’s Tigray_ (2022)](https://www.aljazeera.com/news/2022/9/19/un-warring-sides-committing-atrocities-in-ethiopias-tigray)
+
+---
+
+- ### [Al Jazeera – _When atrocities return: The cost of failed accountability in Tigray_ (2026)](https://www.aljazeera.com/news/2026/8/6/when-atrocities-return-the-cost-of-failed-accountability-in-tigray)
+
+---
+
 ## **The Guardian**
 
 - ### [The Guardian – _Ethiopia Must Deliver Justice for Tigray Atrocities, Say Rights Groups_ (2024)](https://theguardian.com/global-development/2024/nov/07/ethiopia-justice-tigray-atrocities-crimes-violence)
+
+---
+
+## **International Commission of Human Rights Experts on Ethiopia (ICHREE)**
+
+- ### [ICHREE – _Report of the International Commission of Human Rights Experts on Ethiopia_ (2023)](https://documents.un.org/doc/undoc/gen/g23/186/75/pdf/g2318675.pdf)
 
 ---
 
@@ -1023,6 +1296,16 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ## **OHCHR–EHRC**
 
 - ### [OHCHR–EHRC – _Report of the Ethiopian Human Rights Commission (EHRC)/Office of the United Nations High Commissioner for Human Rights (OHCHR) Joint Investigation into Alleged Violations of International Human Rights_ (2021)](https://www.ohchr.org/sites/default/files/2021-11/OHCHR-EHRC-Tigray-Report.pdf)
+
+---
+
+## **UN News**
+
+- ### [UN News – _Ethiopia: Civilians again mired in intractable and deadly war, Human Rights Council hears_ (2022)](https://news.un.org/en/story/2022/09/1127481)
+
+---
+
+- ### [UN News – _Ethiopia: Victims ‘left in limbo’ as rights probe mandate ends_ (2023)](https://news.un.org/en/story/2023/10/1142297)
 
 ---
 
@@ -1041,6 +1324,54 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ---
 
 - ### [Al Jazeera – _Eritrea Confirms Its Troops Are Fighting in Ethiopia’s Tigray_ (2021)](https://aljazeera.com/news/2021/4/17/eritrea-confirms-its-troops-are-fighting-ethiopias-tigray)
+
+---
+
+- ### [Al Jazeera – _Ethiopia: Government, Tigrayan forces agree to end two-year war_ (2022)](https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au)
+
+---
+
+- ### [Al Jazeera – _Fighting breaks out in western Tigray as Ethiopia and TPLF trade blame_ (2026)](https://www.aljazeera.com/news/2026/8/1/fighting-breaks-out-in-western-tigray-as-ethiopia-and-tplf-trade-blame)
+
+---
+
+- ### [Al Jazeera – _Fighting widens across Ethiopia as Tigray clashes escalate_ (2026)](https://www.aljazeera.com/news/2026/9/24/fighting-widens-across-ethiopia-as-tigray-clashes-escalate)
+
+---
+
+- ### [Al Jazeera – _Fighting in Ethiopia intensifies: What’s the latest?_ (2026)](https://aljazeera.com/news/2026/9/29/fighting-in-ethiopia-intensifies-whats-the-latest)
+
+---
+
+- ### [Al Jazeera – _Ethiopian gov’t forces advance in Tigray as rebels retreat: What to know_ (2026)](https://www.aljazeera.com/news/2026/10/3/ethiopian-govt-forces-advance-in-tigray-as-rebels-retreat-what-to-know)
+
+---
+
+- ### [Al Jazeera – _Ethiopia’s forces retake Mekelle amid renewed Tigray fighting_ (2026)](https://aljazeera.com/news/2026/10/5/ethiopias-forces-retake-mekelle-amid-renewed-tigray-fighting)
+
+---
+
+- ### [Al Jazeera – _Ethiopian forces enter strategic Tigray town of Adwa, witnesses say_ (2026)](https://www.aljazeera.com/news/2026/10/12/ethiopian-troops-capture-adwa-without-a-fight-witnesses-say)
+
+---
+
+## **Amnesty International**
+
+- ### [Amnesty International – _Ethiopia: Tigray residents at renewed risk of human rights violations as violence returns to the region_ (2026)](https://www.amnesty.org/en/latest/news/2026/08/ethiopia-tigray-residents-at-renewed-risk/)
+
+---
+
+- ### [Amnesty International – _Ethiopia: African Union Must Convene Emergency Session on Ethiopia as New Conflict Expands_ (2026)](https://www.amnestyusa.org/press-releases/ethiopia-african-union-must-convene-emergency-session-on-ethiopia-as-new-conflict-expands/)
+
+---
+
+## **AP**
+
+- ### [AP – _Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war_ (2026)](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
+
+---
+
+- ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
 
 ---
 
@@ -1076,11 +1407,11 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ## **The Guardian**
 
-- ### [The Guardian – _‘Slaughtered Like Chickens’: Eritrea Heavily Involved in Tigray Conflict, Say Eyewitnesses_ (2020)](https://theguardian.com/global-development/2020/dec/21/slaughtered-like-chickens-eritrea-heavily-involved-in-tigray-conflict-say-eyewitnesses)
+- ### [The Guardian – _Diplomats Back Claims Eritrean Troops Have Joined Ethiopia Conflict_ (2020)](https://theguardian.com/world/2020/dec/08/diplomats-back-claims-eritrean-troops-have-joined-ethiopia-conflict)
 
 ---
 
-- ### [The Guardian – _Diplomats Back Claims Eritrean Troops Have Joined Ethiopia Conflict_ (2020)](https://theguardian.com/world/2020/dec/08/diplomats-back-claims-eritrean-troops-have-joined-ethiopia-conflict)
+- ### [The Guardian – _‘Slaughtered Like Chickens’: Eritrea Heavily Involved in Tigray Conflict, Say Eyewitnesses_ (2020)](https://theguardian.com/global-development/2020/dec/21/slaughtered-like-chickens-eritrea-heavily-involved-in-tigray-conflict-say-eyewitnesses)
 
 ---
 
@@ -1089,6 +1420,16 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ---
 
 - ### [The Guardian – _Ethiopia: Tigray rebels agree ‘cessation of hostilities’ after government truce_ (2022)](https://www.theguardian.com/world/2022/mar/25/ethiopia-tigray-rebels-agree-cessation-of-hostilities-after-government-truce)
+
+---
+
+## **Human Rights Watch**
+
+- ### [Human Rights Watch – _Rising Tigray Tensions Test African Union_ (2026)](https://www.hrw.org/news/2026/09/09/rising-tigray-tensions-test-african-union)
+
+---
+
+- ### [Human Rights Watch – _Ethiopia: Renewed Tigray Fighting Shows Need to Protect Civilians_ (2026)](https://www.hrw.org/news/2026/09/24/ethiopia-renewed-tigray-fighting-shows-need-to-protect-civilians)
 
 ---
 
@@ -1108,9 +1449,15 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ---
 
+## **Peace Agreements Database (PA-X)**
+
+- ### [PA-X – _Agreement for Lasting Peace through a Permanent Cessation of Hostilities between the Government of the Federal Democratic Republic of Ethiopia and the Tigray People’s Liberation Front (TPLF)_ (2022)](https://www.peaceagreements.org/view/2443/)
+
+---
+
 ## **Refugees International**
 
-- ### [Refugees International – _Ethiopian, Tigrayan Forces Must Pull Back from the Brink_](https://www.refugeesinternational.org/statements-and-news/ethiopian-tigrayan-forces-must-pull-back-from-the-brink/)
+- ### [Refugees International – _Ethiopian, Tigrayan Forces Must Pull Back from the Brink_ (2026)](https://www.refugeesinternational.org/statements-and-news/ethiopian-tigrayan-forces-must-pull-back-from-the-brink/)
 
 ---
 
@@ -1122,15 +1469,31 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 ## **Reuters**
 
-- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
-
----
-
 - ### [https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
 
 ---
 
+- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
+
+---
+
 - ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
+
+---
+
+## **UK Home Office**
+
+- ### [UK Home Office – _Country bulletin, Ethiopia: security situation in Tigray, October 2026 (accessible)_ (2026)](https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-security-situation-in-tigray-october-2026-accessible)
+
+---
+
+## **UN News**
+
+- ### [UN News – _Ethiopia: Türk fears new crisis in Tigray amid renewed fighting_ (2026)](https://news.un.org/en/story/2026/02/1166930)
+
+---
+
+- ### [UN News – _UN voices grave concern as fighting spreads across northern Ethiopia_ (2026)](https://news.un.org/en/story/2026/09/1168450)
 
 ---
 
