@@ -1,13 +1,14 @@
 {
-  "generated_at_utc": "2026-12-13T20:53:21.874013+00:00",
+  "generated_at_utc": "2026-12-13T21:08:08.725484+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
   "total_references_found": 126,
-  "already_present": 109,
-  "added": 17,
-  "skipped_duplicates": 65,
-  "uncategorized_unknown": 3,
+  "already_present": 126,
+  "added": 0,
+  "skipped_duplicates": 70,
+  "uncategorized_unknown": 0,
   "malformed_urls": [
+    "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg",
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
   ],
   "scanned_markdown_files": [
@@ -16,42 +17,6 @@
     "reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {
-    "**Addis Standard**": [
-      "https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care"
-    ],
-    "**Amnesty International**": [
-      "https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone"
-    ],
-    "**Frontiers in Public Health**": [
-      "https://doi.org/10.3389/fpubh.2024.1271028"
-    ],
-    "**GEOGLAM Crop Monitor**": [
-      "https://cropmonitor.org/conflict-reports"
-    ],
-    "**Human Rights Watch**": [
-      "https://hrw.org/news/2022/04/06/ethiopia-crimes-against-humanity-western-tigray-zone",
-      "https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce"
-    ],
-    "**Humanitarian Data Exchange (HDX)**": [
-      "https://data.humdata.org/group/eth",
-      "https://data.humdata.org/search?q=access+constraints+ethiopia",
-      "https://data.humdata.org/search?q=ethiopia+idp",
-      "https://data.humdata.org/search?q=functional+markets+ethiopia",
-      "https://data.humdata.org/search?q=health+facilities+ethiopia",
-      "https://data.humdata.org/search?q=medical+need+ethiopia"
-    ],
-    "**ReliefWeb**": [
-      "https://reliefweb.int/report/ethiopia/hc-ai-statement-killing-23-aid-workers-tigray-region-start-crisis"
-    ],
-    "**United Nations Office for the Coordination of Humanitarian Affairs (OCHA)**": [
-      "https://unocha.org/publications/report/ethiopia/ethiopia-humanitarian-needs-overview-2024-february-2024"
-    ],
-    "Uncategorized": [
-      "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg)](https:/creativecommons.org/licenses/by-nc-nd/4.0",
-      "https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray",
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11026641"
-    ]
-  },
+  "added_by_category": {},
   "modified_references_file": true
 }
