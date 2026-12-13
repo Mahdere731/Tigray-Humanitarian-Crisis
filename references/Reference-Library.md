@@ -445,6 +445,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Addis Standard – _News: New ‘Tigray Peace and Change’ council formed in Addis Abeba; Getachew Reda says body will enter Mekele “shortly”_ (2026)](https://addisstandard.com/new-tigray-peace-and-change-council-formed-in-addis-abeba-getachew-reda-says-body-will-enter-mekelle-shortly/)
+
+---
+
 ## **The Africa Report**
 
 - ### [The Africa Report – _Ethiopia: ‘Mekelle takeover proves Abiy has little control in Tigray’_ (2021)](https://theafricareport.com/104783/ethiopia-mekele-takeover-proves-abiy-has-little-control-in-tigray)
@@ -483,6 +487,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Fighting resumes in Ethiopia despite truce – Tigray forces_ (2022)](https://www.aljazeera.com/news/2022/8/24/fighting-resumes-in-ethiopia-despite-truce-tigray-forces)
+
+---
+
 - ### [Al Jazeera – _UN: Warring sides committing atrocities in Ethiopia’s Tigray_ (2022)](https://www.aljazeera.com/news/2022/9/19/un-warring-sides-committing-atrocities-in-ethiopias-tigray)
 
 ---
@@ -496,6 +504,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Al Jazeera – _Drone strikes in Ethiopia’s Tigray kill one amid fears of renewed conflict_ (2026)](https://www.aljazeera.com/news/2026/1/31/drone-strikes-in-ethiopias-tigray-kill-one-amid-fears-of-renewed-conflict)
+
+---
+
+- ### [Al Jazeera – _Fears of ‘slow, certain death’ stalk Tigray amid rumblings of renewed war_ (2026)](https://aljazeera.com/features/2026/2/18/fears-of-slow-certain-death-stalk-tigray-amid-rumblings-of-renewed-war)
 
 ---
 
@@ -544,6 +556,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 ## **AP**
+
+- ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
+
+---
 
 - ### [AP – _Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war_ (2026)](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
 
@@ -645,6 +661,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Euronews**
+
+- ### [Euronews – _Tigray forces say Ethiopian airstrike kills 56 civilians_ (2022)](https://www.euronews.com/2022/01/08/tigray-forces-say-ethiopian-airstrike-kills-56-civilians)
+
+---
+
 ## **Financial Times**
 
 - ### [Financial Times – _Ethiopia ‘will be digging up mass graves for a decade’: inside Tigray’s dirty war_](https://www.ft.com/content/23021d09-5dac-4ff5-b2a9-6b040ffdc6db)
@@ -652,6 +674,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 ## **France 24**
+
+- ### [France 24 – _Ethiopia: video of Tigray massacre lifts lid on 'war without photos'_ (2021)](https://observers.france24.com/en/africa/20210312-ethiopia-tigray-video-massacre-war-mai-harmaz-investigation)
+
+---
 
 - ### [France 24 – _Dozens killed in air strike on market in Ethiopia's Tigray region_ (2021)](https://france24.com/en/africa/20210623-dozens-killed-after-air-strike-on-market-in-ethiopia-s-tigray-region)
 
@@ -691,7 +717,17 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [The Guardian – _Fighting in northern Ethiopia shatters months-long truce_ (2022)](https://www.theguardian.com/world/2022/aug/24/fighting-in-northern-ethiopia-shatters-months-long-truce-tigray)
+
+---
+
 - ### [The Guardian – _Ethiopia Must Deliver Justice for Tigray Atrocities, Say Rights Groups_ (2024)](https://theguardian.com/global-development/2024/nov/07/ethiopia-justice-tigray-atrocities-crimes-violence)
+
+---
+
+## **Los Angeles Times**
+
+- ### [Los Angeles Times – _In an out-of-sight war, a massacre comes to light_ (2021)](https://www.latimes.com/world-nation/story/2021-03-19/ethiopia-tigray-war-massacre-bora)
 
 ---
 
@@ -729,7 +765,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
+- ### [Reuters – _Witness: air strike kills dozens in Ethiopia's Tigray region_ (2021)](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
 
 ---
 
@@ -738,6 +774,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24](https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24)
+
+---
+
+- ### [Reuters – _Airstrikes against Tigrayan forces intensify in Ethiopia's Amhara region -TPLF spokesman_ (2021)](https://www.reuters.com/world/africa/airstrikes-against-tigrayan-forces-intensify-ethiopias-amhara-region-tplf-2021-10-08/)
+
+---
+
+- ### [Reuters – _Government Forces Seize Capital of Ethiopia's Tigray Region From Rebels_ (2026)](https://www.usnews.com/news/world/articles/2026-10-04/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels)
 
 ---
 
@@ -775,7 +819,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Washington Post**
 
-- ### [https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes](https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes)
+- ### [Washington Post – _Airstrike hit a crowded market in Ethiopia’s Tigray region, officials say_ (2021)](https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes)
 
 ---
 
@@ -819,6 +863,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **AP**
 
+- ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
+
+---
+
 - ### [AP – _Eritrea, Ethiopia Massacres Reported in Kenya_](https://apnews.com/article/eritrea-ethiopia-massacres-kenya-a5c50540f673f7527d1f7cae9aa3c0da)
 
 ---
@@ -855,6 +903,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **France 24**
+
+- ### [France 24 – _Ethiopia: video of Tigray massacre lifts lid on 'war without photos'_ (2021)](https://observers.france24.com/en/africa/20210312-ethiopia-tigray-video-massacre-war-mai-harmaz-investigation)
+
+---
+
 ## **The Guardian**
 
 - ### [The Guardian – _Hundreds Died in Axum Massacre During Tigray War, Says Amnesty_ (2021)](https://theguardian.com/world/2021/feb/26/hundreds-died-in-axum-massacre-during-tigray-war-says-amnesty)
@@ -878,6 +932,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **London School of Hygiene & Tropical Medicine**
 
 - ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_](https://researchonline.lshtm.ac.uk/4676134)
+
+---
+
+## **Los Angeles Times**
+
+- ### [Los Angeles Times – _In an out-of-sight war, a massacre comes to light_ (2021)](https://www.latimes.com/world-nation/story/2021-03-19/ethiopia-tigray-war-massacre-bora)
 
 ---
 
@@ -935,6 +995,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Euronews**
+
+- ### [Euronews – _Tigray forces say Ethiopian airstrike kills 56 civilians_ (2022)](https://www.euronews.com/2022/01/08/tigray-forces-say-ethiopian-airstrike-kills-56-civilians)
+
+---
+
 ## **France 24**
 
 - ### [France 24 – _Dozens killed in air strike on market in Ethiopia's Tigray region_ (2021)](https://france24.com/en/africa/20210623-dozens-killed-after-air-strike-on-market-in-ethiopia-s-tigray-region)
@@ -957,7 +1023,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Reuters**
 
-- ### [https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
+- ### [Reuters – _Witness: air strike kills dozens in Ethiopia's Tigray region_ (2021)](https://reuters.com/world/africa/witness-airstrike-kills-dozens-ethiopias-tigray-region-2021-06-23)
 
 ---
 
@@ -969,9 +1035,13 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Reuters – _Airstrikes against Tigrayan forces intensify in Ethiopia's Amhara region -TPLF spokesman_ (2021)](https://www.reuters.com/world/africa/airstrikes-against-tigrayan-forces-intensify-ethiopias-amhara-region-tplf-2021-10-08/)
+
+---
+
 ## **Washington Post**
 
-- ### [https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes](https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes)
+- ### [Washington Post – _Airstrike hit a crowded market in Ethiopia’s Tigray region, officials say_ (2021)](https://washingtonpost.com/world/2021/06/23/ethiopia-tigray-airstrikes)
 
 ---
 
@@ -1311,6 +1381,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 # Political & Military Developments
 
+## **Addis Standard**
+
+- ### [Addis Standard – _News: New ‘Tigray Peace and Change’ council formed in Addis Abeba; Getachew Reda says body will enter Mekele “shortly”_ (2026)](https://addisstandard.com/new-tigray-peace-and-change-council-formed-in-addis-abeba-getachew-reda-says-body-will-enter-mekelle-shortly/)
+
+---
+
 ## **The Africa Report**
 
 - ### [The Africa Report – _Ethiopia: ‘Mekelle takeover proves Abiy has little control in Tigray’_ (2021)](https://theafricareport.com/104783/ethiopia-mekele-takeover-proves-abiy-has-little-control-in-tigray)
@@ -1327,7 +1403,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Fighting resumes in Ethiopia despite truce – Tigray forces_ (2022)](https://www.aljazeera.com/news/2022/8/24/fighting-resumes-in-ethiopia-despite-truce-tigray-forces)
+
+---
+
 - ### [Al Jazeera – _Ethiopia: Government, Tigrayan forces agree to end two-year war_ (2022)](https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au)
+
+---
+
+- ### [Al Jazeera – _Fears of ‘slow, certain death’ stalk Tigray amid rumblings of renewed war_ (2026)](https://aljazeera.com/features/2026/2/18/fears-of-slow-certain-death-stalk-tigray-amid-rumblings-of-renewed-war)
 
 ---
 
@@ -1423,6 +1507,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [The Guardian – _Fighting in northern Ethiopia shatters months-long truce_ (2022)](https://www.theguardian.com/world/2022/aug/24/fighting-in-northern-ethiopia-shatters-months-long-truce-tigray)
+
+---
+
 ## **Human Rights Watch**
 
 - ### [Human Rights Watch – _Rising Tigray Tensions Test African Union_ (2026)](https://www.hrw.org/news/2026/09/09/rising-tigray-tensions-test-african-union)
@@ -1478,6 +1566,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
+
+---
+
+- ### [Reuters – _Government Forces Seize Capital of Ethiopia's Tigray Region From Rebels_ (2026)](https://www.usnews.com/news/world/articles/2026-10-04/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels)
 
 ---
 
