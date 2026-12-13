@@ -221,11 +221,11 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
-- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
+- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_ (2026)](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
 
 ---
 
-- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
+- ### [ReliefWeb – _Who's counting?: Tigray's hidden mortality data crisis_](https://reliefweb.int/report/ethiopia/whos-counting-tigrays-hidden-mortality-data-crisis)
 
 ---
 
@@ -273,15 +273,15 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ## **United Nations High Commissioner for Refugees (UNHCR)**
 
+- ### [UNHCR – _Briefing Notes: UNHCR reaches destroyed camps in northern Tigray_ (2021)](https://www.unhcr.org/us/news/briefing-notes/unhcr-reaches-destroyed-camps-northern-tigray)
+
+---
+
 - ### [UNHCR – _EMERGENCY APPEAL: Ethiopia Tigray emergency_](https://www.unhcr.org/africa/emergencies/ethiopia-tigray-emergency)
 
 ---
 
 - ### [UNHCR – _Ethiopia's Tigray Refugee Crisis Explained_](https://www.unrefugees.org/news/ethiopias-tigray-refugee-crisis-explained/)
-
----
-
-- ### [UNHCR – _Briefing Notes: UNHCR reaches destroyed camps in northern Tigray_](https://www.unhcr.org/us/news/briefing-notes/unhcr-reaches-destroyed-camps-northern-tigray)
 
 ---
 
@@ -401,7 +401,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **London School of Hygiene & Tropical Medicine**
 
-- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_](https://researchonline.lshtm.ac.uk/4676134)
+- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://researchonline.lshtm.ac.uk/4676134)
 
 ---
 
@@ -565,6 +565,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **AP**
 
+- ### [AP – _Witnesses Recall Massacre in Axum, Ethiopia_ (2021)](https://apnews.com/article/witnesses-recall-massacre-axum-ethiopia-fa1b531fea069aed6768409bd1d20bfa)
+
+---
+
 - ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
 
 ---
@@ -581,17 +585,13 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [AP – _Witnesses Recall Massacre in Axum, Ethiopia_](https://apnews.com/article/witnesses-recall-massacre-axum-ethiopia-fa1b531fea069aed6768409bd1d20bfa)
-
----
-
 ## **BBC**
 
-- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_](https://www.bbc.com/news/articles/c24m8ge0qnpo)
+- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
 
 ---
 
-- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_](https://www.bbc.com/news/articles/c24m8ge0qnpo)
 
 ---
 
@@ -643,23 +643,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl](https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl)
+- ### [CNN – _Ethiopia appears to be detaining people based on ethnicity, human rights commission warns_ (2021)](https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl)
 
 ---
 
 ## **Daily Mail**
 
-- ### [Daily Mail – _Horrifying Video Shows Tigray Men Shot in Massacre by Ethiopian Troops_](https://dailymail.com/news/article-9430671/Horrifying-video-shows-Tigray-men-shot-massacre-carried-Ethiopian-troops.html)
+- ### [Daily Mail – _Horrifying Video Shows Tigray Men Shot in Massacre by Ethiopian Troops_ (2021)](https://dailymail.com/news/article-9430671/Horrifying-video-shows-Tigray-men-shot-massacre-carried-Ethiopian-troops.html)
 
 ---
 
 ## **Deutsche Welle (DW)**
 
-- ### [Deutsche Welle – _Ethiopia: Who is Tigray's leader Debretsion Gebremichael?_](https://www.dw.com/en/ethiopia-who-is-tigrays-leader-debretsion-gebremichael/a-55744873)
+- ### [Deutsche Welle – _Ethiopian Forces Burned Tigrayan Man Alive, Says EHRC Rights Body_ (2022)](https://dw.com/en/ethiopian-forces-burned-tigrayan-man-alive-says-ehrc-rights-body/a-61112671)
 
 ---
 
-- ### [Deutsche Welle – _Ethiopian Forces Burned Tigrayan Man Alive, Says EHRC Rights Body_](https://dw.com/en/ethiopian-forces-burned-tigrayan-man-alive-says-ehrc-rights-body/a-61112671)
+- ### [Deutsche Welle – _Ethiopia: Who is Tigray's leader Debretsion Gebremichael?_](https://www.dw.com/en/ethiopia-who-is-tigrays-leader-debretsion-gebremichael/a-55744873)
 
 ---
 
@@ -677,7 +677,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Financial Times**
 
-- ### [Financial Times – _Ethiopia ‘will be digging up mass graves for a decade’: inside Tigray’s dirty war_](https://www.ft.com/content/23021d09-5dac-4ff5-b2a9-6b040ffdc6db)
+- ### [Financial Times – _Ethiopia ‘will be digging up mass graves for a decade’: inside Tigray’s dirty war_ (2021)](https://www.ft.com/content/23021d09-5dac-4ff5-b2a9-6b040ffdc6db)
 
 ---
 
@@ -761,15 +761,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Reuters**
 
-- ### [https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
+- ### [Reuters – _Ethiopia's Tigray holds regional election in defiance of federal government_ (2020)](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
 
 ---
 
-- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
+- ### [Reuters – _Ethiopia sends army into Tigray region, heavy fighting reported_ (2020)](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
 
 ---
 
-- ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
+- ### [Reuters – _Exclusive: U.S. thinks Eritrea has joined Ethiopian war, diplomats say_ (2020)](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
 
 ---
 
@@ -781,7 +781,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24](https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24)
+- ### [Reuters – _Ethiopia's military spokesman says only combatants hit in air strike in Tigray region_ (2021)](https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24)
 
 ---
 
@@ -789,11 +789,11 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [Reuters – _Government Forces Seize Capital of Ethiopia's Tigray Region From Rebels_ (2026)](https://www.usnews.com/news/world/articles/2026-10-04/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels)
+- ### [Reuters – _In Ethiopia's civil war, thousands of jailed Tigrayans endured squalor and disease_ (2022)](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
 
 ---
 
-- ### [https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
+- ### [Reuters – _Government Forces Seize Capital of Ethiopia's Tigray Region From Rebels_ (2026)](https://www.usnews.com/news/world/articles/2026-10-04/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels)
 
 ---
 
@@ -803,7 +803,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [The Telegraph – _Ethiopia Vows to Investigate ‘Extremely Savage’ Act After Footage Emerges_](https://telegraph.co.uk/global-health/terror-and-security/ethiopia-vows-investigate-extremely-savage-act-footage-shows)
+- ### [The Telegraph – _Ethiopia Vows to Investigate ‘Extremely Savage’ Act After Footage Emerges_ (2022)](https://telegraph.co.uk/global-health/terror-and-security/ethiopia-vows-investigate-extremely-savage-act-footage-shows)
 
 ---
 
@@ -871,15 +871,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **AP**
 
+- ### [AP – _Witnesses Recall Massacre in Axum, Ethiopia_ (2021)](https://apnews.com/article/witnesses-recall-massacre-axum-ethiopia-fa1b531fea069aed6768409bd1d20bfa)
+
+---
+
 - ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
 
 ---
 
 - ### [AP – _Eritrea, Ethiopia Massacres Reported in Kenya_](https://apnews.com/article/eritrea-ethiopia-massacres-kenya-a5c50540f673f7527d1f7cae9aa3c0da)
-
----
-
-- ### [AP – _Witnesses Recall Massacre in Axum, Ethiopia_](https://apnews.com/article/witnesses-recall-massacre-axum-ethiopia-fa1b531fea069aed6768409bd1d20bfa)
 
 ---
 
@@ -895,19 +895,19 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Daily Mail**
 
-- ### [Daily Mail – _Horrifying Video Shows Tigray Men Shot in Massacre by Ethiopian Troops_](https://dailymail.com/news/article-9430671/Horrifying-video-shows-Tigray-men-shot-massacre-carried-Ethiopian-troops.html)
+- ### [Daily Mail – _Horrifying Video Shows Tigray Men Shot in Massacre by Ethiopian Troops_ (2021)](https://dailymail.com/news/article-9430671/Horrifying-video-shows-Tigray-men-shot-massacre-carried-Ethiopian-troops.html)
 
 ---
 
 ## **Deutsche Welle (DW)**
 
-- ### [Deutsche Welle – _Ethiopian Forces Burned Tigrayan Man Alive, Says EHRC Rights Body_](https://dw.com/en/ethiopian-forces-burned-tigrayan-man-alive-says-ehrc-rights-body/a-61112671)
+- ### [Deutsche Welle – _Ethiopian Forces Burned Tigrayan Man Alive, Says EHRC Rights Body_ (2022)](https://dw.com/en/ethiopian-forces-burned-tigrayan-man-alive-says-ehrc-rights-body/a-61112671)
 
 ---
 
 ## **Financial Times**
 
-- ### [Financial Times – _Ethiopia ‘will be digging up mass graves for a decade’: inside Tigray’s dirty war_](https://www.ft.com/content/23021d09-5dac-4ff5-b2a9-6b040ffdc6db)
+- ### [Financial Times – _Ethiopia ‘will be digging up mass graves for a decade’: inside Tigray’s dirty war_ (2021)](https://www.ft.com/content/23021d09-5dac-4ff5-b2a9-6b040ffdc6db)
 
 ---
 
@@ -939,7 +939,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **London School of Hygiene & Tropical Medicine**
 
-- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_](https://researchonline.lshtm.ac.uk/4676134)
+- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://researchonline.lshtm.ac.uk/4676134)
 
 ---
 
@@ -961,7 +961,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [The Telegraph – _Ethiopia Vows to Investigate ‘Extremely Savage’ Act After Footage Emerges_](https://telegraph.co.uk/global-health/terror-and-security/ethiopia-vows-investigate-extremely-savage-act-footage-shows)
+- ### [The Telegraph – _Ethiopia Vows to Investigate ‘Extremely Savage’ Act After Footage Emerges_ (2022)](https://telegraph.co.uk/global-health/terror-and-security/ethiopia-vows-investigate-extremely-savage-act-footage-shows)
 
 ---
 
@@ -1039,7 +1039,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24](https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24)
+- ### [Reuters – _Ethiopia's military spokesman says only combatants hit in air strike in Tigray region_ (2021)](https://reuters.com/world/africa/ethiopias-military-spokesman-says-only-combatants-hit-air-strike-tigray-region-2021-06-24)
 
 ---
 
@@ -1123,7 +1123,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **CNN**
 
-- ### [https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl](https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl)
+- ### [CNN – _Ethiopia appears to be detaining people based on ethnicity, human rights commission warns_ (2021)](https://cnn.com/2021/11/08/africa/ethiopia-detentions-ethnicity-rights-commission-intl)
 
 ---
 
@@ -1143,7 +1143,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Reuters**
 
-- ### [https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
+- ### [Reuters – _In Ethiopia's civil war, thousands of jailed Tigrayans endured squalor and disease_ (2022)](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
 
 ---
 
@@ -1311,15 +1311,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **United Nations High Commissioner for Refugees (UNHCR)**
 
+- ### [UNHCR – _Briefing Notes: UNHCR reaches destroyed camps in northern Tigray_ (2021)](https://www.unhcr.org/us/news/briefing-notes/unhcr-reaches-destroyed-camps-northern-tigray)
+
+---
+
 - ### [UNHCR – _EMERGENCY APPEAL: Ethiopia Tigray emergency_](https://www.unhcr.org/africa/emergencies/ethiopia-tigray-emergency)
 
 ---
 
 - ### [UNHCR – _Ethiopia's Tigray Refugee Crisis Explained_](https://www.unrefugees.org/news/ethiopias-tigray-refugee-crisis-explained/)
-
----
-
-- ### [UNHCR – _Briefing Notes: UNHCR reaches destroyed camps in northern Tigray_](https://www.unhcr.org/us/news/briefing-notes/unhcr-reaches-destroyed-camps-northern-tigray)
 
 ---
 
@@ -1337,7 +1337,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **ReliefWeb**
 
-- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
+- ### [ReliefWeb – _Deafening silence: no accountability for the killing of three MSF staff in Tigray_ (2026)](https://reliefweb.int/report/ethiopia/deafening-silence-no-accountability-killing-three-msf-staff-tigray)
 
 ---
 
@@ -1487,7 +1487,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BBC**
 
-- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
 
 ---
 
@@ -1583,15 +1583,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Reuters**
 
-- ### [https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
+- ### [Reuters – _Ethiopia's Tigray holds regional election in defiance of federal government_ (2020)](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
 
 ---
 
-- ### [https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
+- ### [Reuters – _Ethiopia sends army into Tigray region, heavy fighting reported_ (2020)](https://reuters.com/world/ethiopia-sends-army-into-tigray-region-heavy-fighting-reported-2020-11-04)
 
 ---
 
-- ### [https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
+- ### [Reuters – _Exclusive: U.S. thinks Eritrea has joined Ethiopian war, diplomats say_ (2020)](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
 
 ---
 
