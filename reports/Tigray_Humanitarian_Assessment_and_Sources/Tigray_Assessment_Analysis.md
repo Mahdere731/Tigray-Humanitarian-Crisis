@@ -109,3 +109,8 @@ The synthesis displayed in this project is the analyst's interpretation understo
 ### Limitations and Ethical Considerations
 
 Statements addressing data gaps, access constraints, and ethical visualization choices reflect the analyst’s methodical judgment and understanding of compliance to standard practices in conflict-zone and humanitarian geographical analysis. As these considerations are procedural and ethical in nature, no direct external citations were presented.
+
+---
+### AI Disclosure
+
+AI tools were used for language refinement, structural guidance, writing feedback, and guidance on Python code structure and debugging. Source selection, compilation of zone-level values, interpretation, and conclusions were the analyst's own.
