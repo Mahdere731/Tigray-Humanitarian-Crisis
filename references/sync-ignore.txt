@@ -1,0 +1,12 @@
+# Links the Sync References workflow must never add to Reference-Library.md.
+# One full URL or bare domain per line. Lines starting with # are comments.
+
+# Repository license badge (not a source)
+img.shields.io
+creativecommons.org
+
+# Same MSF press release as the doctorswithoutborders.org entry already in the library
+https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray
+
+# Same Gufue et al. (2024) study as the doi.org entry under Frontiers in Public Health
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11026641
