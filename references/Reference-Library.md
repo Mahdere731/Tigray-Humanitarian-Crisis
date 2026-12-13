@@ -70,8 +70,6 @@
 
 - ### [Amnesty International – _Ethiopia: Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
 
-- [Amnesty International – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone)
-
 ---
 
 ## **Human Rights Watch**
@@ -105,9 +103,6 @@
 ---
 
 - ### [Human Rights Watch – _Ethiopia: Indiscriminate Airstrike in Tigray_ (2026)](https://www.hrw.org/news/2026/09/25/ethiopia-indiscriminate-airstrike-in-tigray)
-
-- [Human Rights Watch – _Crimes Against Humanity in Western Tigray Zone_ (2022)](https://hrw.org/news/2022/04/06/ethiopia-crimes-against-humanity-western-tigray-zone)
-- [Human Rights Watch – _Ethnic Cleansing Persists Under Tigray Truce_ (2023)](https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce)
 
 ---
 
@@ -173,8 +168,6 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 - ### [OCHA – _Ethiopia_](https://www.unocha.org/ethiopia)
 
-- [UNOCHA – Ethiopia Humanitarian Needs Overview (2024)](https://unocha.org/publications/report/ethiopia/ethiopia-humanitarian-needs-overview-2024-february-2024)
-
 ---
 
 ## **ReliefWeb**
@@ -208,8 +201,6 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [ReliefWeb – _HC–AI Statement on the Killing of 23 Aid Workers in Tigray Region Since Start of Crisis_](https://reliefweb.int/report/ethiopia/hc-ai-statement-killing-23-aid-workers-tigray-region-start-crisis)
-
-- [Relief Web - Statement on the killing of 23 aid workers in the Tigray region since the start of the crisis](https://reliefweb.int/report/ethiopia/hc-ai-statement-killing-23-aid-workers-tigray-region-start-crisis)
 
 ---
 
@@ -325,13 +316,6 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 - ### [Humanitarian Data Exchange – _Access Severity and Regional Access Constraint datasets (OCHA / REACH)_](https://data.humdata.org/search?q=access+constraints+ethiopia)
 
-- [Humanitarian Data Exchange (HDX) – Ethiopia Internal Displacement datasets (IOM / DTM)](https://data.humdata.org/group/eth)
-- [HDX – Access Severity and Regional Access Constraint datasets (OCHA / REACH)](https://data.humdata.org/search?q=access+constraints+ethiopia)
-- [HDX – Ethiopia IDP Subnational (zone-level) datasets](https://data.humdata.org/search?q=ethiopia+idp)
-- [HDX – Functional Markets and Market Functionality datasets (Ethiopia)](https://data.humdata.org/search?q=functional+markets+ethiopia)
-- [HDX – Health Facilities Operational Status datasets (Ethiopia / Tigray)](https://data.humdata.org/search?q=health+facilities+ethiopia)
-- [HDX – Medical Need and Humanitarian Needs Overview datasets](https://data.humdata.org/search?q=medical+need+ethiopia)
-
 ---
 
 ## **GEOGLAM Crop Monitor**
@@ -354,15 +338,11 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 
 - ### [GEOGLAM Crop Monitor – _Reporting on nutrition impacts and food insecurity-related health outcomes_](https://www.cropmonitor.org/conflict-reports)
 
-- [GEOGLAM Crop Monitor – Conflict and Food Insecurity Reports (2021–2022)](https://cropmonitor.org/conflict-reports)
-
 ---
 
 ## **Frontiers in Public Health**
 
 - ### [Frontiers in Public Health – _Damage to the public health system caused by war-related looting or vandalism in the Tigray region of Northern Ethiopia_ (2024)](https://doi.org/10.3389/fpubh.2024.1271028)
-
-- [Gufue et al. (2024) – Academic study analyzing conflict-related damage to the public health system in Tigray](https://doi.org/10.3389/fpubh.2024.1271028)
 
 ---
 
@@ -389,8 +369,6 @@ Geospatial resources, conflict datasets, academic research, and independent anal
 ## **Addis Standard**
 
 - ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2023)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
-
-- [Addis Standard (2023). Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care.](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
 
 ---
 
@@ -1186,8 +1164,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian crisis in Tigray.
-
-## Uncategorized
-- [SHIELDS](https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg)](https:/creativecommons.org/licenses/by-nc-nd/4.0)
-- [MSF – Assessment of Internal Review into the Killing of Three MSF Staff in Tigray (2021)](https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray)
-- [UNICEF & Tigray Regional Health Bureau – Health Facility Damage Assessments (2021–2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11026641)
