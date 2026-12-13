@@ -1164,3 +1164,17 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian crisis in Tigray.
+
+## Needs Review
+
+- ### [SHIELDS](https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg)](https:/creativecommons.org/licenses/by-nc-nd/4.0)
+
+---
+
+- ### [MSF – Assessment of Internal Review into the Killing of Three MSF Staff in Tigray (2021)](https://msf.org/msf-releases-findings-internal-review-2021-killing-staff-tigray)
+
+---
+
+- ### [UNICEF & Tigray Regional Health Bureau – Health Facility Damage Assessments (2021–2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11026641)
+
+---
