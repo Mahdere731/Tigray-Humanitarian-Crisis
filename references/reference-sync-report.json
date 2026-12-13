@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-13T22:10:18.648985+00:00",
+  "generated_at_utc": "2026-12-13T22:11:53.831075+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
-  "total_references_found": 171,
-  "already_present": 170,
-  "added": 1,
-  "skipped_duplicates": 65,
+  "total_references_found": 172,
+  "already_present": 172,
+  "added": 0,
+  "skipped_duplicates": 66,
   "uncategorized_unknown": 0,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
@@ -16,10 +16,6 @@
     "reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {
-    "**Addis Standard**": [
-      "https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis"
-    ]
-  },
-  "modified_references_file": true
+  "added_by_category": {},
+  "modified_references_file": false
 }
