@@ -293,7 +293,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 - ### [Scars of War and Renewed Risks for Women in Tigray](https://www.refugeesinternational.org/events-and-testimony/scars-of-war-and-renewed-risks-for-women-in-tigray/)
 
-  ***
+---
+
+## Amnesty International
+
 
 - ### [The Massacre in Axum](https://amnesty.org/en/documents/afr25/4569/2021/en)
 
