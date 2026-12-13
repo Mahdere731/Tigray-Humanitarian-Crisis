@@ -86,7 +86,8 @@ maps/
     ├── Tigray_IDP_Distribution.png
     └── Tigray_Medical_Needs.png
 scripts/
-└── sync_references.py
+├── sync_references.py
+└── tigray_analysis.py
 ```
 
 ## Automated Reference Sync
@@ -234,6 +235,12 @@ This project demonstrates how geographical analysis can be utilized to explore h
 - Python (pandas, matplotlib)
 - QGIS
 - GitHub for version control and public documentation
+
+---
+
+## AI Disclosure
+
+AI tools assisted with writing refinement, repository organization, Python code structure, and guidance on navigating QGIS. Source selection, data compilation, all QGIS mapping and spatial analysis, interpretation, and conclusions are the analyst's own. Zone-level figures are drawn from the cited humanitarian sources; the 0–100 indices are derived by the analyst from those figures for comparison between zones.
 
 ---
 
