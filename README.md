@@ -47,20 +47,36 @@ Included below is a full written assessment analyzing humanitarian conditions in
 
 **A curated collection of reports, investigations, humanitarian updates, government publications, academic research, and international news resources documenting the humanitarian crisis in the Tigray Region.**
 
+The library can be browsed two ways:
+
+- **Browse by Source:** every source listed once under its outlet or organization (e.g. Human Rights Watch, MSF, Reuters, BBC), ordered by publication date.
+- **Browse by Event:** the same sources grouped by war crime or situation (massacres, airstrikes, sexual violence, ethnic cleansing in Western Tigray, famine and aid access, displacement, accountability, and more), then by outlet.
+
 - ### [Reference Library of the Tigray Crisis](./references/Reference-Library.md)
   ***
 
-### Repository Structure
+---
+
+## Repository Structure
 
 ```text
 README.md
+LICENSE
+requirements.txt
+.github/workflows/
+├── link-checker.yml
+├── prettier.yml
+└── sync-references.yml
 references/
 ├── Reference-Library.md
+├── reference-sync-report.json
+└── sync-ignore.txt
 timeline/
 └── Tigray Conflict Timeline.md
 reports/
 └── Tigray_Humanitarian_Assessment_and_Sources/
     ├── Analysis_of_Humanitarian_Crisis.pdf
+    ├── Tigray - Updated Post-Project Analysis.pdf
     └── Tigray_Assessment_Analysis.md
 maps/
 └── exported_maps/
@@ -87,10 +103,11 @@ The repository includes a deterministic Python sync utility that scans in-repo M
 1. Scans all `.md` and `.markdown` files in the repository.
 2. Extracts URLs from Markdown and plain-text links.
 3. Normalizes URLs for deduplication (lowercased host, strips tracking query params, trims trailing slashes, removes fragments).
-4. Compares extracted URLs to URLs already present under `references/`.
-5. Adds only missing URLs to the inferred category in `references/Reference-Library.md`.
-6. If no deterministic category is available, appends entries to `## Uncategorized`.
-7. Writes a JSON report with totals for found, already present, added, duplicates skipped, and uncategorized links.
+4. Compares extracted URLs to every URL already in `references/`, so a link already in the library is never added twice.
+5. Skips anything listed in `references/sync-ignore.txt` (badges, license links, and known duplicates).
+6. Adds only missing URLs to the inferred section of `references/Reference-Library.md`, in the library's `Publisher – _Headline_` format.
+7. If no section can be determined, adds the entry under `# Needs Review` for manual placement.
+8. Writes a JSON report with totals for found, already present, added, duplicates skipped, and links needing review.
 
 ### Category determination
 
@@ -113,18 +130,19 @@ python scripts/sync_references.py --dry-run
 - Never deletes existing reference files.
 - Only appends missing references.
 - Malformed/unsupported URLs are skipped and listed in the JSON report.
+- To stop a specific link from being re-added, add its URL (or domain) on its own line in `references/sync-ignore.txt`.
 
 ---
 
 ## Hitsats IDP Center Crisis
 
-Information is sourced through reported humanitarian conditions in Tigray, including the current dire situation at the Hitsats internally displaced persons (IDP) & refugee center. From May 2025 at least 333 displaced people have died from lack of medical care & starvation. Local media reported that more than 1,700 IDPs at Hitsats are in critical condition amid severe hunger, malnutrition and a lack of medical care, with many elderly people, women, and children collapsing due to extreme food shortages and limited access to health services. Officials further stated that at least dozens of deaths have been linked to these conditions as humanitarian assistance remains insufficient and access continues to be constrained.
+Information is sourced through reported humanitarian conditions in Tigray, including the dire situation at the Hitsats internally displaced persons (IDP) center in Northwestern Tigray, which shelters people expelled from Western Tigray during the war. In December 2025, Addis Standard, citing local media, reported that more than 1,700 IDPs at Hitsats were in critical condition amid severe hunger, malnutrition and a lack of medical care, with elderly people, women, and children especially affected. By March 2026, camp officials told Addis Standard that at least 333 displaced people had died at Hitsats since May 2025 from hunger and lack of medicine, as humanitarian assistance remained insufficient and access continued to be constrained.
 
 These circumstances illustrate the severe humanitarian impacts of conflict-related access constraints and infrastructure breakdown which tell us these cases aren't isolated circumstances. They provide an important background for interpreting the geographical patterns of displacement, food insecurity, and medical need presented in this analysis.
 
-### [Addis Standard (2023). Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care.](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care/)
+### [Addis Standard (22 December 2025). Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care.](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care/)
 
----
+### [Addis Standard (19 March 2026). More than 330 IDPs Reported Dead in Hitsats, 125 in Adwa as Coordinators Warn of Worsening Humanitarian Crisis.](https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis/)
 
 ---
 
