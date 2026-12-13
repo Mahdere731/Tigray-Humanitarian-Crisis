@@ -441,15 +441,19 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Addis Standard**
 
-- ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2023)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
+- ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2025)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
+
+---
+
+- ### [Addis Standard – _More than 330 IDPs Reported Dead in Hitsats, 125 in Adwa as Coordinators Warn of Worsening Humanitarian Crisis_ (2026)](https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis/)
+
+---
+
+- ### [Addis Standard – _More than 1,300 IDPs Died of Hunger in Tigray Camps, Official Says_ (2026)](https://addisstandard.com/more-than-1300-idps-died-of-hunger-in-tigray-camps-official-says/)
 
 ---
 
 - ### [Addis Standard – _News: New ‘Tigray Peace and Change’ council formed in Addis Abeba; Getachew Reda says body will enter Mekele “shortly”_ (2026)](https://addisstandard.com/new-tigray-peace-and-change-council-formed-in-addis-abeba-getachew-reda-says-body-will-enter-mekelle-shortly/)
-
----
-
-- ### [Addis Standard – _Addis Standard (19 March 2026). More than 330 IDPs Reported Dead in Hitsats, 125 in Adwa as Coordinators Warn of Worsening Humanitarian Crisis._](https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis)
 
 ---
 
@@ -1147,7 +1151,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Addis Standard**
 
-- ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2023)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
+- ### [Addis Standard – _Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care_ (2025)](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care)
+
+---
+
+- ### [Addis Standard – _More than 330 IDPs Reported Dead in Hitsats, 125 in Adwa as Coordinators Warn of Worsening Humanitarian Crisis_ (2026)](https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis/)
+
+---
+
+- ### [Addis Standard – _More than 1,300 IDPs Died of Hunger in Tigray Camps, Official Says_ (2026)](https://addisstandard.com/more-than-1300-idps-died-of-hunger-in-tigray-camps-official-says/)
 
 ---
 
@@ -1268,6 +1280,16 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 # Displacement & Refugees
+
+## **Addis Standard**
+
+- ### [Addis Standard – _More than 330 IDPs Reported Dead in Hitsats, 125 in Adwa as Coordinators Warn of Worsening Humanitarian Crisis_ (2026)](https://addisstandard.com/more-than-330-idps-reported-dead-in-hitsats-125-in-adwa-as-coordinators-warn-of-worsening-humanitarian-crisis/)
+
+---
+
+- ### [Addis Standard – _More than 1,300 IDPs Died of Hunger in Tigray Camps, Official Says_ (2026)](https://addisstandard.com/more-than-1300-idps-died-of-hunger-in-tigray-camps-official-says/)
+
+---
 
 ## **Al Jazeera**
 
