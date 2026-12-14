@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-14T01:06:34.491452+00:00",
+  "generated_at_utc": "2026-12-14T22:20:53.047583+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
-  "total_references_found": 189,
+  "total_references_found": 196,
   "already_present": 189,
-  "added": 0,
-  "skipped_duplicates": 66,
-  "uncategorized_unknown": 0,
+  "added": 7,
+  "skipped_duplicates": 104,
+  "uncategorized_unknown": 3,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
   ],
@@ -16,6 +16,22 @@
     "reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {},
-  "modified_references_file": false
+  "added_by_category": {
+    "**ACLED (Armed Conflict Location & Event Data Project)**": [
+      "https://acleddata.com/country/conflict-ethiopia"
+    ],
+    "**Africanews**": [
+      "https://africanews.com/2026/10/31/drone-strikes-in-ethiopia-kill-at-least-25-witnesses"
+    ],
+    "**Al Jazeera**": [
+      "https://aljazeera.com/news/2026/10/1/eritrea-severs-diplomatic-ties-with-ethiopia-in-tit-for-tat-move",
+      "https://aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war"
+    ],
+    "Needs Review": [
+      "https://criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026",
+      "https://criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026",
+      "https://startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028"
+    ]
+  },
+  "modified_references_file": true
 }

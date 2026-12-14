@@ -347,6 +347,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [ACLED – _Conflict in Ethiopia (live alerts)_](https://acleddata.com/country/conflict-ethiopia)
+
+---
+
 ## **Humanitarian Data Exchange (HDX)**
 
 - ### [Humanitarian Data Exchange – _Humanitarian datasets, administrative boundaries, displacement, and crisis mapping resources_](https://data.humdata.org/group/eth)
@@ -495,6 +499,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Africanews – _Drone strikes in Ethiopia kill at least 25: witnesses_](https://africanews.com/2026/10/31/drone-strikes-in-ethiopia-kill-at-least-25-witnesses)
+
+---
+
 ## **Al Jazeera**
 
 - ### [Al Jazeera – _Ethiopia Parliament Votes to Cut Ties with Tigray Region Leaders_ (2020)](https://aljazeera.com/news/2020/10/7/ethiopia-parliament-votes-to-cut-ties-with-tigray-region-leaders)
@@ -626,6 +634,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Al Jazeera – _Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray_ (2026)](https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray)
+
+---
+
+- ### [Al Jazeera – _Eritrea severs diplomatic ties with Ethiopia in tit-for-tat move_](https://aljazeera.com/news/2026/10/1/eritrea-severs-diplomatic-ties-with-ethiopia-in-tit-for-tat-move)
+
+---
+
+- ### [Al Jazeera – _Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?_](https://aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war)
 
 ---
 
@@ -1853,3 +1869,17 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian crisis in Tigray.
+
+## Needs Review
+
+- ### [Ethiopia War Security Review – December 1, 2026](https://criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
+
+---
+
+- ### [Ethiopia War Security Review – December 8, 2026](https://criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026)
+
+---
+
+- ### [Ethiopia's Tigray region is caught between past conflict and fears of another](https://startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028)
+
+---
