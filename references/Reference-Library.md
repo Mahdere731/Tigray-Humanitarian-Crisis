@@ -335,6 +335,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **ACLED (Armed Conflict Location & Event Data Project)**
 
+- ### [ACLED – _Ethiopia: Fresh clashes renew fears of a return to conflict_ (2026)](https://acleddata.com/expert-comment/ethiopia-fresh-clashes-renew-fears-return-conflict)
+
+---
+
+- ### [ACLED – _Blasts in Addis Ababa signal dangerous new phase in Ethiopia’s conflict_ (2026)](https://acleddata.com/expert-comment/blasts-addis-ababa-signal-dangerous-new-phase-ethiopias-conflict)
+
+---
+
 - ### [ACLED – _Conflict event mapping and geospatial datasets_](https://acleddata.com/)
 
 ---
@@ -396,6 +404,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **World Bank Data**
 
 - ### [World Bank Data – _Geospatial, demographic, and socioeconomic datasets for Ethiopia_](https://data.worldbank.org/country/ethiopia)
+
+---
+
+## **International Crisis Group**
+
+- ### [International Crisis Group – _Ethiopia, Eritrea and Tigray: A Powder Keg in the Horn of Africa (Africa Briefing N°210)_ (2026)](https://www.crisisgroup.org/sites/default/files/2026-02/b210-ehtioipia-eritrea-tigray.pdf)
 
 ---
 
@@ -465,7 +479,19 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Africanews**
 
+- ### [Africanews – _Lt. Gen. Tadesse Werede named the new interim president of the Tigray region_ (2025)](https://www.africanews.com/2025/04/08/lt-gen-tadesse-werede-named-the-new-interim-president-of-the-tigray-region/)
+
+---
+
+- ### [Africanews – _TPLF move to restore leadership raises tensions in Ethiopia's Tigray_ (2026)](https://www.africanews.com/2026/05/06/tplf-move-to-restore-leadership-raises-tensions-in-ethiopias-tigray/)
+
+---
+
 - ### [Africanews – _Drone strike wounds 13 in Tigray capital as fears of renewed war grow_ (2026)](https://africanews.com/2026/08/21/drone-strike-wounds-13-in-tigray-capital-as-fears-of-renewed-war-grow)
+
+---
+
+- ### [Africanews – _Ethiopia: Seven armed groups form anti-government alliance_ (2026)](https://www.africanews.com/2026/09/21/ethiopia-seven-armed-groups-form-anti-government-alliance/)
 
 ---
 
@@ -511,6 +537,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Clashes between government troops and Tigrayan forces erupt in Ethiopia_ (2026)](https://www.aljazeera.com/news/2026/1/29/clashes-between-government-troops-and-tigrayan-forces-erupt-in-ethiopia)
+
+---
+
 - ### [Al Jazeera – _Drone strikes in Ethiopia’s Tigray kill one amid fears of renewed conflict_ (2026)](https://www.aljazeera.com/news/2026/1/31/drone-strikes-in-ethiopias-tigray-kill-one-amid-fears-of-renewed-conflict)
 
 ---
@@ -519,11 +549,27 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Fears over Ethiopia peace deal as TPLF restores Tigray government_ (2026)](https://www.aljazeera.com/news/2026/4/20/fears-over-ethiopia-peace-deal-as-tplf-restores-tigray-government)
+
+---
+
 - ### [Al Jazeera – _Fighting breaks out in western Tigray as Ethiopia and TPLF trade blame_ (2026)](https://www.aljazeera.com/news/2026/8/1/fighting-breaks-out-in-western-tigray-as-ethiopia-and-tplf-trade-blame)
 
 ---
 
 - ### [Al Jazeera – _When atrocities return: The cost of failed accountability in Tigray_ (2026)](https://www.aljazeera.com/news/2026/8/6/when-atrocities-return-the-cost-of-failed-accountability-in-tigray)
+
+---
+
+- ### [Al Jazeera – _Northern Ethiopia’s shifting alliances explained_ (2026)](https://www.aljazeera.com/news/2026/8/7/northern-ethiopias-shifting-alliances-explained)
+
+---
+
+- ### [Al Jazeera – _Ethiopian armed groups forge alliance against government_ (2026)](https://www.aljazeera.com/news/2026/9/21/ethiopian-armed-groups-forge-alliance-against-government)
+
+---
+
+- ### [Al Jazeera – _Can Ethiopia’s seven-group rebel alliance challenge Abiy Ahmed?_ (2026)](https://www.aljazeera.com/news/2026/9/23/can-ethiopias-seven-group-rebel-alliance-challenge-abiy-ahmed)
 
 ---
 
@@ -539,6 +585,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Blasts heard in Addis Ababa as Ethiopia conflict widens in the north_ (2026)](https://www.aljazeera.com/news/2026/10/1/blasts-heard-in-addis-ababa-as-ethiopia-conflict-widens-in-the-north)
+
+---
+
 - ### [Al Jazeera – _Ethiopian gov’t forces advance in Tigray as rebels retreat: What to know_ (2026)](https://www.aljazeera.com/news/2026/10/3/ethiopian-govt-forces-advance-in-tigray-as-rebels-retreat-what-to-know)
 
 ---
@@ -547,7 +597,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Witnesses spot Eritrean troops inside northern Ethiopia as tensions flare_ (2026)](https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare)
+
+---
+
 - ### [Al Jazeera – _Ethiopian forces enter strategic Tigray town of Adwa, witnesses say_ (2026)](https://www.aljazeera.com/news/2026/10/12/ethiopian-troops-capture-adwa-without-a-fight-witnesses-say)
+
+---
+
+- ### [Al Jazeera – _Ethiopian forces expand control in Tigray as militia claims Eritrean losses_ (2026)](https://www.aljazeera.com/news/2026/10/15/ethiopian-forces-expand-control-in-tigray-as-militia-claims-eritrean-losses)
+
+---
+
+- ### [Al Jazeera – _Ethiopia announces instalment of interim government in Tigray_ (2026)](https://www.aljazeera.com/news/2026/10/16/ethiopia-announces-instalment-of-interim-government-in-tigray)
+
+---
+
+- ### [Al Jazeera – _Tigray rebels urged to disarm as commander vows to fight Ethiopia’s gov’t_ (2026)](https://www.aljazeera.com/news/2026/10/23/tigray-official-urges-rebels-to-disarm)
 
 ---
 
@@ -573,11 +639,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [AP – _Ethiopian opposition groups unite to mount challenge to prime minister Abiy_ (2026)](https://abcnews.com/International/wireStory/ethiopian-opposition-groups-unite-mount-challenge-prime-minister-136618708)
+
+---
+
 - ### [AP – _Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war_ (2026)](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
 
 ---
 
 - ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
+
+---
+
+- ### [AP – _Ethiopia’s army chief accuses Eritrea, Sudan and Egypt of supporting Tigray rebels_ (2026)](https://abcnews.com/International/wireStory/ethiopias-army-chief-accuses-eritrea-sudan-egypt-supporting-136825185)
+
+---
+
+- ### [AP – _Eritrean soldiers entered northern Ethiopian towns, government-allied commander says_ (2026)](https://abcnews.com/International/wireStory/eritrean-soldiers-entered-northern-ethiopian-towns-government-allied-137086855)
 
 ---
 
@@ -587,11 +665,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BBC**
 
-- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_ (2026)](https://www.bbc.com/news/articles/c24m8ge0qnpo)
 
 ---
 
-- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_](https://www.bbc.com/news/articles/c24m8ge0qnpo)
+- ### [BBC – _Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears_ (2026)](https://bbc.com/news/articles/c24me64n31qo)
+
+---
+
+- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
 
 ---
 
@@ -616,10 +698,6 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [BBC – _Ethiopia’s Tigray Conflict: UN Warns of Worsening Humanitarian Crisis_](https://bbc.com/news/world-africa-59288744)
-
----
-
-- ### [BBC – _Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears_](https://bbc.com/news/articles/c24me64n31qo)
 
 ---
 
@@ -672,6 +750,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Euronews**
 
 - ### [Euronews – _Tigray forces say Ethiopian airstrike kills 56 civilians_ (2022)](https://www.euronews.com/2022/01/08/tigray-forces-say-ethiopian-airstrike-kills-56-civilians)
+
+---
+
+- ### [Euronews – _Former enemies form alliance to overthrow Ethiopia's Abiy Ahmed_ (2026)](https://www.euronews.com/2026/09/21/former-enemies-form-alliance-to-overthrow-ethiopias-abiy-ahmed)
+
+---
+
+- ### [Euronews – _Tigray rebels push into Afar as Ethiopia blames neighbours_ (2026)](https://www.euronews.com/2026/09/28/tigray-rebels-push-into-afar-as-ethiopia-blames-neighbours)
 
 ---
 
@@ -759,6 +845,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **The Reporter Ethiopia**
+
+- ### [The Reporter Ethiopia – _Election Board Strips TPLF of Political Party Status_ (2025)](https://www.thereporterethiopia.com/45141/)
+
+---
+
 ## **Reuters**
 
 - ### [Reuters – _Ethiopia's Tigray holds regional election in defiance of federal government_ (2020)](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
@@ -790,6 +882,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Reuters – _In Ethiopia's civil war, thousands of jailed Tigrayans endured squalor and disease_ (2022)](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
+
+---
+
+- ### [Reuters – _Seven Ethiopian Armed Groups Announce Anti-Government Alliance_ (2026)](https://www.usnews.com/news/world/articles/2026-09-21/seven-ethiopian-armed-groups-announce-anti-government-alliance)
 
 ---
 
@@ -967,6 +1063,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 # Airstrikes & Drone Strikes
 
+## **ACLED (Armed Conflict Location & Event Data Project)**
+
+- ### [ACLED – _Blasts in Addis Ababa signal dangerous new phase in Ethiopia’s conflict_ (2026)](https://acleddata.com/expert-comment/blasts-addis-ababa-signal-dangerous-new-phase-ethiopias-conflict)
+
+---
+
 ## **Africanews**
 
 - ### [Africanews – _Drone strike wounds 13 in Tigray capital as fears of renewed war grow_ (2026)](https://africanews.com/2026/08/21/drone-strike-wounds-13-in-tigray-capital-as-fears-of-renewed-war-grow)
@@ -983,6 +1085,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Blasts heard in Addis Ababa as Ethiopia conflict widens in the north_ (2026)](https://www.aljazeera.com/news/2026/10/1/blasts-heard-in-addis-ababa-as-ethiopia-conflict-widens-in-the-north)
+
+---
+
 - ### [Al Jazeera – _Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray_ (2026)](https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray)
 
 ---
@@ -995,11 +1101,11 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BBC**
 
-- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_](https://www.bbc.com/news/articles/c24m8ge0qnpo)
+- ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_ (2026)](https://www.bbc.com/news/articles/c24m8ge0qnpo)
 
 ---
 
-- ### [BBC – _Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears_](https://bbc.com/news/articles/c24me64n31qo)
+- ### [BBC – _Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears_ (2026)](https://bbc.com/news/articles/c24me64n31qo)
 
 ---
 
@@ -1407,6 +1513,16 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 # Political & Military Developments
 
+## **ACLED (Armed Conflict Location & Event Data Project)**
+
+- ### [ACLED – _Ethiopia: Fresh clashes renew fears of a return to conflict_ (2026)](https://acleddata.com/expert-comment/ethiopia-fresh-clashes-renew-fears-return-conflict)
+
+---
+
+- ### [ACLED – _Blasts in Addis Ababa signal dangerous new phase in Ethiopia’s conflict_ (2026)](https://acleddata.com/expert-comment/blasts-addis-ababa-signal-dangerous-new-phase-ethiopias-conflict)
+
+---
+
 ## **Addis Standard**
 
 - ### [Addis Standard – _News: New ‘Tigray Peace and Change’ council formed in Addis Abeba; Getachew Reda says body will enter Mekele “shortly”_ (2026)](https://addisstandard.com/new-tigray-peace-and-change-council-formed-in-addis-abeba-getachew-reda-says-body-will-enter-mekelle-shortly/)
@@ -1416,6 +1532,20 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **The Africa Report**
 
 - ### [The Africa Report – _Ethiopia: ‘Mekelle takeover proves Abiy has little control in Tigray’_ (2021)](https://theafricareport.com/104783/ethiopia-mekele-takeover-proves-abiy-has-little-control-in-tigray)
+
+---
+
+## **Africanews**
+
+- ### [Africanews – _Lt. Gen. Tadesse Werede named the new interim president of the Tigray region_ (2025)](https://www.africanews.com/2025/04/08/lt-gen-tadesse-werede-named-the-new-interim-president-of-the-tigray-region/)
+
+---
+
+- ### [Africanews – _TPLF move to restore leadership raises tensions in Ethiopia's Tigray_ (2026)](https://www.africanews.com/2026/05/06/tplf-move-to-restore-leadership-raises-tensions-in-ethiopias-tigray/)
+
+---
+
+- ### [Africanews – _Ethiopia: Seven armed groups form anti-government alliance_ (2026)](https://www.africanews.com/2026/09/21/ethiopia-seven-armed-groups-form-anti-government-alliance/)
 
 ---
 
@@ -1437,11 +1567,31 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Clashes between government troops and Tigrayan forces erupt in Ethiopia_ (2026)](https://www.aljazeera.com/news/2026/1/29/clashes-between-government-troops-and-tigrayan-forces-erupt-in-ethiopia)
+
+---
+
 - ### [Al Jazeera – _Fears of ‘slow, certain death’ stalk Tigray amid rumblings of renewed war_ (2026)](https://aljazeera.com/features/2026/2/18/fears-of-slow-certain-death-stalk-tigray-amid-rumblings-of-renewed-war)
 
 ---
 
+- ### [Al Jazeera – _Fears over Ethiopia peace deal as TPLF restores Tigray government_ (2026)](https://www.aljazeera.com/news/2026/4/20/fears-over-ethiopia-peace-deal-as-tplf-restores-tigray-government)
+
+---
+
 - ### [Al Jazeera – _Fighting breaks out in western Tigray as Ethiopia and TPLF trade blame_ (2026)](https://www.aljazeera.com/news/2026/8/1/fighting-breaks-out-in-western-tigray-as-ethiopia-and-tplf-trade-blame)
+
+---
+
+- ### [Al Jazeera – _Northern Ethiopia’s shifting alliances explained_ (2026)](https://www.aljazeera.com/news/2026/8/7/northern-ethiopias-shifting-alliances-explained)
+
+---
+
+- ### [Al Jazeera – _Ethiopian armed groups forge alliance against government_ (2026)](https://www.aljazeera.com/news/2026/9/21/ethiopian-armed-groups-forge-alliance-against-government)
+
+---
+
+- ### [Al Jazeera – _Can Ethiopia’s seven-group rebel alliance challenge Abiy Ahmed?_ (2026)](https://www.aljazeera.com/news/2026/9/23/can-ethiopias-seven-group-rebel-alliance-challenge-abiy-ahmed)
 
 ---
 
@@ -1453,6 +1603,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Blasts heard in Addis Ababa as Ethiopia conflict widens in the north_ (2026)](https://www.aljazeera.com/news/2026/10/1/blasts-heard-in-addis-ababa-as-ethiopia-conflict-widens-in-the-north)
+
+---
+
 - ### [Al Jazeera – _Ethiopian gov’t forces advance in Tigray as rebels retreat: What to know_ (2026)](https://www.aljazeera.com/news/2026/10/3/ethiopian-govt-forces-advance-in-tigray-as-rebels-retreat-what-to-know)
 
 ---
@@ -1461,7 +1615,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Witnesses spot Eritrean troops inside northern Ethiopia as tensions flare_ (2026)](https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare)
+
+---
+
 - ### [Al Jazeera – _Ethiopian forces enter strategic Tigray town of Adwa, witnesses say_ (2026)](https://www.aljazeera.com/news/2026/10/12/ethiopian-troops-capture-adwa-without-a-fight-witnesses-say)
+
+---
+
+- ### [Al Jazeera – _Ethiopian forces expand control in Tigray as militia claims Eritrean losses_ (2026)](https://www.aljazeera.com/news/2026/10/15/ethiopian-forces-expand-control-in-tigray-as-militia-claims-eritrean-losses)
+
+---
+
+- ### [Al Jazeera – _Ethiopia announces instalment of interim government in Tigray_ (2026)](https://www.aljazeera.com/news/2026/10/16/ethiopia-announces-instalment-of-interim-government-in-tigray)
+
+---
+
+- ### [Al Jazeera – _Tigray rebels urged to disarm as commander vows to fight Ethiopia’s gov’t_ (2026)](https://www.aljazeera.com/news/2026/10/23/tigray-official-urges-rebels-to-disarm)
 
 ---
 
@@ -1477,11 +1647,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **AP**
 
+- ### [AP – _Ethiopian opposition groups unite to mount challenge to prime minister Abiy_ (2026)](https://abcnews.com/International/wireStory/ethiopian-opposition-groups-unite-mount-challenge-prime-minister-136618708)
+
+---
+
 - ### [AP – _Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war_ (2026)](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
 
 ---
 
 - ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
+
+---
+
+- ### [AP – _Ethiopia’s army chief accuses Eritrea, Sudan and Egypt of supporting Tigray rebels_ (2026)](https://abcnews.com/International/wireStory/ethiopias-army-chief-accuses-eritrea-sudan-egypt-supporting-136825185)
+
+---
+
+- ### [AP – _Eritrean soldiers entered northern Ethiopian towns, government-allied commander says_ (2026)](https://abcnews.com/International/wireStory/eritrean-soldiers-entered-northern-ethiopian-towns-government-allied-137086855)
 
 ---
 
@@ -1506,6 +1688,16 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **The Economist**
 
 - ### [The Economist – _Tigrayan forces have routed the Ethiopian army_ (2021)](https://economist.com/middle-east-and-africa/2021/07/01/tigrayan-forces-have-routed-the-ethiopian-army)
+
+---
+
+## **Euronews**
+
+- ### [Euronews – _Former enemies form alliance to overthrow Ethiopia's Abiy Ahmed_ (2026)](https://www.euronews.com/2026/09/21/former-enemies-form-alliance-to-overthrow-ethiopias-abiy-ahmed)
+
+---
+
+- ### [Euronews – _Tigray rebels push into Afar as Ethiopia blames neighbours_ (2026)](https://www.euronews.com/2026/09/28/tigray-rebels-push-into-afar-as-ethiopia-blames-neighbours)
 
 ---
 
@@ -1547,6 +1739,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **International Crisis Group**
+
+- ### [International Crisis Group – _Ethiopia, Eritrea and Tigray: A Powder Keg in the Horn of Africa (Africa Briefing N°210)_ (2026)](https://www.crisisgroup.org/sites/default/files/2026-02/b210-ehtioipia-eritrea-tigray.pdf)
+
+---
+
 ## **The New York Times**
 
 - ### [The New York Times – _Ethiopian Region Holds Local Elections in Defiance of Prime Minister_ (2020)](https://nytimes.com/2020/09/10/world/africa/ethiopia-tigray-elections-abiy-crisis.html)
@@ -1581,6 +1779,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **The Reporter Ethiopia**
+
+- ### [The Reporter Ethiopia – _Election Board Strips TPLF of Political Party Status_ (2025)](https://www.thereporterethiopia.com/45141/)
+
+---
+
 ## **Reuters**
 
 - ### [Reuters – _Ethiopia's Tigray holds regional election in defiance of federal government_ (2020)](https://reuters.com/world/ethiopias-tigray-holds-regional-election-defiance-federal-government-2020-09-09)
@@ -1592,6 +1796,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Reuters – _Exclusive: U.S. thinks Eritrea has joined Ethiopian war, diplomats say_ (2020)](https://reuters.com/world/exclusive-us-thinks-eritrea-has-joined-ethiopian-war-diplomats-say-2020-12-11)
+
+---
+
+- ### [Reuters – _Seven Ethiopian Armed Groups Announce Anti-Government Alliance_ (2026)](https://www.usnews.com/news/world/articles/2026-09-21/seven-ethiopian-armed-groups-announce-anti-government-alliance)
 
 ---
 
