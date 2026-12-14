@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project works to documents major humanitarian repercussions, human rights abuses, and civilian suffering that was reported during the Tigray War (2020–present). The goal of this project is to increase awareness and provide accessible information about the conflict and its effects on the civilian population in Tigray.
+This project documents the major humanitarian repercussions, human rights abuses, and civilian suffering reported during the Tigray War (2020–present), including the renewed fighting of 2026. A Historical Background section (1872–2000) explains the longer history behind the conflict. The goal of this project is to increase awareness and provide accessible information about the conflict and its effects on the civilian population in Tigray.
 
 The project compiles publicly available investigations, humanitarian reports, and research from international human rights organizations, humanitarian agencies, investigative journalism, and Tigrayan advocacy groups.
 
