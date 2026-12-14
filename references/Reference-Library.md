@@ -10,6 +10,7 @@
   - International News & Media
   - Podcasts & Multimedia
 - Part 2: Browse by Event
+  - Historical Background (Before 2020)
   - Massacres & Killings
   - Airstrikes & Drone Strikes
   - Sexual & Reproductive Violence
@@ -91,6 +92,14 @@
 
 ## **Human Rights Watch**
 
+- ### [Human Rights Watch – _“Mengistu Has Decided to Burn Us Like Wood”: Bombing of Civilians and Civilian Targets by the Air Force (Africa Watch)_ (1990)](https://www.hrw.org/reports/archives/africa/ETHIOPIA907.htm)
+
+---
+
+- ### [Human Rights Watch – _Evil Days: 30 Years of War and Famine in Ethiopia (Africa Watch)_ (1991)](https://www.hrw.org/report/1991/09/01/evil-days/30-years-war-and-famine-ethiopia)
+
+---
+
 - ### [Human Rights Watch – _Ethiopia: Eritrean Forces Massacre Tigray Civilians_ (2021)](https://hrw.org/news/2021/03/05/ethiopia-eritrean-forces-massacre-tigray-civilians)
 
 ---
@@ -139,14 +148,6 @@
 
 ---
 
-- ### [Human Rights Watch – _Evil Days: 30 Years of War and Famine in Ethiopia (Africa Watch)_](https://hrw.org/report/1991/09/01/evil-days/30-years-war-and-famine-ethiopia)
-
----
-
-- ### [Human Rights Watch – _"Mengistu Has Decided to Burn Us Like Wood": Bombing of Civilians and Civilian Targets by the Air Force (Africa Watch)_](https://hrw.org/reports/archives/africa/ETHIOPIA907.htm)
-
----
-
 ## **Physicians for Human Rights**
 
 - ### [Physicians for Human Rights – _“You Will Never Be Able to Give Birth”: Conflict-Related Sexual and Reproductive Violence in Ethiopia_ (2025)](https://phr.org/our-work/resources/you-will-never-be-able-to-give-birth-conflict-related-sexual-and-reproductive-violence-in-ethiopia/)
@@ -163,7 +164,19 @@
 
 ## **Omna Tigray**
 
+- ### [Omna Tigray – _Western Tigray Land Annexation_ (2021)](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
+
+---
+
 Omna Tigray is a global, nonpartisan nonprofit organization founded by international Tigrayan professionals in response to the war in Tigray
+
+- ### [Omna Tigray – _Togoga Massacre and Ethiopia’s History of Aerial Bombardments_ (2021)](https://omnatigray.org/?p=7795)
+
+---
+
+- ### [Omna Tigray – _Amhara Annexation of Western Tigray_ (2022)](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray/)
+
+---
 
 - ### [Omna Tigray – _OMNA TIGRAY – MARCH 2026 QUARTERLY SITUATION REPORT_ (2026)](https://omnatigray.org/?p=16212)
 
@@ -174,18 +187,6 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [Omna Tigray – _How the African Union failed Tigray_](https://omnatigray.org/slide-deck/the-african-union-failed-tigray/)
-
----
-
-- ### [Omna Tigray – _Togoga Massacre and Ethiopia's History of Aerial Bombardments_](https://omnatigray.org/?p=7795)
-
----
-
-- ### [Omna Tigray – _Amhara Annexation of Western Tigray_](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray)
-
----
-
-- ### [Omna Tigray – _Western Tigray Land Annexation_](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
 
 ---
 
@@ -363,11 +364,11 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [ACLED – _Conflict event mapping and geospatial datasets_](https://acleddata.com/)
+- ### [ACLED – _Conflict in Ethiopia (live alerts)_](https://acleddata.com/country/conflict-ethiopia)
 
 ---
 
-- ### [ACLED – _Conflict in Ethiopia (live alerts)_](https://acleddata.com/country/conflict-ethiopia)
+- ### [ACLED – _Conflict event mapping and geospatial datasets_](https://acleddata.com/)
 
 ---
 
@@ -431,9 +432,31 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Critical Threats Project (AEI)**
+
+- ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 1, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
+
+---
+
+- ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 8, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026)
+
+---
+
 ## **International Crisis Group**
 
 - ### [International Crisis Group – _Ethiopia, Eritrea and Tigray: A Powder Keg in the Horn of Africa (Africa Briefing N°210)_ (2026)](https://www.crisisgroup.org/sites/default/files/2026-02/b210-ehtioipia-eritrea-tigray.pdf)
+
+---
+
+## **Journal of African History**
+
+- ### [Journal of African History – _Peasant Resistance in Ethiopia: The Case of Weyane (Gebru Tareke)_ (1984)](https://www.cambridge.org/core/journals/journal-of-african-history/article/peasant-resistance-in-ethiopia-the-case-of-weyane/20FBA7FC07DB0B41A9D89075BE20D2B6)
+
+---
+
+## **Library of Congress Country Studies**
+
+- ### [Library of Congress Country Studies – _Ethiopia: Tigray (Federal Research Division)_ (1991)](https://countrystudies.us/ethiopia/25.htm)
 
 ---
 
@@ -445,15 +468,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Martin Plaut**
 
+- ### [Martin Plaut – _Tigray's border conflicts explained (republished from Passportparty)_ (2020)](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained/)
+
+---
+
 - ### [Martin Plaut – _New estimate of the Tigray death toll_ (2022)](https://martinplaut.com/2022/10/19/new-estimate-of-the-tigray-death-toll)
 
 ---
 
 - ### [Martin Plaut – _Shererina, West Tigray: The Test That Proved Ethiopia's Prosperity Party Narrative Wrong_ (2026)](https://martinplaut.com/2026/08/10/shererina-west-tigray-the-test-that-proved-ethiopias-prosperity-party-narrative-wrong)
-
----
-
-- ### [Martin Plaut – _Tigray's border conflicts explained_](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained)
 
 ---
 
@@ -479,11 +502,11 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-# International News & Media
-
-- ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means)
+- ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_ (2021)](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
 
 ---
+
+# International News & Media
 
 ## **Addis Standard**
 
@@ -527,7 +550,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [Africanews – _Drone strikes in Ethiopia kill at least 25: witnesses_](https://africanews.com/2026/10/31/drone-strikes-in-ethiopia-kill-at-least-25-witnesses)
+- ### [Africanews – _Drone strikes in Ethiopia kill at least 25: witnesses_ (2026)](https://www.africanews.com/2026/10/31/drone-strikes-in-ethiopia-kill-at-least-25-witnesses/)
 
 ---
 
@@ -621,7 +644,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Eritrea severs diplomatic ties with Ethiopia in tit-for-tat move_ (2026)](https://www.aljazeera.com/news/2026/10/1/eritrea-severs-diplomatic-ties-with-ethiopia-in-tit-for-tat-move)
+
+---
+
 - ### [Al Jazeera – _Blasts heard in Addis Ababa as Ethiopia conflict widens in the north_ (2026)](https://www.aljazeera.com/news/2026/10/1/blasts-heard-in-addis-ababa-as-ethiopia-conflict-widens-in-the-north)
+
+---
+
+- ### [Al Jazeera – _Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?_ (2026)](https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war)
 
 ---
 
@@ -665,14 +696,6 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [Al Jazeera – _Eritrea severs diplomatic ties with Ethiopia in tit-for-tat move_](https://aljazeera.com/news/2026/10/1/eritrea-severs-diplomatic-ties-with-ethiopia-in-tit-for-tat-move)
-
----
-
-- ### [Al Jazeera – _Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?_](https://aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war)
-
----
-
 ## **AP**
 
 - ### [AP – _Witnesses Recall Massacre in Axum, Ethiopia_ (2021)](https://apnews.com/article/witnesses-recall-massacre-axum-ethiopia-fa1b531fea069aed6768409bd1d20bfa)
@@ -680,6 +703,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
+
+---
+
+- ### [AP – _Ethiopia's Tigray region is caught between past conflict and fears of another_ (2026)](https://www.startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028)
 
 ---
 
@@ -692,6 +719,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
+
+---
+
+- ### [AP – _Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital_ (2026)](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
+
+---
+
+- ### [AP – _Ethiopia's Tigray rebels urged to disarm as commander vows to fight on_ (2026)](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
 
 ---
 
@@ -791,6 +826,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Ethiopia Insight**
+
+- ### [Ethiopia Insight – _Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)_ (2022)](https://www.ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute/)
+
+---
+
 ## **Euronews**
 
 - ### [Euronews – _Tigray forces say Ethiopian airstrike kills 56 civilians_ (2022)](https://www.euronews.com/2022/01/08/tigray-forces-say-ethiopian-airstrike-kills-56-civilians)
@@ -871,15 +912,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **The New Humanitarian**
 
+- ### [The New Humanitarian – _Ethiopia-Eritrea: Commission rules on border war claims_ (2005)](https://www.thenewhumanitarian.org/report/57646/ethiopia-eritrea-commission-rules-border-war-claims)
+
+---
+
 - ### [The New Humanitarian – _Ethiopian forces and backers committed genocide in Tigray, report finds_ (2024)](https://www.thenewhumanitarian.org/news/2024/06/04/ethiopian-forces-and-backers-committed-genocide-tigray)
 
 ---
 
 - ### [The New Humanitarian – _Tigray faces a double catastrophe: War and worsening hunger_ (2026)](https://www.thenewhumanitarian.org/analysis/2026/10/08/tigray-faces-double-catastrophe-war-and-worsening-hunger)
-
----
-
-- ### [The New Humanitarian – _Ethiopia-Eritrea: Commission rules on border war claims_](https://thenewhumanitarian.org/report/57646/ethiopia-eritrea-commission-rules-border-war-claims)
 
 ---
 
@@ -986,6 +1027,68 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 # Part 2: Browse by Event
 
 <!-- SOURCES:START -->
+
+# Historical Background (Before 2020)
+
+## **Ethiopia Insight**
+
+- ### [Ethiopia Insight – _Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)_ (2022)](https://www.ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute/)
+
+---
+
+## **Human Rights Watch**
+
+- ### [Human Rights Watch – _“Mengistu Has Decided to Burn Us Like Wood”: Bombing of Civilians and Civilian Targets by the Air Force (Africa Watch)_ (1990)](https://www.hrw.org/reports/archives/africa/ETHIOPIA907.htm)
+
+---
+
+- ### [Human Rights Watch – _Evil Days: 30 Years of War and Famine in Ethiopia (Africa Watch)_ (1991)](https://www.hrw.org/report/1991/09/01/evil-days/30-years-war-and-famine-ethiopia)
+
+---
+
+## **Journal of African History**
+
+- ### [Journal of African History – _Peasant Resistance in Ethiopia: The Case of Weyane (Gebru Tareke)_ (1984)](https://www.cambridge.org/core/journals/journal-of-african-history/article/peasant-resistance-in-ethiopia-the-case-of-weyane/20FBA7FC07DB0B41A9D89075BE20D2B6)
+
+---
+
+## **Library of Congress Country Studies**
+
+- ### [Library of Congress Country Studies – _Ethiopia: Tigray (Federal Research Division)_ (1991)](https://countrystudies.us/ethiopia/25.htm)
+
+---
+
+## **Martin Plaut**
+
+- ### [Martin Plaut – _Tigray's border conflicts explained (republished from Passportparty)_ (2020)](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained/)
+
+---
+
+## **The New Humanitarian**
+
+- ### [The New Humanitarian – _Ethiopia-Eritrea: Commission rules on border war claims_ (2005)](https://www.thenewhumanitarian.org/report/57646/ethiopia-eritrea-commission-rules-border-war-claims)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _Western Tigray Land Annexation_ (2021)](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
+
+---
+
+- ### [Omna Tigray – _Togoga Massacre and Ethiopia’s History of Aerial Bombardments_ (2021)](https://omnatigray.org/?p=7795)
+
+---
+
+- ### [Omna Tigray – _Amhara Annexation of Western Tigray_ (2022)](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray/)
+
+---
+
+## **World Peace Foundation**
+
+- ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_ (2021)](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
+
+---
 
 # Massacres & Killings
 
@@ -1123,6 +1226,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Africanews – _Drone strikes in Ethiopia kill at least 25: witnesses_ (2026)](https://www.africanews.com/2026/10/31/drone-strikes-in-ethiopia-kill-at-least-25-witnesses/)
+
+---
+
 ## **Al Jazeera**
 
 - ### [Al Jazeera – _Airstrike Kills Dozens in Ethiopia’s Tigray Region, Say Witnesses_ (2021)](https://aljazeera.com/news/2021/6/23/airstrike-kills-dozens-in-ethiopias-tigray-region-say-witnesses)
@@ -1180,6 +1287,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Human Rights Watch – _Ethiopia: Unlawful Shelling Kills Civilians in Southern Tigray_ (2026)](https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _Togoga Massacre and Ethiopia’s History of Aerial Bombardments_ (2021)](https://omnatigray.org/?p=7795)
 
 ---
 
@@ -1253,6 +1366,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Ethiopia Insight**
+
+- ### [Ethiopia Insight – _Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)_ (2022)](https://www.ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute/)
+
+---
+
 ## **Human Rights Watch**
 
 - ### [Human Rights Watch – _Crimes against Humanity and Ethnic Cleansing in Ethiopia’s Western Tigray Zone: "We Will Erase You from This Land"_ (2022)](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone)
@@ -1264,6 +1383,28 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Human Rights Watch – _Ethiopia: Ethnic Cleansing Persists Under Tigray Truce_ (2023)](https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce)
+
+---
+
+## **Martin Plaut**
+
+- ### [Martin Plaut – _Tigray's border conflicts explained (republished from Passportparty)_ (2020)](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained/)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _Western Tigray Land Annexation_ (2021)](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
+
+---
+
+- ### [Omna Tigray – _Amhara Annexation of Western Tigray_ (2022)](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray/)
+
+---
+
+## **World Peace Foundation**
+
+- ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_ (2021)](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
 
 ---
 
@@ -1571,6 +1712,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [ACLED – _Conflict in Ethiopia (live alerts)_](https://acleddata.com/country/conflict-ethiopia)
+
+---
+
 ## **Addis Standard**
 
 - ### [Addis Standard – _News: New ‘Tigray Peace and Change’ council formed in Addis Abeba; Getachew Reda says body will enter Mekele “shortly”_ (2026)](https://addisstandard.com/new-tigray-peace-and-change-council-formed-in-addis-abeba-getachew-reda-says-body-will-enter-mekelle-shortly/)
@@ -1651,7 +1796,15 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Al Jazeera – _Eritrea severs diplomatic ties with Ethiopia in tit-for-tat move_ (2026)](https://www.aljazeera.com/news/2026/10/1/eritrea-severs-diplomatic-ties-with-ethiopia-in-tit-for-tat-move)
+
+---
+
 - ### [Al Jazeera – _Blasts heard in Addis Ababa as Ethiopia conflict widens in the north_ (2026)](https://www.aljazeera.com/news/2026/10/1/blasts-heard-in-addis-ababa-as-ethiopia-conflict-widens-in-the-north)
+
+---
+
+- ### [Al Jazeera – _Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?_ (2026)](https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war)
 
 ---
 
@@ -1695,6 +1848,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **AP**
 
+- ### [AP – _Ethiopia's Tigray region is caught between past conflict and fears of another_ (2026)](https://www.startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028)
+
+---
+
 - ### [AP – _Ethiopian opposition groups unite to mount challenge to prime minister Abiy_ (2026)](https://abcnews.com/International/wireStory/ethiopian-opposition-groups-unite-mount-challenge-prime-minister-136618708)
 
 ---
@@ -1704,6 +1861,14 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [AP – _Ethiopia risks a wider war. Here are 5 things to know_ (2026)](https://abcnews.com/International/wireStory/ethiopia-risks-wider-war-5-things-136755418)
+
+---
+
+- ### [AP – _Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital_ (2026)](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
+
+---
+
+- ### [AP – _Ethiopia's Tigray rebels urged to disarm as commander vows to fight on_ (2026)](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
 
 ---
 
@@ -1724,6 +1889,16 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Borkena**
 
 - ### [Borkena – _“We live together with respect or disintegrate” Debretsion at Mekelle Rally_ (2018)](https://borkena.com/2018/07/28/we-live-together-with-respect-or-disintegrate-debretsion-at-mekelle-rally)
+
+---
+
+## **Critical Threats Project (AEI)**
+
+- ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 1, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
+
+---
+
+- ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 8, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026)
 
 ---
 
@@ -1901,37 +2076,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian crisis in Tigray.
-
-## Needs Review
-
-- ### [Ethiopia War Security Review – December 1, 2026](https://criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
-
----
-
-- ### [Ethiopia War Security Review – December 8, 2026](https://criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026)
-
----
-
-- ### [Ethiopia's Tigray region is caught between past conflict and fears of another](https://startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028)
-
----
-
-- ### [Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
-
----
-
-- ### [Ethiopia's Tigray rebels urged to disarm as commander vows to fight on](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
-
----
-
-- ### [Peasant Resistance in Ethiopia: The Case of Weyane (Gebru Tareke)](https://cambridge.org/core/journals/journal-of-african-history/article/peasant-resistance-in-ethiopia-the-case-of-weyane/20FBA7FC07DB0B41A9D89075BE20D2B6)
-
----
-
-- ### [Ethiopia: Tigray (Federal Research Division)](https://countrystudies.us/ethiopia/25.htm)
-
----
-
-- ### [Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)](https://ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute)
-
----
