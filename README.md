@@ -18,7 +18,7 @@ Rather than attempting to map all crisis points, this project uses a focused set
 
 ### Tigray Conflict Timeline
 
-A detailed chronological timeline documenting key political, military, and humanitarian events during the Tigray War (2020–present). The timeline compiles investigations from international organizations, humanitarian reports, investigative journalism, and advocacy documentation to provide context on major incidents including civilian massacres, infrastructure destruction, humanitarian access restrictions, displacement, and military developments throughout the conflict.
+A detailed chronological timeline documenting key political, military, and humanitarian events of the Tigray War (2020–present), including the renewed war of 2026. It opens with a Historical Background section (1872–2000) covering the shift of power away from Tigray, the 1943 First Woyane and the British bombing of Tigray, the Derg era and the Hawzen massacre, and the 1998–2000 Ethiopia–Eritrea war. The timeline compiles investigations from international organizations, humanitarian reports, investigative journalism, and advocacy documentation to provide context on major incidents including civilian massacres, infrastructure destruction, humanitarian access restrictions, displacement, and military developments throughout the conflict.
 
 - ### [Tigray Conflict Timeline](./timeline/Tigray%20Conflict%20Timeline.md)
   ***
@@ -234,6 +234,7 @@ This project demonstrates how geographical analysis can be utilized to explore h
 
 - Python (pandas, matplotlib)
 - QGIS
+- Microsoft Excel (descriptive statistics, correlation analysis, and charts)
 - GitHub for version control and public documentation
 
 ---
