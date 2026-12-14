@@ -1883,3 +1883,11 @@ the goal is to have an organized, visible, and accessible collection of resource
 - ### [Ethiopia's Tigray region is caught between past conflict and fears of another](https://startribune.com/ethiopias-tigray-region-is-caught-between-past-conflict-and-fears-of-another/601587028)
 
 ---
+
+- ### [Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
+
+---
+
+- ### [Ethiopia's Tigray rebels urged to disarm as commander vows to fight on](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
+
+---
