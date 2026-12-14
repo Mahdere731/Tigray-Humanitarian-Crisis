@@ -653,7 +653,9 @@ _**Sources**_
 
 Tigrayan forces launched a major offensive, seizing the airports at Mekelle, Axum and Shire and pushing into the neighboring Afar and Amhara regions alongside allied armed groups. A TPLF official described the situation as "full war", and the AP reported that the renewed fighting effectively shattered the 2022 peace agreement. Tens of thousands of people were displaced in Afar.
 
-On September 27th, Ethiopia's army chief, Field Marshal Birhanu Jula, accused Eritrea, Sudan and Egypt of backing the rebel alliance. All three denied the accusations.
+On September 27th, Ethiopia's army chief, Field Marshal Birhanu Jula, accused Eritrea, Sudan and Egypt of backing the Alliance for Survival. All three denied the accusations.
+
+The two sides describe the war very differently. TPLF chairman Debretsion Gebremichael called the fighting a "continuation of the previous war" and said Tigrayan forces would keep defending Tigray from its enemies. Tigrayan leaders point to Article 39 of Ethiopia's constitution, which guarantees every nation, nationality and people the right to self-determination, including self-government. The federal government describes the TPLF as an armed group that refused to disarm under the Pretoria Agreement, and Prime Minister Abiy Ahmed accused it of acquiring weapons and forcibly recruiting young people.
 
 _**Sources**_
 
@@ -661,6 +663,8 @@ _**Sources**_
 
 - [Renewed fighting in northern Ethiopia effectively shatters peace deal that ended 2022 war](https://abcnews.com/International/wireStory/renewed-fighting-northern-ethiopia-effectively-shatters-peace-deal-136712016)
 - [Ethiopia's army chief accuses Eritrea, Sudan and Egypt of supporting Tigray rebels](https://abcnews.com/International/wireStory/ethiopias-army-chief-accuses-eritrea-sudan-egypt-supporting-136825185)
+- [Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
+- [Ethiopia's Tigray rebels urged to disarm as commander vows to fight on](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
 
 **Al Jazeera**
 
@@ -695,7 +699,7 @@ _**Sources**_
 
 ## October 1st 2026 - Blasts in Addis Ababa; Ethiopia and Eritrea Break Diplomatic Ties
 
-Blasts were heard overnight in Addis Ababa near the headquarters of the Ethiopian military, hours after the government banned drone flights over the capital. A source linked to the rebel alliance told Reuters it had carried out drone strikes on the city, which Reuters could not independently verify. Analysts noted growing evidence that the alliance may have acquired some armed-drone capability, which the opposition was not previously known to have.
+Blasts were heard overnight in Addis Ababa near the headquarters of the Ethiopian military, hours after the government banned drone flights over the capital. A source linked to the Alliance for Survival told Reuters it had carried out drone strikes on the city, which Reuters could not independently verify. Analysts noted growing evidence that the alliance may have acquired some armed-drone capability, which the opposition was not previously known to have.
 
 The same day, Ethiopia closed its embassy in Asmara and expelled 10 Eritrean diplomats, and Eritrea responded by severing all diplomatic ties with Ethiopia.
 
@@ -713,9 +717,9 @@ _**Sources**_
 
 ---
 
-## October 3rd–15th 2026 - Federal Forces Retake Mekelle; Reports of Eritrean Troops
+## October 3rd–15th 2026 - TDF Withdraws From Mekelle; Reports of Eritrean Troops
 
-Federal forces retook Mekelle's airport on October 3rd, and after the TPLF withdrew from the city, federal and allied Tigray Peace Force fighters entered Mekelle on October 4th. Government forces then advanced across Tigray, entering Adwa on October 12th and Axum soon after, while drone strikes continued in several towns.
+On October 3rd, the TPLF announced that its forces had withdrawn from Mekelle and that the regional government would temporarily operate from elsewhere. During the 2020–2022 war, Tigrayan forces had also pulled out of Mekelle, which the AP described as apparently intended to spare the city from destruction. Federal forces took control of the city's airport on October 3rd, and federal and allied Tigray Peace Force fighters entered Mekelle on October 4th. Federal forces then moved into other towns, entering Adwa on October 12th and Axum soon after, while drone strikes continued in several towns. The TDF regrouped in the region's mountain areas.
 
 Witnesses and a government-allied commander reported Eritrean soldiers inside northern Tigray, including in Adigrat and Idaga Hamus, and Ethiopia told the UN Security Council that Eritrean troops had advanced up to 60 km into Tigray. Eritrea denied the reports.
 
@@ -735,6 +739,7 @@ _**Sources**_
 
 **AP**
 
+- [Opposition fighters in northern Ethiopia's Tigray withdraw from regional capital](https://baynews9.com/fl/tampa/ap-top-news/2026/10/04/opposition-fighters-in-northern-ethiopias-tigray-withdraw-from-regional-capital)
 - [Eritrean soldiers entered northern Ethiopian towns, government-allied commander says](https://abcnews.com/International/wireStory/eritrean-soldiers-entered-northern-ethiopian-towns-government-allied-137086855)
 
 ---
