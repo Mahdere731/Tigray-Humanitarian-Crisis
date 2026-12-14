@@ -10,6 +10,98 @@ By organizing this information into one digital platform, this project aims to m
 
 ---
 
+## Historical Background: How We Got Here
+
+The 2020–present war did not begin in a vacuum. Historians describe Tigray's relationship with the central Ethiopian state since the late 19th century as one of repeated conflict, loss of territory, and marginalization. The events below provide the background for understanding the current war.
+
+### _1872–1889 – Emperor Yohannes IV and the Shift of Power to Shewa_
+
+Emperor Yohannes IV, a Tigrayan, ruled Ethiopia from 1872 until he was killed fighting Mahdist forces at the Battle of Metemma in 1889. After his death, Menelik II of Shewa became emperor and the centre of power moved south. In 1889 Menelik signed the Treaty of Wuchale with Italy, ceding northern highland territory that later became the Italian colony of Eritrea. Historians identify this period as the beginning of Tigray's political marginalization within Ethiopia. According to Omna Tigray, Menelik II also incorporated the Tigrayan districts of Wolkait and Tsegede into the Amharic-speaking province of Begemder (Gondar). Earlier European maps support Tigray's historical claim to the west: according to Ghent University geographer Jan Nyssen, an 1849 map by the German cartographer Handtke shows "Walkayt" (Wolkait) within "Tigre", as do earlier maps by Weiland (1841) and Bonne. Nyssen also writes that Menelik II and Haile Selassie redrew provincial boundaries to reward allies, regardless of who lived there.
+
+_**Sources**_
+
+**Library of Congress Country Studies**
+
+- [Ethiopia: Tigray (Federal Research Division)](https://countrystudies.us/ethiopia/25.htm)
+
+**Omna Tigray**
+
+- [Amhara Annexation of Western Tigray](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray/)
+
+**Ethiopia Insight**
+
+- [Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)](https://www.ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute/)
+
+---
+
+### _1943 – The First Woyane and the British Bombing of Tigray_
+
+In 1943, Tigrayans rose up against Emperor Haile Selassie's centralizing rule, heavy taxation, and corrupt local administration in what became known as the First Woyane ("revolt"). The rebellion was the most serious challenge to Haile Selassie's government, and its fighters took control of much of the province, including the capital, Mekelle.
+
+Unable to defeat the revolt on the ground, Haile Selassie turned to Britain. Royal Air Force aircraft flown from Aden bombed Mekelle in September–October 1943, causing heavy damage; Omna Tigray reports that Hintalo and Corbetta were also bombed and that thousands of civilians were killed. The revolt was crushed by November 1943.
+
+After the Woyane, according to Omna Tigray, Haile Selassie annexed parts of Southern Tigray to Amharic-speaking provinces and kept Menelik II's annexation of Western Tigray in place. Before 1991, Raya-Azebo remained part of Tigray province, while neighbouring Raya-Kobo belonged to the multiethnic, Amharic-dominated province of Wollo, which was ruled by Haile Selassie's son, Crown Prince Asfaw Wossen (later Amha Selassie). In the west, Wolkait, Tsegede, Tselemti and Kafta-Humera were part of Gondar province until 1991. Even an Amhara scholar who argues these areas belong to Amhara acknowledges that Tigrayans were the dominant population in Raya and Wolkait while they were administered by Wollo and Gondar.
+
+_**Sources**_
+
+**Journal of African History**
+
+- [Peasant Resistance in Ethiopia: The Case of Weyane (Gebru Tareke)](https://www.cambridge.org/core/journals/journal-of-african-history/article/peasant-resistance-in-ethiopia-the-case-of-weyane/20FBA7FC07DB0B41A9D89075BE20D2B6)
+
+**Library of Congress Country Studies**
+
+- [Ethiopia: Tigray (Federal Research Division)](https://countrystudies.us/ethiopia/25.htm)
+
+**Omna Tigray**
+
+- [Togoga Massacre and Ethiopia's History of Aerial Bombardments](https://omnatigray.org/?p=7795)
+- [Western Tigray Land Annexation](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
+
+**Martin Plaut** (republished from Passportparty)
+
+- [Tigray's border conflicts explained](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained/)
+
+**World Peace Foundation**
+
+- [The Tigray-Amhara Boundary Should be Resolved by Constitutional Means](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
+
+---
+
+### _1974–1991 – The Derg, Famine as a Weapon, and the Hawzen Massacre_
+
+In 1974 the Derg military junta overthrew Haile Selassie. The Tigray People's Liberation Front (TPLF) was founded in 1975 and fought the Derg for the next sixteen years. Human Rights Watch's 1991 report _Evil Days_ found that the government of Mengistu Haile Mariam was directly responsible for the deaths of at least half a million Ethiopian civilians, including through counterinsurgency tactics that turned the 1983–1985 famine in Tigray and the north into a weapon of war.
+
+On June 22, 1988, Ethiopian air force jets and helicopter gunships bombed the crowded market in Hawzen, Tigray. Human Rights Watch described the massacre of over 1,000 civilians as a particularly brutal example of the government's bombing campaign against civilians; other estimates range from 1,800 to 2,500 killed. The Derg fell in May 1991 to the TPLF-led EPRDF coalition.
+
+The bombing of the Togoga market in June 2021 took place almost exactly 33 years after Hawzen, and many Tigrayans see the two attacks as part of the same history.
+
+_**Sources**_
+
+**Human Rights Watch**
+
+- [Evil Days: 30 Years of War and Famine in Ethiopia (Africa Watch)](https://www.hrw.org/report/1991/09/01/evil-days/30-years-war-and-famine-ethiopia)
+- ["Mengistu Has Decided to Burn Us Like Wood": Bombing of Civilians and Civilian Targets by the Air Force (Africa Watch)](https://www.hrw.org/reports/archives/africa/ETHIOPIA907.htm)
+
+**Omna Tigray**
+
+- [Togoga Massacre and Ethiopia's History of Aerial Bombardments](https://omnatigray.org/?p=7795)
+
+---
+
+### _1998–2000 – The Ethiopia–Eritrea War_
+
+In May 1998, war broke out between Ethiopia and Eritrea over the border town of Badme in Tigray. Much of the fighting took place along Tigray's northern border, and tens of thousands of people were killed on both sides before a ceasefire in June 2000 and the Algiers Agreement that December. In 2005, the Eritrea–Ethiopia Claims Commission ruled that Eritrea had violated international law by attacking Ethiopia in May 1998.
+
+The war left lasting hostility between Eritrea's government and the TPLF. After Prime Minister Abiy Ahmed made peace with Eritrea in 2018, Eritrean forces joined the federal government in the 2020 war on Tigray.
+
+_**Sources**_
+
+**The New Humanitarian**
+
+- [Ethiopia-Eritrea: Commission rules on border war claims](https://www.thenewhumanitarian.org/report/57646/ethiopia-eritrea-commission-rules-border-war-claims)
+
+---
+
 ## Timeline of the Tigray War (2020–Present)
 
 ## _2018–2020 – Rising Political Tensions_
