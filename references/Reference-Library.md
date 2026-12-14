@@ -139,6 +139,14 @@
 
 ---
 
+- ### [Human Rights Watch – _Evil Days: 30 Years of War and Famine in Ethiopia (Africa Watch)_](https://hrw.org/report/1991/09/01/evil-days/30-years-war-and-famine-ethiopia)
+
+---
+
+- ### [Human Rights Watch – _"Mengistu Has Decided to Burn Us Like Wood": Bombing of Civilians and Civilian Targets by the Air Force (Africa Watch)_](https://hrw.org/reports/archives/africa/ETHIOPIA907.htm)
+
+---
+
 ## **Physicians for Human Rights**
 
 - ### [Physicians for Human Rights – _“You Will Never Be Able to Give Birth”: Conflict-Related Sexual and Reproductive Violence in Ethiopia_ (2025)](https://phr.org/our-work/resources/you-will-never-be-able-to-give-birth-conflict-related-sexual-and-reproductive-violence-in-ethiopia/)
@@ -166,6 +174,18 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [Omna Tigray – _How the African Union failed Tigray_](https://omnatigray.org/slide-deck/the-african-union-failed-tigray/)
+
+---
+
+- ### [Omna Tigray – _Togoga Massacre and Ethiopia's History of Aerial Bombardments_](https://omnatigray.org/?p=7795)
+
+---
+
+- ### [Omna Tigray – _Amhara Annexation of Western Tigray_](https://omnatigray.org/slide-deck/amhara-annexation-of-western-tigray)
+
+---
+
+- ### [Omna Tigray – _Western Tigray Land Annexation_](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
 
 ---
 
@@ -433,6 +453,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Martin Plaut – _Tigray's border conflicts explained_](https://martinplaut.com/2020/12/10/tigrays-border-conflicts-explained)
+
+---
+
 ## **Peace Agreements Database (PA-X)**
 
 - ### [PA-X – _Agreement for Lasting Peace through a Permanent Cessation of Hostilities between the Government of the Federal Democratic Republic of Ethiopia and the Tigray People’s Liberation Front (TPLF)_ (2022)](https://www.peaceagreements.org/view/2443/)
@@ -456,6 +480,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 # International News & Media
+
+- ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means)
+
+---
 
 ## **Addis Standard**
 
@@ -848,6 +876,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [The New Humanitarian – _Tigray faces a double catastrophe: War and worsening hunger_ (2026)](https://www.thenewhumanitarian.org/analysis/2026/10/08/tigray-faces-double-catastrophe-war-and-worsening-hunger)
+
+---
+
+- ### [The New Humanitarian – _Ethiopia-Eritrea: Commission rules on border war claims_](https://thenewhumanitarian.org/report/57646/ethiopia-eritrea-commission-rules-border-war-claims)
 
 ---
 
@@ -1889,5 +1921,17 @@ the goal is to have an organized, visible, and accessible collection of resource
 ---
 
 - ### [Ethiopia's Tigray rebels urged to disarm as commander vows to fight on](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/23/ethiopias-tigray-rebels-urged-to-disarm-as-commander-vows-to-fight-on)
+
+---
+
+- ### [Peasant Resistance in Ethiopia: The Case of Weyane (Gebru Tareke)](https://cambridge.org/core/journals/journal-of-african-history/article/peasant-resistance-in-ethiopia-the-case-of-weyane/20FBA7FC07DB0B41A9D89075BE20D2B6)
+
+---
+
+- ### [Ethiopia: Tigray (Federal Research Division)](https://countrystudies.us/ethiopia/25.htm)
+
+---
+
+- ### [Unearthed evidence maps out Western Tigray dispute (Jan Nyssen)](https://ethiopia-insight.com/2022/05/13/unearthed-evidence-maps-out-western-tigray-dispute)
 
 ---
