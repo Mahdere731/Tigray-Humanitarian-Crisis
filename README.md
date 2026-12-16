@@ -173,7 +173,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 ---
 
-## Map Visualizations
+## QGIS Map Visualizations
 
 ### Food Insecurity Severity Across Tigray Zones
 
