@@ -1,0 +1,39 @@
+## Statistical Analysis
+
+The charts below come from the zone-level indicators in [`statistics/Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx). The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern) and uses the same compiled data as the maps above. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
+
+**Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), shares and ratios, z-scores (`STANDARDIZE`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
+
+---
+
+### Composite Severity Index by Zone
+
+![Composite Severity Index by Zone](statistics/charts/Tigray_Severity_Index_by_Zone.png)
+
+_This chart ranks the six zones by a single 0–100 score that combines five humanitarian indicators._
+
+- **Takeaway:** Western (77.2) and Northwestern (71.2) are the most severe. Eastern (61.8), Central (59.0) and Southeastern (55.4) follow, and Southern (45.0) is the least severe. That is a 32-point gap between the highest and lowest zones.
+- **How it was calculated:** each zone's score is the equal-weighted average of five measures, all set so that higher means worse: Food Need, Medical Need, Access Constraint, (100 − % Health Facilities Operational) and (100 − % Markets Functional). Zones were ranked with `RANK.EQ`.
+- **Why it matters:** the index condenses five separate measures into one comparable score. It shows where conditions overlap most severely, which can help prioritize humanitarian attention.
+
+---
+
+### Severity vs Displacement
+
+![Severity vs Displacement](statistics/charts/Tigray_Severity_vs_Displacement.png)
+
+_This chart compares each zone's severity score with the number of displaced people per 1,000 residents._
+
+- **Takeaway:** zones with higher severity scores also have far higher displacement. The relationship is strong and positive (r = 0.96, R² = 0.93), rising from Southern (45.0, 114 per 1,000) to Western (77.2, 512 per 1,000).
+- **How it was calculated:** Pearson correlation (`CORREL`) between the Severity Index and IDPs per 1,000 residents (IDP count ÷ population × 1,000), with a linear trendline.
+- **Why it matters:** displacement is **not** one of the five inputs to the index. The close match therefore works as an independent check: the index lines up with a separate measure of crisis impact.
+
+---
+
+### Operational Health Facilities vs Medical Need
+
+![Health Facilities vs Medical Need](statistics/charts/Tigray_Health_Facilities_vs_Medical_Need.png)
+
+_This chart compares the share of health facilities still operating with the level of medical need in each zone._
+
+- **Takeaway:** the fewer
