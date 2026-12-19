@@ -57,6 +57,15 @@ The library can be browsed two ways:
 
 ---
 
+### Statistical Analysis
+
+A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and supporting reporting from the Reference Library.
+
+- ### [Statistics and Graph Analysis](./statistics/analysis.md)
+  ***
+
+---
+
 ## Repository Structure
 
 ```text
@@ -100,6 +109,44 @@ statistics/
 scripts/
 ├── sync_references.py
 └── tigray_analysis.py
+```
+
+---
+
+## Automated Reference Sync
+
+The repository includes a deterministic Python sync utility that scans in-repo Markdown content for article URLs and appends any missing references to the reference library.
+
+- Script: `scripts/sync_references.py`
+- Primary library target: `references/Reference-Library.md`
+- Machine-readable report: `references/reference-sync-report.json`
+- Workflow: `.github/workflows/sync-references.yml`
+
+### How it works
+
+1. Scans all `.md` and `.markdown` files in the repository.
+2. Extracts URLs from Markdown and plain-text links.
+3. Normalizes URLs for deduplication (lowercased host, strips tracking query params, trims trailing slashes, removes fragments).
+4. Compares extracted URLs to every URL already in `references/`, so a link already in the library is never added twice.
+5. Skips anything listed in `references/sync-ignore.txt` (badges, license links, and known duplicates).
+6. Adds only missing URLs to the inferred section of `references/Reference-Library.md`, in the library's `Publisher – _Headline_` format.
+7. If no section can be determined, adds the entry under `# Needs Review` for manual placement.
+8. Writes a JSON report with totals for found, already present, added, duplicates skipped, and links needing review.
+
+### Category determination
+
+Categories are inferred from the existing `Reference-Library.md` structure by mapping source domains already present in each section. New URLs are placed based on that domain-to-section mapping. No network calls are used.
+
+### Run locally
+
+```bash
+python scripts/sync_references.py
+```
+
+Optional dry run:
+
+```bash
+python scripts/sync_references.py --dry-run
 ```
 
 ### Safety behavior
@@ -147,6 +194,13 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 - Graduated symbology was used to represent relative intensity across areas rather than a single absolute value
 - Each thematic layer was exported as static PNG outputs with consistent map extent and styling
 
+### Excel
+
+- The same zone-level data was analyzed in Excel with live formulas, so every result can be traced back to its inputs
+- Descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`) and z-scores (`STANDARDIZE`)
+- Pearson correlations between indicators (`CORREL`) and population-weighted averages (`SUMPRODUCT`)
+- The workbook is available at [`statistics/Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
+
 ---
 
 ## QGIS Map Visualizations
@@ -191,9 +245,39 @@ _This map shows reported levels of market functionality across Tigray zones, ind
 
 ---
 
+## Statistical Analysis
+
+Key results from the zone-level statistical analysis. The full write-up, with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
+
+### Composite Severity Index by Zone
+
+![Composite Severity Index by Zone](statistics/charts/Composite_Severity_Index_by_Zone.png)
+
+_Western (77.2) and Northwestern (71.2) score as the most severe zones on a 0–100 index combining food need, medical need, access constraints, health facility and market functionality._
+
+---
+
+### Severity vs Displacement
+
+![Severity vs Displacement](statistics/charts/Severity_vs_Displacement.png)
+
+_Zones with higher severity scores have far higher displacement (r = 0.96). Displacement is not part of the index, so this works as an independent check._
+
+---
+
+### Fewer Working Health Facilities, Higher Medical Need
+
+![Fewer Working Health Facilities, Higher Medical Need](statistics/charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
+
+_The fewer health facilities that are operating, the higher the medical need (r = −0.98), the strongest relationship in the dataset._
+
+➡️ **[See all seven charts and the full analysis](statistics/analysis.md)**
+
+---
+
 ## Why This Analysis Matters
 
-This project demonstrates how geographical analysis can be utilized to explore humanitarian conditions in data-constrained and conflict-affected settings. By combining Python-based data preparation with GIS visualization, this analysis highlights geographical disparities while being careful to avoid over-interpretation of incomplete or uncertain data in order to bring proper awareness of the humanitarian situation in the region.
+This project demonstrates how geographical analysis can be utilized to explore humanitarian conditions in data-constrained and conflict-affected settings. By combining Python-based data preparation, GIS visualization, and statistical analysis in Excel, this analysis highlights geographical disparities while being careful to avoid over-interpretation of incomplete or uncertain data in order to bring proper awareness of the humanitarian situation in the region.
 
 ---
 
@@ -202,6 +286,7 @@ This project demonstrates how geographical analysis can be utilized to explore h
 - Pre-2020 subnational humanitarian data availability is limited
 - Reporting constraints during conflict affect completeness of data
 - Maps represent relative patterns, not exact measurements
+- The statistical analysis covers six zones, so correlations describe patterns in this data rather than tested or causal relationships
 - Certain crisis dimensions are discussed contextually rather than geographically for clarity and to avoid misrepresentation
 
 ---
