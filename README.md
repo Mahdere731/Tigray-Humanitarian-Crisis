@@ -247,7 +247,7 @@ _This map shows reported levels of market functionality across Tigray zones, ind
 
 ## Statistical Analysis
 
-Key results from the zone-level statistical analysis. The full write-up, with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
+Key results from the zone-level statistical analysis. The full analysis with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
 
 ### Composite Severity Index by Zone
 
