@@ -204,6 +204,14 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+- ### [Médecins Sans Frontières – _Médecins Sans Frontières – Helping a health system recover from war in Tigray, Ethiopia_](https://doctorswithoutborders.org/latest/helping-health-system-recover-war-tigray-ethiopia)
+
+---
+
+- ### [Médecins Sans Frontières – _Médecins Sans Frontières – Widespread destruction of health facilities in Ethiopia's Tigray region (15 March 2021)_](https://doctorswithoutborders.org/latest/widespread-destruction-health-facilities-ethiopias-tigray-region)
+
+---
+
 ## **World Health Organization (WHO)**
 
 - ### [World Health Organization – _Crisis in Northern Ethiopia_](https://www.who.int/emergencies/situations/crisis-in-tigray-ethiopia)

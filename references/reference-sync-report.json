@@ -1,16 +1,17 @@
 {
-  "generated_at_utc": "2026-12-19T17:21:35.335307+00:00",
+  "generated_at_utc": "2026-12-19T17:23:38.453303+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
-  "total_references_found": 209,
+  "total_references_found": 211,
   "already_present": 209,
-  "added": 0,
-  "skipped_duplicates": 137,
+  "added": 2,
+  "skipped_duplicates": 161,
   "uncategorized_unknown": 0,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
   ],
   "scanned_markdown_files": [
+    "Data/Data Sources.md",
     "README.md",
     "references/Reference-Library.md",
     "reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md",
@@ -18,6 +19,11 @@
     "statistics/charts/README.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {},
-  "modified_references_file": false
+  "added_by_category": {
+    "**Médecins Sans Frontières (Doctors Without Borders)**": [
+      "https://doctorswithoutborders.org/latest/helping-health-system-recover-war-tigray-ethiopia",
+      "https://doctorswithoutborders.org/latest/widespread-destruction-health-facilities-ethiopias-tigray-region"
+    ]
+  },
+  "modified_references_file": true
 }
