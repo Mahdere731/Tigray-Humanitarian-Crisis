@@ -6,20 +6,23 @@
 
 ## Project Overview
 
-This repository presents a geographical analysis of humanitarian conditions in the Tigray region, combining geospatial visualization with data preparation and exploratory analysis. The goal is to examine geographical patterns in food insecurity, internal displacement, medical access constraints, and health facility functionality during the crisis period, while also acknowledging the limitations of humanitarian data availability.
+The repository presents a geographical analysis of humanitarian challenges in the region of Tigray where geospatial mapping of data as well as preparation and exploratory analysis is applied. The main goal of the project is to study spatial distribution of food insecurity, internally displaced people, obstacles of access to health services and functionality of health services. At the same time, it takes into account data shortages regarding the humanitarian crisis.
 
-This goal is addressed through the use of multiple geographical layers, which are visually and analytically compared to identify overlapping and divergent patterns across the study area.
+The goal is addressed by multiple geographical layers for comparative analysis both in visual terms and as to spatial dynamics to determine spatial overlap and contrast.
 
-Rather than attempting to map all crisis points, this project uses a focused set of data and complements the maps with contextual analysis of broader systemic impacts such as agriculture disruption and market access constraints.
+It must be mentioned that the project did not attempt to depict all possible locations affected by the humanitarian crisis, but concentrated its attention on certain geo data made available at the time of analysis and the visual data layers are supplemented by analysis of wider system effects (such as disruption of agricultural activities and market access barriers).
 
 ---
 
 ## Key Findings
 
-- **Western and Northwestern Tigray are the most severely affected zones**, scoring 77.2 and 71.2 on a 0–100 composite severity index; Southern scores lowest (45.0).
-- **Severity and displacement rise together (r = 0.96).** Displacement is not part of the index, so this is an independent check on it.
-- **Health system collapse tracks medical need (r = −0.98).** Zones with fewer working health facilities have higher medical need.
-- **Displacement is concentrated, not proportional to population.** Western Tigray holds 13.2% of the population but accounts for 25.9% of IDPs; zone size shows no relationship with IDP counts (r = 0.03).
+- **Western and Northwestern Tigray are the most severely impacted zones** compared to others (scores of 77.2 and 71.2, respectively) in contrast to Southern Tigray, which has the least (45.0).
+  
+- **There is a strong positive relationship between severity and displacement (r = 0.96).** Note again, Displacement is not part of the index, but we have an external indicator in displacement as shown above.
+  
+- **Health system collapse tracks medical need (r = -0.98).** Zones with reduced working health facilities are seen to show a higher need for medical support.
+  
+- **Displacement is highly clustered, not proportional to population distribution.** The Western Zone of Tigray represents approximately 13.2% of the total population of the region and yet accounts for over 25.9% of the internally displaced persons (IDPs). There is no correlation between the area of zones and the number of IDPs (r = 0.03).
 
 _Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
 
@@ -29,7 +32,7 @@ _Based on six zones; these are descriptive patterns, not causal claims. See the 
 
 ### Tigray Conflict Timeline
 
-A detailed chronological timeline documenting key political, military, and humanitarian events of the Tigray War (2020–present), including the renewed war of 2026. It opens with a Historical Background section (1872–2000) covering the shift of power away from Tigray, the 1943 First Woyane and the British bombing of Tigray, the Derg era and the Hawzen massacre, and the 1998–2000 Ethiopia–Eritrea war. The timeline compiles investigations from international organizations, humanitarian reports, investigative journalism, and advocacy documentation to provide context on major incidents including civilian massacres, infrastructure destruction, humanitarian access restrictions, displacement, and military developments throughout the conflict.
+A thorough chronology of events from the Tigray conflict, from 2020 to today, with additional details about the conflict in 2026. This section includes a Historical Background section spanning from 1872 through to 2000 which outlines the power dynamics in Tigray from 1872, the First Woyane (1943) and the British aerial attacks against Tigray, the time of the Derg regime and the Hawzen massacre, and the Ethiopia-Eritrea war from 1998 to 2000. The timeline also draws on materials published by various international bodies, humanitarian reports, investigative journalists, and civil society actors, offering insight into important moments from the war including massacres against civilians, the destruction of infrastructure, access to humanitarian aid, and other related events from the conflict itself.
 
 - ### [Tigray Conflict Timeline](./timeline/Tigray%20Conflict%20Timeline.md)
   ***
@@ -70,7 +73,7 @@ The library can be browsed two ways:
 
 ### Statistical Analysis
 
-A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and supporting reporting from the Reference Library.
+This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics to a composite severity index, displacement ratios, z-scores and correlations between indicators of the humanitarian crisis. Each of the 7 figures includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
   ***
@@ -79,9 +82,9 @@ A zone-level statistical analysis built in Excel from the same data as the QGIS 
 
 ## Hitsats IDP Center Crisis
 
-Information is sourced through reported humanitarian conditions in Tigray, including the dire situation at the Hitsats internally displaced persons (IDP) center in Northwestern Tigray, which shelters people expelled from Western Tigray during the war. In December 2025, Addis Standard, citing local media, reported that more than 1,700 IDPs at Hitsats were in critical condition amid severe hunger, malnutrition and a lack of medical care, with elderly people, women, and children especially affected. By March 2026, camp officials told Addis Standard that at least 333 displaced people had died at Hitsats since May 2025 from hunger and lack of medicine, as humanitarian assistance remained insufficient and access continued to be constrained.
+The information is sourced from reports related to the current humanitarian situation in Tigray including the situation at the Hitsats IDP center in the Northwestern part of Tigray which takes shelter to people forced to move from Western Tigray. In December 2025, Addis Standard quoted local reports saying that at that time over 1,700 people in critical condition could be found in Hitsats; people were facing hunger, malnutrition, and lack of medicines. By March 2026, the people running the camp informed Addis Standard that over the course of six months from May 2025 till March 2026, 333 people died because of the lack of food and medicines in Hitsats.
 
-These circumstances illustrate the severe humanitarian impacts of conflict-related access constraints and infrastructure breakdown which tell us these cases aren't isolated circumstances. They provide an important background for interpreting the geographical patterns of displacement, food insecurity, and medical need presented in this analysis.
+These events underline the profound humanitarian implications resulting from limitations with regard to access as well as the collapse of services and infrastructure, suggesting that they are not isolated events. This is useful for interpreting spatial patterns and the levels of displacement, food insecurity, and need.
 
 ### [Addis Standard (22 December 2025). Over 1,700 IDPs at Hitsats Center in Tigray in Critical Condition Amid Severe Hunger, Lack of Medical Care.](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care/)
 
@@ -172,7 +175,7 @@ Key results from the zone-level statistical analysis. The full write-up, with al
 
 ![Composite Severity Index by Zone](statistics/charts/Composite_Severity_Index_by_Zone.png)
 
-_Western (77.2) and Northwestern (71.2) score as the most severe zones on a 0–100 index combining food need, medical need, access constraints, health facility and market functionality._
+_Western (77.2) and Northwestern (71.2) scored the highest on a 0–100 scale that took into account food need, medical need, access constraints, health facilities and market functionality._
 
 ---
 
@@ -180,7 +183,7 @@ _Western (77.2) and Northwestern (71.2) score as the most severe zones on a 0–
 
 ![Severity vs Displacement](statistics/charts/Severity_vs_Displacement.png)
 
-_Zones with higher severity scores have far higher displacement (r = 0.96). Displacement is not part of the index, so this works as an independent check._
+_Zones that had the highest scores were also associated with much higher displacement (r = 0.96). However, note that displacement was not included as part of the index, thereby making this a good independent check._
 
 ---
 
@@ -188,7 +191,7 @@ _Zones with higher severity scores have far higher displacement (r = 0.96). Disp
 
 ![Fewer Working Health Facilities, Higher Medical Need](statistics/charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
 
-_The fewer health facilities that are operating, the higher the medical need (r = −0.98), the strongest relationship in the dataset._
+_In the dataset, the strongest relationship was between the availability of health facilities and the level of medical need (r = −0.98)._
 
 ➡️ **[See all seven charts and the full analysis](statistics/analysis.md)**
 
@@ -196,7 +199,7 @@ _The fewer health facilities that are operating, the higher the medical need (r 
 
 ## Why This Analysis Matters
 
-This project demonstrates how geographical analysis can be utilized to explore humanitarian conditions in data-constrained and conflict-affected settings. By combining Python-based data preparation, GIS visualization, and statistical analysis in Excel, this analysis highlights geographical disparities while being careful to avoid over-interpretation of incomplete or uncertain data in order to bring proper awareness of the humanitarian situation in the region.
+This project shows us how to apply geographical analysis to examine the state of humanitarian crisis in data deficient and conflict situations. Using Python, GIS visualizations, and Excel for data preparation and statistical analysis, it provides insights about the geography of the situation with a caveat about potential misinterpretation of limited or unclear data in order to raise consciousness about the plight of the people in the region.
 
 ---
 
