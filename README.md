@@ -125,12 +125,6 @@ Categories are inferred from the existing `Reference-Library.md` structure by ma
 python scripts/sync_references.py
 ```
 
-Optional dry run:
-
-```bash
-python scripts/sync_references.py --dry-run
-```
-
 ### Safety behavior
 
 - Never deletes existing reference files.
