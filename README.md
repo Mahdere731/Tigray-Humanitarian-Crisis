@@ -94,35 +94,12 @@ statistics/
     ├── Correlation_Between_Humanitarian_Indicators.png
     ├── Displacement_Ratio_by_Zone.png
     ├── Displacement_Relative_to_Average_z-score.png
-
-## Automated Reference Sync
-
-The repository includes a deterministic Python sync utility that scans in-repo Markdown content for article URLs and appends any missing references to the reference library.
-
-- Script: `scripts/sync_references.py`
-- Primary library target: `references/Reference-Library.md`
-- Machine-readable report: `references/reference-sync-report.json`
-- Workflow: `.github/workflows/sync-references.yml`
-
-### How it works
-
-1. Scans all `.md` and `.markdown` files in the repository.
-2. Extracts URLs from Markdown and plain-text links.
-3. Normalizes URLs for deduplication (lowercased host, strips tracking query params, trims trailing slashes, removes fragments).
-4. Compares extracted URLs to every URL already in `references/`, so a link already in the library is never added twice.
-5. Skips anything listed in `references/sync-ignore.txt` (badges, license links, and known duplicates).
-6. Adds only missing URLs to the inferred section of `references/Reference-Library.md`, in the library's `Publisher – _Headline_` format.
-7. If no section can be determined, adds the entry under `# Needs Review` for manual placement.
-8. Writes a JSON report with totals for found, already present, added, duplicates skipped, and links needing review.
-
-### Category determination
-
-Categories are inferred from the existing `Reference-Library.md` structure by mapping source domains already present in each section. New URLs are placed based on that domain-to-section mapping. No network calls are used.
-
-### Run locally
-
-```bash
-python scripts/sync_references.py
+    ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
+    ├── Severity_vs_Displacement.png
+    └── Share_of_Population_vs_Share_of_IDPs.png
+scripts/
+├── sync_references.py
+└── tigray_analysis.py
 ```
 
 ### Safety behavior
