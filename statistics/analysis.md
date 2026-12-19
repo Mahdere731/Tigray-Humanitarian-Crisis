@@ -1,6 +1,6 @@
 # Statistics and Graph Analysis
 
-The charts below come from the zone-level indicators in [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx). The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern). Its values come from HDX (Humanitarian Data Exchange) datasets and the other humanitarian sources used for the project's QGIS heat maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
+The charts below come from the zone-level indicators in [`Tigray_Zone_Statistics-Github.v1.xlsx`](Tigray_Zone_Statistics-Github.v1.xlsx). The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern). Its values come from HDX (Humanitarian Data Exchange) datasets and the other humanitarian sources used for the project's QGIS heat maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
 
 **Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), shares and ratios, z-scores (`STANDARDIZE`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
 
