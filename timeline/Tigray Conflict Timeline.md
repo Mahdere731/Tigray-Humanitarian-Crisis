@@ -92,9 +92,9 @@ _**Sources**_
 
 ### _1998–2000 – The Ethiopia–Eritrea War_
 
-In May 1998, war erupted between Ethiopia and Eritrea around the disputed border town of Badme in Tigray. Most conflict took place in northern Tigray, and tens of thousands were killed on both sides before the ceasefire of June 2000 and the signing of the Algiers Agreement later that year. In 2005, the Eritrea–Ethiopia Claims Commission concluded that Eritrea had breached international law by waging war in May 1998.
+In May 1998, war broke out between Ethiopia and Eritrea over the border town of Badme in Tigray. Much of the fighting took place along Tigray's northern border, and tens of thousands of people were killed on both sides before a ceasefire in June 2000 and the Algiers Agreement that December. In 2005, the Eritrea–Ethiopia Claims Commission ruled that Eritrea had violated international law by attacking Ethiopia in May 1998.
 
-The war led to a legacy of mutual animosity between Eritrea's government and the TPLF. With the announcement of Prime Minister Abiy Ahmed's peace deal with Eritrea in 2018, Eritrean troops were deployed alongside the federal government in the war on Tigray in 2020.
+The war left lasting hostility between Eritrea's government and the TPLF. After Prime Minister Abiy Ahmed made peace with Eritrea in 2018, Eritrean forces joined the federal government in the 2020 war on Tigray.
 
 _**Sources**_
 
@@ -108,13 +108,13 @@ _**Sources**_
 
 ## _2018–2020 – Rising Political Tensions_
 
-In the years before the Tigray War, the federal government of Ethiopia, and the regional administration of Tigray, experienced an intense period of conflict and rivalry.
+In the years leading up to the Tigray War, tension between the federal government of Ethiopia and the regional government of Tigray reached unprecedented levels.
 
-The agreement signed by Ethiopia and Eritrea in 2018 marked the closure of years of enmity.
+The peace agreement signed between Ethiopia and Eritrea in 2018 marked an end to years of animosity between the two nations.
 
-After the agreement, senior representatives from both countries had a number of interactions with officials from various locations including military installations. Many people saw the agreement as an achievement with regards to restoring regional stability, which was demonstrated when Abiy Ahmed received the Nobel Prize.
+Following the signing of the peace agreement, representatives from both countries conducted several high-level meetings with high-ranking officials visiting military bases and other strategic areas. In the eyes of many, the peace agreement represented an accomplishment in restoring regional stability, and Prime Minister Abiy Ahmed received the Nobel Peace Prize, but that only added more concern for leaders in Tigray.
 
-Before the start of hostilities, tensions between the TPLF-led regional regime in Tigray and Ethiopia's federal leadership were apparent in a huge public demonstration held in Mekelle in support of Ethiopia and Eritrea's peace efforts. Speaking to the crowd, Debretsion Gebremichael the president of the Tigray region stressed respect for the constitutional order while warning Ethiopia that either it will live together or break down. This was another indication of the rising tensions regarding matters of authority, federalism and political vision in the lead-up to the conflict.
+Political tensions between the TPLF-led regional leadership in Tigray and the federal government were already visible before the outbreak of war. During a large public rally in Mekelle held in support of the Ethiopia-Eritrea peace process, Debretsion Gebremichael the president of the Tigray region emphasized for constitutional order and warned that Ethiopia must either live together with respect or risk disintegration. This reflected growing disagreement over power, federalism, and political direction in the period leading up to the conflict.
 
 _Borkena (2018). [Debretsion Mekelle Rally Speech](https://borkena.com/2018/07/28/we-live-together-with-respect-or-disintegrate-debretsion-at-mekelle-rally/)_
 ---
