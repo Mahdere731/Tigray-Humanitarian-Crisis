@@ -1,4 +1,3 @@
-
 # Data Sources
 
 This page lists the datasets, assessments and reports behind the project's QGIS maps, the Excel statistical workbook, the written [humanitarian assessment](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) and the [statistical analysis](../statistics/analysis.md). It follows the same structure as the assessment's _Sources Cited_ section. Every source here is also in the project's [Reference Library](../references/Reference-Library.md).
