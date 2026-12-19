@@ -1,6 +1,6 @@
 # Statistics and Graph Analysis
 
-The charts below come from the zone-level indicators in Tigray_Zone_Statistics. The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern) and uses the same compiled data as the project maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
+The charts below come from the zone-level indicators in Tigray Zone Statistics. The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern) and uses the same compiled data as the project maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
 
 **Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), shares and ratios, z-scores (`STANDARDIZE`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
 
