@@ -85,10 +85,15 @@ maps/
     ├── Tigray_Health_Facilities_Operational.png
     ├── Tigray_IDP_Distribution.png
     └── Tigray_Medical_Needs.png
-scripts/
-├── sync_references.py
-└── tigray_analysis.py
-```
+statistics/
+├── analysis.md
+├── Tigray_Zone_Statistics.xlsx
+└── charts/
+    ├── README.md
+    ├── Composite_Severity_Index_by_Zone.png
+    ├── Correlation_Between_Humanitarian_Indicators.png
+    ├── Displacement_Ratio_by_Zone.png
+    ├── Displacement_Relative_to_Average_z-score.png
 
 ## Automated Reference Sync
 
