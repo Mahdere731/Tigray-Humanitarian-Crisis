@@ -1,6 +1,6 @@
 # Statistics and Graph Analysis
 
-The charts below come from the zone-level indicators in [`Tigray_Zone_Statistics-Github.v1.xlsx`](Tigray_Zone_Statistics-Github.v1.xlsx). The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern). Its values come from HDX (Humanitarian Data Exchange) datasets and the other humanitarian sources used for the project's QGIS heat maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
+The charts below come from the zone-level indicators in [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx). The workbook covers six zones (Western, Northwestern, Central, Eastern, Southeastern, Southern). Its values come from HDX (Humanitarian Data Exchange) datasets and the other humanitarian sources used for the project's QGIS heat maps. Every value comes from a live Excel formula, so each result can be traced back to its inputs.
 
 **Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), shares and ratios, z-scores (`STANDARDIZE`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
 
@@ -69,7 +69,7 @@ _This chart shows how each zone's share of IDPs compares with its share of the p
 - **Takeaway:** only Western (1.96) and Northwestern (1.41) are above 1.0. Western's share of displacement is almost twice its share of the population. Eastern (0.90), Central (0.79), Southeastern (0.79) and Southern (0.44) are below it.
 - **How it was calculated:** Displacement Ratio = Share of IDPs ÷ Share of Population.
 - **Why it matters:** the ratio sums up displacement imbalance in one number per zone. It points to the western zones as the center of displacement, consistent with the conflict reporting documented in the [timeline](../timeline/Tigray%20Conflict%20Timeline.md).
-- **Context from documented reporting:** displaced people are concentrated in particular areas. [ReliefWeb (April 2025)](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025) reported that about 760,000 people remained displaced in Tigray. The Northwestern Zone hosted about 40% of them, many in overcrowded collective centers and in schools still used as shelters, which disrupts education for thousands of children.
+- **Context from documented reporting:** both zones above 1.0 are central to documented displacement. For Western Tigray, [Human Rights Watch](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone) documented the forced expulsion of hundreds of thousands of Tigrayan civilians from November 2020. For the Northwestern Zone, [ReliefWeb (April 2025)](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025) reported that it hosted about 40% of the roughly 760,000 people still displaced in Tigray, many in overcrowded collective centers and in schools still used as shelters, which disrupts education for thousands of children.
 
 ---
 
