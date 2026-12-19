@@ -230,6 +230,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+- ### [World Food Programme – _WFP_](https://wfp.org/)
+
+---
+
 ## **United Nations Office for the Coordination of Humanitarian Affairs (OCHA)**
 
 - ### [OCHA – _Ethiopia Humanitarian Needs Overview_ (2024)](https://www.unocha.org/publications/report/ethiopia/ethiopia-humanitarian-needs-overview-2024-february-2024)
