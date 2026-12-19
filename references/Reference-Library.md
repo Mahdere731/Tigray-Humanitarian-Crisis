@@ -2090,3 +2090,7 @@ the goal is to have an organized, visible, and accessible collection of resource
 - ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data)
 
 ---
+
+- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
+
+---
