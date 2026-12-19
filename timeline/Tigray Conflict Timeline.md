@@ -2,21 +2,21 @@
 
 ## Overview
 
-This project documents the major humanitarian repercussions, human rights abuses, and civilian suffering reported during the Tigray War (2020–present), including the renewed fighting of 2026. A Historical Background section (1872–2000) explains the longer history behind the conflict. The goal of this project is to increase awareness and provide accessible information about the conflict and its effects on the civilian population in Tigray.
+This project outlines the most significant humanitarian consequences, human rights violations and civilian suffering that have been documented throughout the Tigray War (2020–present), particularly the latest cycle of violence in 2026. An Historical Background section from 1872 to 2000 outlines the historical context that preceded the conflict. The purpose of this project is to raise awareness and make information accessible regarding this conflict, and to the civilian population in Tigray.
 
-The project compiles publicly available investigations, humanitarian reports, and research from international human rights organizations, humanitarian agencies, investigative journalism, and Tigrayan advocacy groups.
+The project consists of publicly released reports from humanitarian bodies, NGOs, research reports and human rights organisations, along with investigative journalism and the advocacy organisations from Tigray.
 
-By organizing this information into one digital platform, this project aims to make credible information easier to access for students, researchers, and anyone interested in understanding the humanitarian crisis in Tigray.
+By curating the information on this single digital platform, this project seeks to enhance access to reliable information for students, researchers and those seeking knowledge on the Tigray humanitarian catastrophe.
 
 ---
 
 ## Historical Background: How We Got Here
 
-The 2020–present war did not begin in a vacuum. Historians describe Tigray's relationship with the central Ethiopian state since the late 19th century as one of repeated conflict, loss of territory, and marginalization. The events below provide the background for understanding the current war.
+The current war did not come to be out of nowhere. Historians have described the relationship between Tigray and the Ethiopian central state since the late nineteenth century as filled with repeated conflict, loss of lands, and being sidelined. The following historical events will be important to have a full understanding of the war.
 
 ### _1872–1889 – Emperor Yohannes IV and the Shift of Power to Shewa_
 
-Emperor Yohannes IV, a Tigrayan, ruled Ethiopia from 1872 until he was killed fighting Mahdist forces at the Battle of Metemma in 1889. After his death, Menelik II of Shewa became emperor and the centre of power moved south. In 1889 Menelik signed the Treaty of Wuchale with Italy, ceding northern highland territory that later became the Italian colony of Eritrea. Historians identify this period as the beginning of Tigray's political marginalization within Ethiopia. According to Omna Tigray, Menelik II also incorporated the Tigrayan districts of Wolkait and Tsegede into the Amharic-speaking province of Begemder (Gondar). Earlier European maps support Tigray's historical claim to the west: according to Ghent University geographer Jan Nyssen, an 1849 map by the German cartographer Handtke shows "Walkayt" (Wolkait) within "Tigre", as do earlier maps by Weiland (1841) and Bonne. Nyssen also writes that Menelik II and Haile Selassie redrew provincial boundaries to reward allies, regardless of who lived there.
+Emperor Yohannes IV, a Tigrayan, led Ethiopia between 1872 and his death at the Battle of Metemma fighting Mahdist armies in 1889. When he died, he was succeeded as emperor by Menelik II of Shewa, shifting Ethiopia's political center of power further south. The same year, Menelik signed the Treaty of Wuchale with Italy which led to an area in northern highlands becoming Eritrea and a colony of Italy. According to historians, this was when Tigray began to become politically insignificant in Ethiopia. Omna Tigray says that Menelik II added Wolkait and Tsegede districts of Tigray to the province of Begemder, or Gondar, in the Amharic-speaking area. According to geographer Jan Nyssen of Ghent University, the German map of Handtke from 1849 and maps by Weiland from 1841, and also by Bonne, depict "Walkayt" (Wolkait) being part of "Tigre" (Tigray). In addition, Nyssen also comments that Menelik II and Haile Selassie drew provincial boundaries not necessarily by taking into account whose area they were.
 
 _**Sources**_
 
@@ -40,7 +40,7 @@ In 1943, Tigrayans rose up against Emperor Haile Selassie's centralizing rule, h
 
 Unable to defeat the revolt on the ground, Haile Selassie turned to Britain. Royal Air Force aircraft flown from Aden bombed Mekelle in September–October 1943, causing heavy damage; Omna Tigray reports that Hintalo and Corbetta were also bombed and that thousands of civilians were killed. The revolt was crushed by November 1943.
 
-After the Woyane, according to Omna Tigray, Haile Selassie annexed parts of Southern Tigray to Amharic-speaking provinces and kept Menelik II's annexation of Western Tigray in place. Before 1991, Raya-Azebo remained part of Tigray province, while neighbouring Raya-Kobo belonged to the multiethnic, Amharic-dominated province of Wollo, which was ruled by Haile Selassie's son, Crown Prince Asfaw Wossen (later Amha Selassie). In the west, Wolkait, Tsegede, Tselemti and Kafta-Humera were part of Gondar province until 1991. Even an Amhara scholar who argues these areas belong to Amhara acknowledges that Tigrayans were the dominant population in Raya and Wolkait while they were administered by Wollo and Gondar.
+Following the period of Woyane, as stated by Omna Tigray, Haile Selassie included parts of Southern Tigray under Amharic speaking provinces and continued keeping Menelik II's inclusion of Western Tigray within Tigray province. As far back as 1991, Raya Azebo was among the provinces that were incorporated into Tigray while the neighboring Raya Kobo had been assigned to the multiethnic, Amharic majority Wollo province which was under the rule of Crown Prince Asfaw Wossen, son of Haile Selassie (later known as Amha Selassie). In the west, Wolkait, Tsegede, Tselemti and Kafta-Humera were within the Gondar province until the year of 1991. An Amhara scholar who argues that these regions belong to the Amhara state also recognizes the Tigrayans as a dominant ethnic group in Raya and Wolkait, but under the control of Wollo and Gondar provinces at the time.
 
 _**Sources**_
 
@@ -69,9 +69,11 @@ _**Sources**_
 
 ### _1974–1991 – The Derg, Famine as a Weapon, and the Hawzen Massacre_
 
-In 1974 the Derg military junta overthrew Haile Selassie. The Tigray People's Liberation Front (TPLF) was founded in 1975 and fought the Derg for the next sixteen years. Human Rights Watch's 1991 report _Evil Days_ found that the government of Mengistu Haile Mariam was directly responsible for the deaths of at least half a million Ethiopian civilians, including through counterinsurgency tactics that turned the 1983–1985 famine in Tigray and the north into a weapon of war.
+In 1974, the Derg military junta deposed Haile Selassie. In 1975, the Tigray People's Liberation Front was formed and spent sixteen years fighting against the Derg.
 
-On June 22, 1988, Ethiopian air force jets and helicopter gunships bombed the crowded market in Hawzen, Tigray. Human Rights Watch described the massacre of over 1,000 civilians as a particularly brutal example of the government's bombing campaign against civilians; other estimates range from 1,800 to 2,500 killed. The Derg fell in May 1991 to the TPLF-led EPRDF coalition.
+Human Rights Watch stated in the 1991 report, _Evil Days_, that Mengistu Haile Mariam government caused the death of no less than half a million Ethiopian civilians, including using counter-insurgency methods which were transformed into an instrument of warfare for the famine of 1983-1985 in Tigray and northern Ethiopia.
+
+On June 22nd, 1988, the Ethiopian Air Force, accompanied by the helicopter gunships, conducted airstrikes in a densely populated marketplace in Hawzen, Tigray. Human Rights Watch reported that the event became one of the most inhumane examples of state-sponsored airstrikes and killed more than 1,000 people; the number of victims has also been assessed as reaching 1,800 to 2,500.
 
 The bombing of the Togoga market in June 2021 took place almost exactly 33 years after Hawzen, and many Tigrayans see the two attacks as part of the same history.
 
@@ -90,9 +92,9 @@ _**Sources**_
 
 ### _1998–2000 – The Ethiopia–Eritrea War_
 
-In May 1998, war broke out between Ethiopia and Eritrea over the border town of Badme in Tigray. Much of the fighting took place along Tigray's northern border, and tens of thousands of people were killed on both sides before a ceasefire in June 2000 and the Algiers Agreement that December. In 2005, the Eritrea–Ethiopia Claims Commission ruled that Eritrea had violated international law by attacking Ethiopia in May 1998.
+In May 1998, war erupted between Ethiopia and Eritrea around the disputed border town of Badme in Tigray. Most conflict took place in northern Tigray, and tens of thousands were killed on both sides before the ceasefire of June 2000 and the signing of the Algiers Agreement later that year. In 2005, the Eritrea–Ethiopia Claims Commission concluded that Eritrea had breached international law by waging war in May 1998.
 
-The war left lasting hostility between Eritrea's government and the TPLF. After Prime Minister Abiy Ahmed made peace with Eritrea in 2018, Eritrean forces joined the federal government in the 2020 war on Tigray.
+The war led to a legacy of mutual animosity between Eritrea's government and the TPLF. With the announcement of Prime Minister Abiy Ahmed's peace deal with Eritrea in 2018, Eritrean troops were deployed alongside the federal government in the war on Tigray in 2020.
 
 _**Sources**_
 
@@ -106,13 +108,13 @@ _**Sources**_
 
 ## _2018–2020 – Rising Political Tensions_
 
-In the years leading up to the Tigray War, tension between the federal government of Ethiopia and the regional government of Tigray reached unprecedented levels.
+In the years before the Tigray War, the federal government of Ethiopia, and the regional administration of Tigray, experienced an intense period of conflict and rivalry.
 
-The peace agreement signed between Ethiopia and Eritrea in 2018 marked an end to years of animosity between the two nations.
+The agreement signed by Ethiopia and Eritrea in 2018 marked the closure of years of enmity.
 
-Following the signing of the peace agreement, representatives from both countries conducted several high-level meetings with high-ranking officials visiting military bases and other strategic areas. In the eyes of many, the peace agreement represented an accomplishment in restoring regional stability, and Prime Minister Abiy Ahmed received the Nobel Peace Prize, but that only added more concern for leaders in Tigray.
+After the agreement, senior representatives from both countries had a number of interactions with officials from various locations including military installations. Many people saw the agreement as an achievement with regards to restoring regional stability, which was demonstrated when Abiy Ahmed received the Nobel Prize.
 
-Political tensions between the TPLF-led regional leadership in Tigray and the federal government were already visible before the outbreak of war. During a large public rally in Mekelle held in support of the Ethiopia-Eritrea peace process, Debretsion Gebremichael the president of the Tigray region emphasized for constitutional order and warned that Ethiopia must either live together with respect or risk disintegration. This reflected growing disagreement over power, federalism, and political direction in the period leading up to the conflict.
+Before the start of hostilities, tensions between the TPLF-led regional regime in Tigray and Ethiopia's federal leadership were apparent in a huge public demonstration held in Mekelle in support of Ethiopia and Eritrea's peace efforts. Speaking to the crowd, Debretsion Gebremichael the president of the Tigray region stressed respect for the constitutional order while warning Ethiopia that either it will live together or break down. This was another indication of the rising tensions regarding matters of authority, federalism and political vision in the lead-up to the conflict.
 
 _Borkena (2018). [Debretsion Mekelle Rally Speech](https://borkena.com/2018/07/28/we-live-together-with-respect-or-disintegrate-debretsion-at-mekelle-rally/)_
 ---
