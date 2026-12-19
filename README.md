@@ -59,7 +59,7 @@ The library can be browsed two ways:
 
 ### Statistical Analysis
 
-A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and supporting reporting from the Reference Library.
+A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and include supporting reports from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
   ***
