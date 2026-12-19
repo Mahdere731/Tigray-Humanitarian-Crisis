@@ -1,11 +1,11 @@
-# Charts and Visualizations
+# Uploaded Charts
 
-The visualizations currently available in this repository are exported map images. Their original files remain in [`maps/exported_maps`](../../maps/exported_maps/); this folder catalogs them without keeping duplicate copies.
+The project graphs are stored in this folder. See the [statistics and graph analysis](../analysis.md) for embedded charts and notes.
 
-- [Food insecurity](../../maps/exported_maps/Tigray_Food_Insecurity.png)
-- [Functional markets](../../maps/exported_maps/Tigray_Functional_Markets.png)
-- [Operational health facilities](../../maps/exported_maps/Tigray_Health_Facilities_Operational.png)
-- [IDP distribution](../../maps/exported_maps/Tigray_IDP_Distribution.png)
-- [Medical needs](../../maps/exported_maps/Tigray_Medical_Needs.png)
-
-See the [statistical analysis](../analysis.md) for embedded maps and interpretation notes.
+- [Composite Severity Index by Zone](Composite_Severity_Index_by_Zone.png)
+- [Correlation Between Humanitarian Indicators](Correlation_Between_Humanitarian_Indicators.png)
+- [Displacement Ratio by Zone](Displacement_Ratio_by_Zone.png)
+- [Displacement Relative to Average (z-score)](Displacement_Relative_to_Average_z-score.png)
+- [Fewer Working Health Facilities, Higher Medical Need](Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
+- [Severity vs Displacement](Severity_vs_Displacement.png)
+- [Share of Population vs Share of IDPs](Share_of_Population_vs_Share_of_IDPs.png)

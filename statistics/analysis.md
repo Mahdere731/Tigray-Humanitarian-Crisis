@@ -1,39 +1,49 @@
-# Statistical Analysis and Visualizations
+# Statistics and Graph Analysis
 
-This page brings together the repository's existing humanitarian visualizations. The available outputs are zone-level thematic maps stored in [`maps/exported_maps`](../maps/exported_maps/); the images below link to those original files rather than duplicating them.
+This page presents the graphs supplied for the project. The image files are stored in [`charts/`](charts/).
 
-## Food insecurity
+## Composite severity index by zone
 
-![Food insecurity across Tigray zones](../maps/exported_maps/Tigray_Food_Insecurity.png)
+![Composite Severity Index by Zone](charts/Composite_Severity_Index_by_Zone.png)
 
-[Open the food insecurity map](../maps/exported_maps/Tigray_Food_Insecurity.png)
+Western has the highest displayed composite severity index (77.2), followed by Northwestern (71.2). Southern has the lowest displayed value (45.0).
 
-## Functional markets
+## Correlation between humanitarian indicators
 
-![Functional markets across Tigray zones](../maps/exported_maps/Tigray_Functional_Markets.png)
+![Correlation Between Humanitarian Indicators](charts/Correlation_Between_Humanitarian_Indicators.png)
 
-[Open the functional markets map](../maps/exported_maps/Tigray_Functional_Markets.png)
+The chart reports correlations across six zones. It shows strong positive associations between the severity index and IDPs per 1,000 residents (r = 0.96), and between access constraints and food need (r = 0.95). The reported correlations are descriptive; with six observations, they should not be interpreted as evidence of causation.
 
-## Health facilities
+## Displacement ratio by zone
 
-![Operational health facilities across Tigray zones](../maps/exported_maps/Tigray_Health_Facilities_Operational.png)
+![Displacement Ratio by Zone](charts/Displacement_Ratio_by_Zone.png)
 
-[Open the operational health facilities map](../maps/exported_maps/Tigray_Health_Facilities_Operational.png)
+The chart uses 1.0 as the equal-share reference. Western (1.96) and Northwestern (1.41) are above that reference; the other four zones are below it.
 
-## Internal displacement
+## Displacement relative to average (z-score)
 
-![Internal displacement across Tigray zones](../maps/exported_maps/Tigray_IDP_Distribution.png)
+![Displacement Relative to Average z-score](charts/Displacement_Relative_to_Average_z-score.png)
 
-[Open the IDP distribution map](../maps/exported_maps/Tigray_IDP_Distribution.png)
+Western (1.67) and Northwestern (0.66) are above the average shown, while the other zones have negative z-scores.
 
-## Medical needs
+## Health facilities and medical need
 
-![Medical needs across Tigray zones](../maps/exported_maps/Tigray_Medical_Needs.png)
+![Fewer Working Health Facilities, Higher Medical Need](charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
 
-[Open the medical needs map](../maps/exported_maps/Tigray_Medical_Needs.png)
+The displayed relationship is negative (r = -0.98, R² = 0.97) across the six zones. This is an exploratory association, not evidence that one indicator caused the other.
 
-## Interpretation and limitations
+## Severity and displacement
 
-The maps support comparison of relative geographical patterns across administrative zones. They should be read as thematic visualizations of the reported indicators, not as precise counts or real-time measurements. As described in the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md), conflict-related reporting gaps and data limitations affect interpretation.
+![Severity vs Displacement](charts/Severity_vs_Displacement.png)
 
-For the chart and visualization file list, see the [charts catalog](charts/README.md).
+The graph shows a positive relationship between severity index and IDPs per 1,000 residents (r = 0.96, R² = 0.93), based on six zones. Interpret it as descriptive rather than causal.
+
+## Share of population and share of IDPs
+
+![Share of Population vs Share of IDPs](charts/Share_of_Population_vs_Share_of_IDPs.png)
+
+This chart compares each zone's share of the population with its share of IDPs, making differences in proportional representation visible.
+
+## Interpretation note
+
+These graphs summarize the displayed zone-level indicators. Their small sample size and the underlying data limitations described in the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) should be kept in mind when drawing conclusions.
