@@ -14,6 +14,17 @@ Rather than attempting to map all crisis points, this project uses a focused set
 
 ---
 
+## Key Findings
+
+- **Western and Northwestern Tigray are the most severely affected zones**, scoring 77.2 and 71.2 on a 0–100 composite severity index; Southern scores lowest (45.0).
+- **Severity and displacement rise together (r = 0.96).** Displacement is not part of the index, so this is an independent check on it.
+- **Health system collapse tracks medical need (r = −0.98).** Zones with fewer working health facilities have higher medical need.
+- **Displacement is concentrated, not proportional to population.** Western Tigray holds 13.2% of the population but accounts for 25.9% of IDPs; zone size shows no relationship with IDP counts (r = 0.03).
+
+_Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
+
+---
+
 ## Project Resources
 
 ### Tigray Conflict Timeline
@@ -59,102 +70,10 @@ The library can be browsed two ways:
 
 ### Statistical Analysis
 
-A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and include supporting reports from the Reference Library.
+A zone-level statistical analysis built in Excel from the same data as the QGIS maps. It covers descriptive statistics, a composite severity index, displacement ratios, z-scores and correlations between humanitarian indicators. Each of the seven charts is explained with its calculation, its significance, and supporting reporting from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
   ***
-
----
-
-## Repository Structure
-
-```text
-README.md
-LICENSE
-requirements.txt
-.github/workflows/
-├── link-checker.yml
-├── prettier.yml
-└── sync-references.yml
-references/
-├── Reference-Library.md
-├── reference-sync-report.json
-└── sync-ignore.txt
-timeline/
-└── Tigray Conflict Timeline.md
-reports/
-└── Tigray_Humanitarian_Assessment_and_Sources/
-    ├── Analysis_of_Humanitarian_Crisis.pdf
-    ├── Tigray - Updated Post-Project Analysis.pdf
-    └── Tigray_Assessment_Analysis.md
-maps/
-└── exported_maps/
-    ├── Tigray_Food_Insecurity.png
-    ├── Tigray_Functional_Markets.png
-    ├── Tigray_Health_Facilities_Operational.png
-    ├── Tigray_IDP_Distribution.png
-    └── Tigray_Medical_Needs.png
-statistics/
-├── analysis.md
-├── Tigray_Zone_Statistics.xlsx
-└── charts/
-    ├── README.md
-    ├── Composite_Severity_Index_by_Zone.png
-    ├── Correlation_Between_Humanitarian_Indicators.png
-    ├── Displacement_Ratio_by_Zone.png
-    ├── Displacement_Relative_to_Average_z-score.png
-    ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
-    ├── Severity_vs_Displacement.png
-    └── Share_of_Population_vs_Share_of_IDPs.png
-scripts/
-├── sync_references.py
-└── tigray_analysis.py
-```
-
----
-
-## Automated Reference Sync
-
-The repository includes a deterministic Python sync utility that scans in-repo Markdown content for article URLs and appends any missing references to the reference library.
-
-- Script: `scripts/sync_references.py`
-- Primary library target: `references/Reference-Library.md`
-- Machine-readable report: `references/reference-sync-report.json`
-- Workflow: `.github/workflows/sync-references.yml`
-
-### How it works
-
-1. Scans all `.md` and `.markdown` files in the repository.
-2. Extracts URLs from Markdown and plain-text links.
-3. Normalizes URLs for deduplication (lowercased host, strips tracking query params, trims trailing slashes, removes fragments).
-4. Compares extracted URLs to every URL already in `references/`, so a link already in the library is never added twice.
-5. Skips anything listed in `references/sync-ignore.txt` (badges, license links, and known duplicates).
-6. Adds only missing URLs to the inferred section of `references/Reference-Library.md`, in the library's `Publisher – _Headline_` format.
-7. If no section can be determined, adds the entry under `# Needs Review` for manual placement.
-8. Writes a JSON report with totals for found, already present, added, duplicates skipped, and links needing review.
-
-### Category determination
-
-Categories are inferred from the existing `Reference-Library.md` structure by mapping source domains already present in each section. New URLs are placed based on that domain-to-section mapping. No network calls are used.
-
-### Run locally
-
-```bash
-python scripts/sync_references.py
-```
-
-Optional dry run:
-
-```bash
-python scripts/sync_references.py --dry-run
-```
-
-### Safety behavior
-
-- Never deletes existing reference files.
-- Only appends missing references.
-- Malformed/unsupported URLs are skipped and listed in the JSON report.
-- To stop a specific link from being re-added, add its URL (or domain) on its own line in `references/sync-ignore.txt`.
 
 ---
 
@@ -247,7 +166,7 @@ _This map shows reported levels of market functionality across Tigray zones, ind
 
 ## Statistical Analysis
 
-Key results from the zone-level statistical analysis. The full analysis with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
+Key results from the zone-level statistical analysis. The full write-up, with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
 
 ### Composite Severity Index by Zone
 
@@ -288,6 +207,92 @@ This project demonstrates how geographical analysis can be utilized to explore h
 - Maps represent relative patterns, not exact measurements
 - The statistical analysis covers six zones, so correlations describe patterns in this data rather than tested or causal relationships
 - Certain crisis dimensions are discussed contextually rather than geographically for clarity and to avoid misrepresentation
+
+---
+
+## Repository Structure
+
+```text
+README.md
+LICENSE
+requirements.txt
+.github/workflows/
+├── link-checker.yml
+├── prettier.yml
+└── sync-references.yml
+references/
+├── Reference-Library.md
+├── reference-sync-report.json
+└── sync-ignore.txt
+timeline/
+└── Tigray Conflict Timeline.md
+reports/
+└── Tigray_Humanitarian_Assessment_and_Sources/
+    ├── Analysis_of_Humanitarian_Crisis.pdf
+    ├── Tigray - Updated Post-Project Analysis.pdf
+    └── Tigray_Assessment_Analysis.md
+maps/
+└── exported_maps/
+    ├── Tigray_Food_Insecurity.png
+    ├── Tigray_Functional_Markets.png
+    ├── Tigray_Health_Facilities_Operational.png
+    ├── Tigray_IDP_Distribution.png
+    └── Tigray_Medical_Needs.png
+statistics/
+├── analysis.md
+├── Tigray_Zone_Statistics.xlsx
+└── charts/
+    ├── README.md
+    ├── Composite_Severity_Index_by_Zone.png
+    ├── Correlation_Between_Humanitarian_Indicators.png
+    ├── Displacement_Ratio_by_Zone.png
+    ├── Displacement_Relative_to_Average_z-score.png
+    ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
+    ├── Severity_vs_Displacement.png
+    └── Share_of_Population_vs_Share_of_IDPs.png
+scripts/
+├── sync_references.py
+└── tigray_analysis.py
+```
+
+---
+
+## Automated Reference Sync
+
+The repository includes a deterministic Python sync utility that scans in-repo Markdown content for article URLs and appends any missing references to the reference library.
+
+- Script: `scripts/sync_references.py`
+- Primary library target: `references/Reference-Library.md`
+- Machine-readable report: `references/reference-sync-report.json`
+- Workflow: `.github/workflows/sync-references.yml`
+
+### How it works
+
+1. Scans all `.md` and `.markdown` files in the repository.
+2. Extracts URLs from Markdown and plain-text links.
+3. Normalizes URLs for deduplication (lowercased host, strips tracking query params, trims trailing slashes, removes fragments).
+4. Compares extracted URLs to every URL already in `references/`, so a link already in the library is never added twice.
+5. Skips anything listed in `references/sync-ignore.txt` (badges, license links, and known duplicates).
+6. Adds only missing URLs to the inferred section of `references/Reference-Library.md`, in the library's `Publisher – _Headline_` format.
+7. If no section can be determined, adds the entry under `# Needs Review` for manual placement.
+8. Writes a JSON report with totals for found, already present, added, duplicates skipped, and links needing review.
+
+### Category determination
+
+Categories are inferred from the existing `Reference-Library.md` structure by mapping source domains already present in each section. New URLs are placed based on that domain-to-section mapping. No network calls are used.
+
+### Run locally
+
+```bash
+python scripts/sync_references.py
+```
+
+### Safety behavior
+
+- Never deletes existing reference files.
+- Only appends missing references.
+- Malformed/unsupported URLs are skipped and listed in the JSON report.
+- To stop a specific link from being re-added, add its URL (or domain) on its own line in `references/sync-ignore.txt`.
 
 ---
 
