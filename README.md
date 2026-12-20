@@ -229,7 +229,7 @@ This project shows us how to apply geographical analysis to examine the state of
 
 ---
 
-## Ethics 
+## Ethics
 
 - **No personal data:** all figures are aggregated at the zone level; the project contains no information that identifies individuals, survivors or witnesses
 - **Attribution of claims:** findings about violations, genocide and responsibility are attributed to the organizations and investigators that made them (e.g. UN, Amnesty International, Human Rights Watch), rather than stated as the analyst's own conclusions
