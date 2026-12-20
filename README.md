@@ -231,13 +231,14 @@ This project shows us how to apply geographical analysis to examine the state of
 
 ## Ethics
 
-- **No personal data:** all figures are aggregated at the zone level; the project contains no information that identifies individuals, survivors or witnesses
-- **Attribution of claims:** findings about violations, genocide and responsibility are attributed to the organizations and investigators that made them (e.g. UN, Amnesty International, Human Rights Watch), rather than stated as the analyst's own conclusions
-- **Source standards:** the Reference Library includes only credible, published sources; inclusion does not mean endorsement of every conclusion (see the library's disclaimer)
-- **Sensitive content:** the project documents killings, sexual violence and starvation; these are described factually, without graphic images, to respect the dignity of those affected
-- **Positionality:** the analyst is of Tigrayan heritage; this motivates the project, and the methods, sources and limitations are documented so that readers can evaluate the work independently
-- **Transparency:** AI assistance is disclosed (see AI Disclosure), and every statistical result can be traced back to its source data in the workbook
+- **No private data:** all data is in the form of aggregates by zone; this project holds no identifiable data about people, including victims and witnesses
+- **Claim attribution:** findings of violations, genocide and responsibility belong to the organizations or institutions that made them; they are not presented as the analyst's own claims
+- **Sources:** all sources cited are credible and published; their citation does not mean the analyst agrees with all of their conclusions (see the source and disclaimer notes)
+- **Sensitivity:** this project discusses killings, sexual violence and mass starvation, but describes them factually, without vivid illustrations or graphic depictions, to avoid further harm to the dignity of the victims of these crimes
+- **Positional statement:** the analyst is of Tigrayan heritage, and his interest in the topic is motivated by this identity; however, the methodology, sources and limitations are disclosed in this project so that readers can form their views independently
+- **Transparency:** AI assisted with parts of this project (see AI Disclosure); however, every statistical result can be traced to its source in the workbook
 
+  
 ---
 
 ## Repository Structure
