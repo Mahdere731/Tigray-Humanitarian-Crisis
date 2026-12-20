@@ -1,11 +1,11 @@
 # Data Sources
 
-This page lists the datasets, assessments and reports behind the project's QGIS maps, the Excel statistical workbook, the written [humanitarian assessment](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) and the [statistical analysis](../statistics/analysis.md). It follows the same structure as the assessment's _Sources Cited_ section. Every source here is also in the project's [Reference Library](../references/Reference-Library.md).
+This file lists the datasets, assessments and reports behind the project's QGIS mapping work, the Excel statistical workbook, the written [humanitarian assessment](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) and the [statistical analysis](../statistics/analysis.md). It follows the same structure as the assessment's _Sources Cited_ section. Every source here is also included in the [Reference Library](../references/Reference-Library.md).
 
 **How the sources are used**
 
-- **Sections 1–7** are the sources used for the [QGIS maps](../maps/exported_maps/) and the statistical analysis. The HDX datasets supplied the zone-level figures for the maps, and the [statistical workbook](../statistics/Tigray_Zone_Statistics.xlsx) is built on those same values, so the maps and the statistics share one data source. The assessments and reports supplied the figures and documented evidence cited in the written analysis.
-- **Section 8** lists additional reporting cited only as context in the statistical analysis and the main README. These sources are not the origin of any mapped or calculated values.
+- **Sections 1–7** are the articles used for the [QGIS maps](../maps/exported_maps/) and the statistical analysis. The HDX datasets contributed the zone-level figures for the maps, and the [statistical workbook](../statistics/Tigray_Zone_Statistics.xlsx) is built off those same values, in short the maps and the statistics share one data source. The assessments and reports provided the figures and documented evidence cited within the written analysis.
+- **Section 8** records additional reporting cited only as context in the statistical analysis and the main README. These sources are not the root of any mapped or calculated values.
 
 ---
 
