@@ -2138,3 +2138,7 @@ the goal is to have an organized, visible, and accessible collection of resource
 - ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
 
 ---
+
+- ### [View the interactive dashboards and story on Tableau Public](https://public.tableau.com/shared/HSMDP5JJC?%3Adisplay_count=n&%3Aorigin=viz_share_link)
+
+---
