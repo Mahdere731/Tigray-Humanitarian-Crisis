@@ -260,15 +260,24 @@ maps/
 statistics/
 ├── analysis.md
 ├── Tigray_Zone_Statistics.xlsx
-└── charts/
+├── charts/
+│   ├── README.md
+│   ├── Composite_Severity_Index_by_Zone.png
+│   ├── Correlation_Between_Humanitarian_Indicators.png
+│   ├── Displacement_Ratio_by_Zone.png
+│   ├── Displacement_Relative_to_Average_z-score.png
+│   ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
+│   ├── Severity_vs_Displacement.png
+│   └── Share_of_Population_vs_Share_of_IDPs.png
+└── tableau/
     ├── README.md
-    ├── Composite_Severity_Index_by_Zone.png
-    ├── Correlation_Between_Humanitarian_Indicators.png
-    ├── Displacement_Ratio_by_Zone.png
-    ├── Displacement_Relative_to_Average_z-score.png
-    ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
-    ├── Severity_vs_Displacement.png
-    └── Share_of_Population_vs_Share_of_IDPs.png
+    ├── Tigray Tableau Dashboards.twbx
+    ├── Tigray_Tableau_Data.xlsx
+    ├── Tableau_Displacement.png
+    ├── Tableau_Food_Markets.png
+    ├── Tableau_Health_ Access_Constraints.png
+    ├── Tableau_Interactive_Map.png
+    └── Tableau_Overview.png
 scripts/
 ├── sync_references.py
 └── tigray_analysis.py
