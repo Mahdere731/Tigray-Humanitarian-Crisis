@@ -1,2 +1,106 @@
-- ### [Tableau Dashboards and Story](./statistics/tableau)
-  Five interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
+# Tableau Dashboards and Story
+
+Interactive Tableau version of the zone-level statistical analysis. It uses the same data as the Excel workbook and the QGIS maps.
+
+🔗 **[View the interactive dashboards and story on Tableau Public](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)**
+
+_Six zones; correlations describe patterns in this data, not causes._
+
+---
+
+## Story: Tigray Humanitarian Crisis: What the Data Shows
+
+The story walks through the five dashboards in order. Each story point has a caption that states one finding:
+
+| #   | Dashboard       | Caption                                                                                                  |
+| --- | --------------- | -------------------------------------------------------------------------------------------------------- |
+| 1   | Overview        | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
+| 2   | Displacement    | Western and North Western hold 47.5% of IDPs but 28.5% of the population                                 |
+| 3   | Food & Markets  | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
+| 4   | Health & Access | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
+| 5   | Interactive Map | Explore by zone: Western and North Western rank highest on every indicator                               |
+
+---
+
+## Dashboards
+
+### 1. Overview
+
+![Tableau Overview dashboard](Tableau_Overview.png)
+
+- Composite Severity Index by Zone (0–100)
+- Severity vs Displacement (r = 0.96, R² = 0.93)
+- Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
+- Correlation Between Humanitarian Indicators (n = 6 zones)
+
+### 2. Displacement
+
+![Tableau Displacement dashboard](Tableau_Displacement.png)
+
+- Displacement Ratio by Zone (above 1.0 = disproportionately displaced)
+- Share of Population vs Share of IDPs
+- Displacement Relative to Average (z-score)
+
+### 3. Food & Markets
+
+![Tableau Food and Markets dashboard](Tableau_Food_and_Markets.png)
+
+- Food Need by Zone
+- Fewer Functioning Markets, Higher Food Need (r = −0.94)
+- More Access Constraints, Higher Food Need (r = 0.95)
+
+### 4. Health & Access
+
+![Tableau Health and Access dashboard](Tableau_Health_and_Access.png)
+
+- Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
+- More Access Constraints, Fewer Working Health Facilities (r = −0.95)
+- Access Constraints vs Severity Index (r = 0.98). Access is one of the five components of the Severity Index, so part of this relationship is built into the index.
+
+### 5. Interactive Map
+
+![Tableau Interactive Map dashboard](Tableau_Interactive_Map.png)
+
+- A zone map of Tigray, with a dropdown to switch between six indicators: Severity Index, Food Need, Medical Need, IDPs per 1,000, Health Facilities Not Operational (%) and Markets Not Functional (%)
+- Health facilities and markets are shown as "not operational" and "not functional", so darker red always means worse conditions
+- A bar chart beside the map follows the same dropdown. Clicking a zone on the map highlights it in the bars.
+- Mekelle (city zone) is not included in the six-zone data and appears without color
+
+---
+
+## How It Was Built
+
+- **Data:** [`Tigray_Tableau_Data.xlsx`](Tigray_Tableau_Data.xlsx) is a Tableau-ready copy of the zone-level data and calculated values from [`Tigray_Zone_Statistics.xlsx`](../Tigray_Zone_Statistics.xlsx), with one row per zone.
+- **Boundaries:** Ethiopia admin-level-2 (zone) boundaries, related to the data on zone name and filtered to Tigray.
+- **Calculated fields:**
+  - `Over-represented`: flags zones with a displacement ratio above 1.0
+  - `Above Average`: flags zones with a positive IDPs per 1,000 z-score
+  - `Selected Indicator`: switches the map and bars between indicators using the `Map Indicator` parameter
+- **Analytics:** linear trend lines on the scatter plots (one line across all six zones), and a reference line at 1.0 on the displacement ratio
+- **Interactivity:** the indicator dropdown, and a highlight action from the map to the bar chart
+
+---
+
+## Files
+
+```
+statistics/tableau/
+├── README.md
+├── Tigray_Tableau_Dashboards.twbx
+├── Tigray_Tableau_Data.xlsx
+├── Tableau_Overview.png
+├── Tableau_Displacement.png
+├── Tableau_Food_and_Markets.png
+├── Tableau_Health_and_Access.png
+└── Tableau_Interactive_Map.png
+```
+
+The `.twbx` file is a packaged workbook. It includes the data and boundaries and opens in Tableau Desktop or the free Tableau Desktop Public Edition.
+
+---
+
+## Data Sources
+
+Zone-level indicators were compiled from HDX and other humanitarian datasets, the same sources used for the QGIS maps. See [Data Sources](../../Data/Data%20Sources.md).
+
+← [Back to the statistical analysis](../analysis.md) · [Back to the main README](../../README.md)
