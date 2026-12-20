@@ -2,7 +2,7 @@
 
 Interactive Tableau version of the zone-level statistical analysis. It uses the same data as the Excel workbook and the QGIS maps.
 
-🔗 **[View the interactive dashboards and story on Tableau Public](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)**
+🔗 **[View the interactive dashboards and story on Tableau Public](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)**
 
 _Six zones; correlations describe patterns in this data, not causes._
 
