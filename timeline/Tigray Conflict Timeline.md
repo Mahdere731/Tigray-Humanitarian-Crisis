@@ -599,9 +599,9 @@ _**Sources**_
 
 ## _2025 – Divisions Within the TPLF and Loss of Legal Status_
 
-A power struggle inside the Tigray People's Liberation Front (TPLF) split the party into rival factions: one around interim president Getachew Reda, the other around TPLF chairman Debretsion Gebremichael. On April 8, 2025, Prime Minister Abiy Ahmed appointed Lt. Gen. Tadesse Werede, a senior commander of the Tigray Defense Forces, to replace Getachew as head of the Tigray Interim Administration.
+A power struggle within the Tigray People's Liberation Front (TPLF) split the party into two camps: one centered on interim President Getachew Reda, and another centered on elected TPLF Chairman Debretsion Gebremichael. On April 8, 2025, Prime Minister Abiy Ahmed replaced Getachew with Lt. Gen. Tadesse Werede, a high-ranking commander of the Tigray Defense Forces, as the new head of the Tigray Interim Administration.
 
-On May 14, 2025, the National Election Board of Ethiopia (NEBE) revoked the TPLF's legal status as a political party, saying it had failed to meet the conditions of its special registration. The TPLF rejected the decision, arguing that the Pretoria Agreement had restored its pre-war status, and warned that its exclusion endangered the peace process.
+On May 14, 2025, the Ethiopian National Election Board (NEBE) decided to withdraw the TPLF's legal status as a political party, noting that it had not satisfied the terms of its special registration. However, the TPLF contested the ruling, and argued that the Pretoria Agreement reinstated it, and warned that the decision put in jeopardy the prospects of peace.
 
 _**Sources**_
 
@@ -617,9 +617,9 @@ _**Sources**_
 
 ## January 26–31, 2026 – Clashes in Tselemt and Southern Tigray
 
-Fighting broke out in the disputed Tselemt (Tsemlet) area of western Tigray after Tigray Defense Forces (TDF) crossed the Tekeze River and clashed with the Ethiopian National Defense Force (ENDF). According to ACLED, the TDF also took control of the disputed Alamata and Korem areas in southern Tigray on January 29 after the federal command post withdrew. Flights to Tigray were suspended, and federal drone strikes on vehicles in Central Tigray followed on January 30.
+Fighting occurred in the Tselemti area, part of the disputed Tsemleti, following TDF crossing the Tekeze River and engaging in clashes with the Ethiopian National Defense Force. ACLED noted that on January 29, TDF seized control of two additional areas (Alamata and Korem), located in southern Tigray, after the Ethiopian federal command post left these regions. Flights to Tigray were subsequently suspended, and on January 30, there were federal drone attacks on vehicles in Central Tigray.
 
-In February, the International Crisis Group warned that Ethiopia, Eritrea and Tigray had become "a powder keg" that could reignite a wider war in the Horn of Africa.
+In February, the International Crisis Group warned that Ethiopia, Eritrea and Tigray are now "a powder keg" which may potentially lead to larger war in the Horn of Africa.
 
 _**Sources**_
 
@@ -688,11 +688,11 @@ _**Sources**_
 
 ## August 10th 2026 - Drone Strike Hits a School in Southern Tigray
 
-A drone strike by the Ethiopian military hit Merewa Secondary School in Raya Alamata, southern Tigray, causing serious damage and casualties, according to the BBC. The school was closed for the winter break.
+A drone attack conducted by the Ethiopian military targeted Merewa Secondary School in Raya Alamata in southern Tigray, and according to the BBC, this attack caused serious damage and casualties. It is also noted the school was out for winter break.
 
-Sources within the Tigrayan military said three of their fighters were killed and seven others were taken to a nearby hospital. District administrator Daniel Tamirat said one civilian was killed and four others were wounded, and that a nearby river used for drinking water was also damaged.
+The Tigrayan military reported that three fighters were killed and seven were injured and hospitalized. District administrator Daniel Tamirat confirmed one civilian was killed and four other civilians were injured.
 
-The federal government and the Ethiopian military did not comment on the strike. A source told the BBC the military used Turkish-made drones carrying 12 bombs.
+The Ethiopian military and the federal government refused to respond to questions on the attack. According to an unnamed source, the military used Turkish drones that had 12 bomb attachments.
 
 _**Sources**_
 
@@ -726,9 +726,9 @@ _**Sources**_
 
 ## September 20th–21st 2026 - Seven Armed Groups Form the "Alliance for Survival"
 
-Seven Ethiopian armed groups announced the Ethiopian Peoples' Forces Alliance for Survival, with the stated aim of removing Prime Minister Abiy Ahmed's government and forming a transitional government. Members include the TPLF, the Amhara Fano National Movement, the Oromo Liberation Army (OLA) and the Ogaden National Liberation Front (ONLF), among others. Fano commander Zemene Kassie read the founding statement on Tigrai TV and chairs the alliance.
+Ethiopia's seven militant groups announced the Ethiopian People's Forces Alliance for Survival, an alliance aimed at ousting Prime Minister Abiy Ahmed's government to establish a transition authority. The alliance consists of TPLF, Amhara Fano National Movement, Oromo Liberation Army and Ogaden National Liberation Front (ONLF) as a few of its members. Zemene Kassie, Fano commander who was quoted reading the statement on Tigrai television and presiding the forum, made the announcement.
 
-The alliance is notable because Fano fought alongside federal forces against the TPLF during the 2020–2022 war. Abiy's spokesperson said the members had financial backing from Eritrea, which Eritrea denies.
+One remarkable aspect of the alliance is that Fano had earlier fought side by side with the federal government's armed force to counter TPLF in the Ethiopian war of 2020–2022. According to Abiy's spokesperson, the organization had received financial and other support from Eritrea which it has denied.
 
 _**Sources**_
 
@@ -745,11 +745,11 @@ _**Sources**_
 
 ## September 23rd 2026 - War Resumes: TDF Offensive and the Collapse of the Pretoria Agreement
 
-Tigrayan forces launched a major offensive, seizing the airports at Mekelle, Axum and Shire and pushing into the neighboring Afar and Amhara regions alongside allied armed groups. A TPLF official described the situation as "full war", and the AP reported that the renewed fighting effectively shattered the 2022 peace agreement. Tens of thousands of people were displaced in Afar.
+TPLF forces launched a massive military campaign, taking the airports in Mekelle, Axum and Shire, and advancing into the nearby regions of Afar and Amhara with allied militant forces. An official of TPLF referred to the conflict as "a full scale war", while the AP described it as the beginning of the end of the 2022 peace accord. The conflict resulted in the displacement of tens of thousands of Afar people.
 
-On September 27th, Ethiopia's army chief, Field Marshal Birhanu Jula, accused Eritrea, Sudan and Egypt of backing the Alliance for Survival. All three denied the accusations.
+On September 27, Ethiopian Defense chief General Birhanu Jula alleged that the Eritrea, Sudan and Egypt had supported the Alliance for Survival; all the three denied it.
 
-The two sides describe the war very differently. TPLF chairman Debretsion Gebremichael called the fighting a "continuation of the previous war" and said Tigrayan forces would keep defending Tigray from its enemies. Tigrayan leaders point to Article 39 of Ethiopia's constitution, which guarantees every nation, nationality and people the right to self-determination, including self-government. The federal government describes the TPLF as an armed group that refused to disarm under the Pretoria Agreement, and Prime Minister Abiy Ahmed accused it of acquiring weapons and forcibly recruiting young people.
+The two conflicting sides describe their engagement in conflict very differently. The TPLF chairman Debretsion Gebremichael characterized the situation as a continuation of the previous war and emphasized that the TPLF forces would defend Tigray from its enemies. According to the TPLF leaders, Ethiopian Constitution Article 39 guarantees the people of Tigray the right to self-determination. On the other hand, the Ethiopian federal government claims that TPLF refused to disarm after the Pretoria Agreement, and also accused the TPLF of acquiring weapons.
 
 _**Sources**_
 
@@ -773,7 +773,7 @@ _**Sources**_
 
 ## Late September 2026 - Shelling of Alamata and Maichew
 
-Between September 26th and 28th, Ethiopian military and allied Tigray Peace Force artillery, together with apparent airstrikes, hit civilian neighborhoods in Alamata and Maichew in Southern Tigray, which were held by TPLF forces prior. Human Rights Watch documented at least 62 civilians killed or wounded and called for the attacks to be investigated as possible war crimes. Amnesty International independently verified 14 deaths in Alamata. It noted that the TPLF had placed military bases in residential areas and schools, but said this did not justify the shelling.
+Between September 26 and 28, Ethiopian armed forces and allied Tigray Peace Force artillery, as well as suspected airstrikes, targeted civilian neighborhoods in Alamata and Maichew in southern Tigray, which were under control of TPLF before the attack. Human Rights Watch recorded the deaths and injuries of 62 civilians and called for an investigation of the actions as possible cases of war crimes. Amnesty International independently identified 14 deaths as a result of the attack in Alamata, pointing out the military bases placed in residential areas and schools by the TPLF without stating that it was justified by it.
 
 _**Sources**_
 
@@ -813,9 +813,9 @@ _**Sources**_
 
 ## October 3rd–15th 2026 - TDF Withdraws From Mekelle; Reports of Eritrean Troops
 
-On October 3rd, the TPLF announced that its forces had withdrawn from Mekelle and that the regional government would temporarily operate from elsewhere. During the 2020–2022 war, Tigrayan forces had also pulled out of Mekelle, which the AP described as apparently intended to spare the city from destruction. Federal forces took control of the city's airport on October 3rd, and federal and allied Tigray Peace Force fighters entered Mekelle on October 4th. Federal forces then moved into other towns, entering Adwa on October 12th and Axum soon after, while drone strikes continued in several towns. The TDF regrouped in the region's mountain areas.
+On October 3, the TPLF declared that its troops had left Mekelle and the regional administration would operate temporarily out of a different location. The AP described the Tigray defense forces pulling back from Mekelle, as the TPLF's withdrawal was apparently meant to prevent the destruction of the city. The federal forces occupied the city's airport on the evening of October 3 and federal forces with some Tigray Peace Force units entered the city the following day. Then federal forces entered several other towns; they occupied Adwa on October 12, and Axum shortly after that date, while drones launched attacks in several other cities. The TDF withdrew into mountainous areas of the region.
 
-Witnesses and a government-allied commander reported Eritrean soldiers inside northern Tigray, including in Adigrat and Idaga Hamus, and Ethiopia told the UN Security Council that Eritrean troops had advanced up to 60 km into Tigray. Eritrea denied the reports.
+Reporters and government-related military personnel said to have seen Ethiopian military units deployed inside northern Tigray, particularly around Adigrat and Idaga Hamus. Ethiopia reported to the United Nations Security Council that Eritrean soldiers were advancing deep into the Tigray. Eritrea denied those claims.
 
 _**Sources**_
 
