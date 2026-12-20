@@ -347,7 +347,7 @@ python scripts/sync_references.py
 
 ## AI Disclosure
 
-AI tools assisted with writing refinement, repository organization, Python code structure, and guidance on navigating QGIS and Tableau. Source selection, data compilation, all QGIS mapping and spatial analysis, interpretation, and conclusions are the analyst's own. Zone-level figures are drawn from the cited humanitarian sources; the 0–100 indices are derived by the analyst from those figures for comparison between zones.
+**AI tools assisted with writing refinement and initial drafts of some documentation (later rewritten by the analyst), repository and Reference Library organization, Python code structure, the calculations layout in the Excel spreadsheet, preparation of the data file used in Tableau, and checking for errors in links and calculations. All other work was done by the analyst, including source selection and data compilation, the Excel calculations and charts, QGIS mapping and spatial analysis, the Tableau dashboards, the written humanitarian assessment, and all interpretation and conclusions. Zone-level figures are drawn from the cited humanitarian sources, and the 0–100 indices were developed by the analyst from these figures.**
 
 ---
 
