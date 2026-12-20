@@ -43,7 +43,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ### 3. Food & Markets
 
-![Tableau Food and Markets dashboard](Tableau_Food_and_Markets.png)
+![Tableau Food and Markets dashboard](Tableau_Food_Markets.png)
 
 - Food Need by Zone
 - Fewer Functioning Markets, Higher Food Need (r = −0.94)
@@ -51,7 +51,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ### 4. Health & Access
 
-![Tableau Health and Access dashboard](Tableau_Health_and_Access.png)
+![Tableau Health and Access dashboard](Tableau_Health_%20Access_Constraints.png)
 
 - Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
 - More Access Constraints, Fewer Working Health Facilities (r = −0.95)
@@ -86,12 +86,12 @@ The story walks through the five dashboards in order. Each story point has a cap
 ```
 statistics/tableau/
 ├── README.md
-├── Tigray_Tableau_Dashboards.twbx
+├── Tigray Tableau Dashboards.twbx
 ├── Tigray_Tableau_Data.xlsx
 ├── Tableau_Overview.png
 ├── Tableau_Displacement.png
-├── Tableau_Food_and_Markets.png
-├── Tableau_Health_and_Access.png
+├── Tableau_Food_Markets.png
+├── Tableau_Health_ Access_Constraints.png
 └── Tableau_Interactive_Map.png
 ```
 
