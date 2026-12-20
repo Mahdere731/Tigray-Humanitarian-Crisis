@@ -357,6 +357,6 @@ python scripts/sync_references.py
 
 **Student @ Seattle Pacific University**
 
-_**Bachelor of Arts in Business Administration |
+_**B.A Business Administration |
 Concentration in Information Systems |
 Minor in Data Analytics**_
