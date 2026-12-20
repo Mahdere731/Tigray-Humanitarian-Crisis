@@ -438,6 +438,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Discover Mental Health**
+
+- ### [Discover Mental Health – _Post-traumatic stress disorder symptoms among internally displaced persons: unveiling the impact of the war of Tigray_ (2024)](https://doi.org/10.1007/s44192-024-00069-2)
+
+---
+
 ## **World Bank Data**
 
 - ### [World Bank Data – _Geospatial, demographic, and socioeconomic datasets for Ethiopia_](https://data.worldbank.org/country/ethiopia)
@@ -1500,6 +1506,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Discover Mental Health**
+
+- ### [Discover Mental Health – _Post-traumatic stress disorder symptoms among internally displaced persons: unveiling the impact of the war of Tigray_ (2024)](https://doi.org/10.1007/s44192-024-00069-2)
+
+---
+
 ## **The Guardian**
 
 - ### [The Guardian – _Scores of children killed by starvation in Tigray, says health official_ (2021)](https://www.theguardian.com/world/2021/nov/16/children-starving-to-death-in-ethiopias-tigray-conflict-report)
@@ -1615,6 +1627,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Al Jazeera**
 
 - ### [Al Jazeera – _Tigray displaced families fear renewed war as hopes of returning home fade_ (2026)](https://aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade)
+
+---
+
+## **Discover Mental Health**
+
+- ### [Discover Mental Health – _Post-traumatic stress disorder symptoms among internally displaced persons: unveiling the impact of the war of Tigray_ (2024)](https://doi.org/10.1007/s44192-024-00069-2)
 
 ---
 
@@ -2114,9 +2132,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
-
-## Needs Review
-
-- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
-
----
