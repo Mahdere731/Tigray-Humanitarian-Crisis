@@ -96,4 +96,4 @@ These provide documented context only, for the charts in [`statistics/analysis.m
 ## Notes
 
 - HDX links point to the Ethiopia collection and to dataset searches. Each dataset page on HDX shows its source organization, the period it covers, and its last update.
-- Figures in the maps and workbook are zone-level approximations from conflict-era reporting. See [Limitations & Ethics](../README.md#limitations--ethics) for data constraints.
+- Figures in the maps and workbook are zone-level approximations from conflict-era reporting. See [Limitations](../README.md#limitations) for data constraints.
