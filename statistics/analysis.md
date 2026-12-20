@@ -1,6 +1,6 @@
 # Statistics and Graph Analysis
 
-The visualizations above were generated from zone-level indicators in the [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx) spreadsheet which included indicators from six zones namely (Western, Northwestern, Central, Eastern, Southeastern and Southern). The information used to yield the visualizations comes from published datasets from HDX and other humanitarian data sources used in producing the project's QGIS zone-based heat maps. The spreadsheets contain live Excel formulas, which allows the for the ability to trace each result back to its data source.
+The visualizations below were generated from zone-level indicators in the [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics.xlsx) spreadsheet which included indicators from six zones namely (Western, Northwestern, Central, Eastern, Southeastern and Southern). The information used to yield the visualizations comes from published datasets from HDX and other humanitarian data sources used in producing the project's QGIS zone-based heat maps. The spreadsheets contain live Excel formulas, which allows each result to be traced back to its data source.
 
 **Methods used:** descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`), shares and ratios, z-scores (`STANDARDIZE`), Pearson correlation (`CORREL`), and population-weighted averages (`SUMPRODUCT`).
 
@@ -111,6 +111,6 @@ _This chart summarizes seven relationships between indicators (Pearson r; −1 =
 
 - **Population-weighted averages** differ from simple averages by less than 1 point on every indicator, so need is spread fairly evenly across larger and smaller zones.
 - **IDP figures for Western Tigray** count people displaced _from_ Western Tigray, as recorded in the source data.
-- **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the HDX datasets and other humanitarian sources behind the QGIS maps, described in [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
+- **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the HDX datasets and other humanitarian sources behind the QGIS maps, described in [Data Sources](../Data/Data%20Sources.md)
 - **Small sample:** with only six zones, these results describe patterns in this data. They are not tests of statistical significance, and correlation does not show cause. See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
 - **Equal weights:** the severity index weights its five inputs equally. Different weights would produce different scores.
