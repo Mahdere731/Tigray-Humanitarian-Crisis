@@ -36,9 +36,6 @@ A thorough chronology of events from the Tigray conflict, from 2020 to today, wi
 
 - ### [Tigray Conflict Timeline](./timeline/Tigray%20Conflict%20Timeline.md)
 
-- ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
-  Five interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
-  
 ---
 
 ### Tigray Humanitarian Assessment
@@ -78,6 +75,9 @@ The library can be browsed two ways:
 This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics to a composite severity index, displacement ratios, z-scores and correlations between indicators of the humanitarian crisis. Each of the 7 figures includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
+
+- ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
+  Five interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
   ***
 
 ---
@@ -207,7 +207,7 @@ _In the dataset, the strongest relationship was between the availability of heal
 
 ### Tableau
 
-**[Explore the interactive Tableau dashboards and story](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)**
+**[Explore the interactive Tableau dashboards and story](https://public.tableau.com/views/TigrayHumanitarianCrisisWhattheDataShows/TigrayHumanitarianCrisisWhattheDataShows)**
 
 ![Tableau Interactive Map dashboard](statistics/tableau/Tableau_Interactive_Map.png)
 
@@ -329,13 +329,14 @@ python scripts/sync_references.py
 - Python (pandas, matplotlib)
 - QGIS
 - Microsoft Excel (descriptive statistics, correlation analysis, and charts)
+- Tableau Desktop Public Edition (interactive dashboards, story and zone map)
 - GitHub for version control and public documentation
 
 ---
 
 ## AI Disclosure
 
-AI tools assisted with writing refinement, repository organization, Python code structure, and guidance on navigating QGIS. Source selection, data compilation, all QGIS mapping and spatial analysis, interpretation, and conclusions are the analyst's own. Zone-level figures are drawn from the cited humanitarian sources; the 0–100 indices are derived by the analyst from those figures for comparison between zones.
+AI tools assisted with writing refinement, repository organization, Python code structure, and guidance on navigating QGIS and Tableau. Source selection, data compilation, all QGIS mapping and spatial analysis, interpretation, and conclusions are the analyst's own. Zone-level figures are drawn from the cited humanitarian sources; the 0–100 indices are derived by the analyst from those figures for comparison between zones.
 
 ---
 
