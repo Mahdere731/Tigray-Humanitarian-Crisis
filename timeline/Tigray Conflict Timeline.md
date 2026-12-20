@@ -773,7 +773,7 @@ _**Sources**_
 
 ## Late September 2026 - Shelling of Alamata and Maichew
 
-Between September 26th and 28th, Ethiopian military and allied Tigray Peace Force artillery, together with apparent airstrikes, hit civilian neighborhoods in Alamata and Maichew in Southern Tigray, then held by TPLF forces. Human Rights Watch documented at least 62 civilians killed or wounded and called for the attacks to be investigated as possible war crimes. Amnesty International independently verified 14 deaths in Alamata. It noted that the TPLF had placed military bases in residential areas and schools, but said this did not justify the shelling.
+Between September 26th and 28th, Ethiopian military and allied Tigray Peace Force artillery, together with apparent airstrikes, hit civilian neighborhoods in Alamata and Maichew in Southern Tigray, which were held by TPLF forces prior. Human Rights Watch documented at least 62 civilians killed or wounded and called for the attacks to be investigated as possible war crimes. Amnesty International independently verified 14 deaths in Alamata. It noted that the TPLF had placed military bases in residential areas and schools, but said this did not justify the shelling.
 
 _**Sources**_
 
