@@ -2142,3 +2142,7 @@ the goal is to have an organized, visible, and accessible collection of resource
 - ### [View the interactive dashboards and story on Tableau Public](https://public.tableau.com/shared/HSMDP5JJC?%3Adisplay_count=n&%3Aorigin=viz_share_link)
 
 ---
+
+- ### [Explore the interactive Tableau dashboards and story](https://public.tableau.com/views/TigrayHumanitarianCrisisWhattheDataShows/TigrayHumanitarianCrisisWhattheDataShows)
+
+---
