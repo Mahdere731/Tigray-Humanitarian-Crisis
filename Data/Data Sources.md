@@ -4,7 +4,7 @@ This file lists the datasets, assessments and reports behind the project's QGIS 
 
 **How the sources are used**
 
-- **Sections 1–7** are the articles used for the [QGIS maps](../maps/exported_maps/) and the statistical analysis. The HDX datasets contributed the zone-level figures for the maps, and the [statistical workbook](../statistics/Tigray_Zone_Statistics.xlsx) is built off those same values, in short the maps and the statistics share one data source. The assessments and reports provided the figures and documented evidence cited within the written analysis.
+- **Sections 1–7** are the sources used for the [QGIS maps](../maps/exported_maps/) and the statistical analysis. The HDX datasets contributed the zone-level figures for the maps, and the [statistical workbook](../statistics/Tigray_Zone_Statistics.xlsx) is built off those same values; in short, the maps and the statistics share one data source. The assessments and reports provided the figures and documented evidence cited within the written analysis.
 - **Section 8** records additional reporting cited only as context in the statistical analysis and the main README. These sources are not the root of any mapped or calculated values.
 
 ---
