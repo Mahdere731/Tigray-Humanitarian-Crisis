@@ -756,6 +756,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BBC**
 
+- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+
+---
+
 - ### [BBC – _Ethiopia drone strike in north kills three, Tigray sources say_ (2026)](https://www.bbc.com/news/articles/c24m8ge0qnpo)
 
 ---
@@ -764,7 +768,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+- ### [BBC – _US contractor gave Ethiopia secrets to help kill Tigray fighters_ (2026)](https://www.bbc.com/news/articles/c6y8lz73vmv7o)
 
 ---
 
@@ -1276,6 +1280,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [BBC – _US contractor gave Ethiopia secrets to help kill Tigray fighters_ (2026)](https://www.bbc.com/news/articles/c6y8lz73vmv7o)
+
+---
+
 ## **Euronews**
 
 - ### [Euronews – _Tigray forces say Ethiopian airstrike kills 56 civilians_ (2022)](https://www.euronews.com/2022/01/08/tigray-forces-say-ethiopian-airstrike-kills-56-civilians)
@@ -1675,6 +1683,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Al Jazeera – _When atrocities return: The cost of failed accountability in Tigray_ (2026)](https://www.aljazeera.com/news/2026/8/6/when-atrocities-return-the-cost-of-failed-accountability-in-tigray)
+
+---
+
+## **BBC**
+
+- ### [BBC – _US contractor gave Ethiopia secrets to help kill Tigray fighters_ (2026)](https://www.bbc.com/news/articles/c6y8lz73vmv7o)
 
 ---
 
