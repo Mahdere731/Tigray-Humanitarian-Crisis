@@ -2132,17 +2132,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
-
-## Needs Review
-
-- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
-
----
-
-- ### [View the interactive dashboards and story on Tableau Public](https://public.tableau.com/shared/HSMDP5JJC?%3Adisplay_count=n&%3Aorigin=viz_share_link)
-
----
-
-- ### [Explore the interactive Tableau dashboards and story](https://public.tableau.com/views/TigrayHumanitarianCrisisWhattheDataShows/TigrayHumanitarianCrisisWhattheDataShows)
-
----
