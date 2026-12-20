@@ -117,11 +117,9 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 - Each thematic layer was exported as static PNG outputs with consistent map extent and styling
 
 ### Excel
-
-- The same zone-level data was analyzed in Excel with live formulas, so every result can be traced back to its inputs
-- Descriptive statistics (Analysis ToolPak), a composite severity index (`AVERAGE`), zone rankings (`RANK.EQ`) and z-scores (`STANDARDIZE`)
-- Pearson correlations between indicators (`CORREL`) and population-weighted averages (`SUMPRODUCT`)
-- The workbook is available at [`statistics/Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
+- The same data at the zone level was entered into an Excel spreadsheet using live formulae, making it possible to trace back each result to the data upon which it was based.
+- Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`, z-scores = `STANDARDIZE`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
+- This spreadsheet is located here: [`statistics/Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
 
 ---
 
