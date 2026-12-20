@@ -35,6 +35,9 @@ _Based on six zones; these are descriptive patterns, not causal claims. See the 
 A thorough chronology of events from the Tigray conflict, from 2020 to today, with additional details about the conflict in 2026. This section includes a Historical Background section spanning from 1872 through to 2000 which outlines the power dynamics in Tigray from 1872, the First Woyane (1943) and the British aerial attacks against Tigray, the time of the Derg regime and the Hawzen massacre, and the Ethiopia-Eritrea war from 1998 to 2000. The timeline also draws on materials published by various international bodies, humanitarian reports, investigative journalists, and civil society actors, offering insight into important moments from the war including massacres against civilians, the destruction of infrastructure, access to humanitarian aid, and other related events from the conflict itself.
 
 - ### [Tigray Conflict Timeline](./timeline/Tigray%20Conflict%20Timeline.md)
+
+- - ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
+  Five interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
   ***
 
 ---
