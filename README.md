@@ -238,7 +238,6 @@ This project shows us how to apply geographical analysis to examine the state of
 - **Positional statement:** the analyst is of Tigrayan heritage, and his interest in the topic is motivated by this identity; however, the methodology, sources and limitations are disclosed in this project so that readers can form their views independently
 - **Transparency:** AI assisted with parts of this project (see AI Disclosure); however, every statistical result can be traced to its source in the workbook
 
-  
 ---
 
 ## Repository Structure
