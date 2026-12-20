@@ -480,7 +480,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **London School of Hygiene & Tropical Medicine**
 
-- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://researchonline.lshtm.ac.uk/4676134)
+- ### [LSHTM / Population Health Metrics – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/)
 
 ---
 
@@ -1214,7 +1214,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **London School of Hygiene & Tropical Medicine**
 
-- ### [LSHTM – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://researchonline.lshtm.ac.uk/4676134)
+- ### [LSHTM / Population Health Metrics – _Conflict-attributable mortality in Tigray Region, Ethiopia: Evidence from a survey of the Tigrayan diaspora_ (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/)
 
 ---
 
@@ -2132,9 +2132,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
-
-## Needs Review
-
-- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
-
----
