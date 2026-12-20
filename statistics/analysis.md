@@ -27,7 +27,7 @@ _This chart ranks the six zones by a single 0–100 score that combines five hum
 
 _This chart compares each zone's severity score with the number of displaced people per 1,000 residents._
 
--**Key Takeaway**: areas with more severe scores also experience more displacement; the correlation is very strong and positive (r = 0.96, R² = 0.93). The displacement count goes from Southern (45.0, 114 displacement per 1,000 population) to Western (77.2, 512 displacement per 1,000 population).
+- **Key Takeaway**: areas with more severe scores also experience more displacement; the correlation is very strong and positive (r = 0.96, R² = 0.93). The displacement count goes from Southern (45.0, 114 displacement per 1,000 population) to Western (77.2, 512 displacement per 1,000 population).
 
 - **How was it calculated?** Pearson correlation (`CORREL`) between the Severity Index and number of Internally Displaced People (IDPs) per 1,000 residents (IDPs count ÷ population × 1,000), based on a linear trendline.
 - **Why it is important**: displacement is not an input to the index. Therefore, the proximity of this measure provides us with another indication of the effectiveness of the index.
