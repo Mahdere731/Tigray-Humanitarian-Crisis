@@ -124,6 +124,15 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 - Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`, z-scores = `STANDARDIZE`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
 - This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
 
+### Tableau
+
+- The zone-level data and calculated values were rebuilt as five interactive dashboards and a story in Tableau Desktop Public Edition
+- Ethiopia admin-level-2 boundaries were related to the data on zone name to map each indicator by zone
+- A parameter and calculated field let viewers switch the map between six indicators; health facilities and markets are shown as "not operational/functional" so darker always means worse
+- Files and details: [`statistics/tableau/`](statistics/tableau/README.md)
+
+---
+
 ## QGIS Map Visualizations
 
 ### Food Insecurity Severity Across Tigray Zones
