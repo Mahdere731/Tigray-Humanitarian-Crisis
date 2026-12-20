@@ -219,13 +219,24 @@ This project shows us how to apply geographical analysis to examine the state of
 
 ---
 
-## Limitations & Ethics
+## Limitations
 
 - Subnational humanitarian data was not available before 2020
 - The constraints in reporting during periods of conflict affect the accuracy of the data captured
 - The maps capture relative trends, not exact figures or measurements
 - The statistical analyses include data for six zones, so the correlations described are trends identified from patterns in this data, not relationships based upon testing or causation
 - For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
+
+---
+
+## Ethics 
+
+- **No personal data:** all figures are aggregated at the zone level; the project contains no information that identifies individuals, survivors or witnesses
+- **Attribution of claims:** findings about violations, genocide and responsibility are attributed to the organizations and investigators that made them (e.g. UN, Amnesty International, Human Rights Watch), rather than stated as the analyst's own conclusions
+- **Source standards:** the Reference Library includes only credible, published sources; inclusion does not mean endorsement of every conclusion (see the library's disclaimer)
+- **Sensitive content:** the project documents killings, sexual violence and starvation; these are described factually, without graphic images, to respect the dignity of those affected
+- **Positionality:** the analyst is of Tigrayan heritage; this motivates the project, and the methods, sources and limitations are documented so that readers can evaluate the work independently
+- **Transparency:** AI assistance is disclosed (see AI Disclosure), and every statistical result can be traced back to its source data in the workbook
 
 ---
 
