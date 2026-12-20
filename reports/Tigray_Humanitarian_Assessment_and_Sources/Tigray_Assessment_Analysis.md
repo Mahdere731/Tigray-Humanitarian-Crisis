@@ -1,5 +1,7 @@
 # Post-Project Analysis:
 
+_This page covers Sections I–II. The complete assessment (Sections I–VIII) is available as a PDF: [Tigray – Updated Post-Project Analysis](Tigray%20-%20Updated%20Post-Project%20Analysis.pdf)_
+
 ## Project Focus and Purpose
 
 Through a geographical and contextual analysis of internally displaced people (IDPs), food insecurity, medical needs, health facility functionality, market functionality, and regional access constraints, this project examines the ongoing humanitarian crisis in Tigray. Using sub-regional mapping in conjunction with post-conflict reports, the analysis aims to convey how these indicators interact geographically and how they reflect broader patterns of civilian harm, livelihood collapse, and systemic destabilization within Tigray.
