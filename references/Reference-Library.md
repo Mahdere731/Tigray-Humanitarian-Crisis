@@ -868,6 +868,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Foreign Policy**
+
+- ### [Foreign Policy – _There Is a Path to Peace in Tigray (Argument, Mehari Taddele Maru)_ (2022)](https://foreignpolicy.com/2022/03/05/ethiopia-tplf-tigray-abiy-eritrea-amhara-peace/)
+
+---
+
 ## **France 24**
 
 - ### [France 24 – _Ethiopia: video of Tigray massacre lifts lid on 'war without photos'_ (2021)](https://observers.france24.com/en/africa/20210312-ethiopia-tigray-video-massacre-war-mai-harmaz-investigation)
@@ -1950,6 +1956,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Foreign Policy**
+
+- ### [Foreign Policy – _There Is a Path to Peace in Tigray (Argument, Mehari Taddele Maru)_ (2022)](https://foreignpolicy.com/2022/03/05/ethiopia-tplf-tigray-abiy-eritrea-amhara-peace/)
+
+---
+
 ## **Global Centre for the Responsibility to Protect**
 
 - ### [Global Centre for the Responsibility to Protect – _Ethiopia on the Brink: International community must act urgently to prevent mass atrocities_ (2026)](https://www.globalr2p.org/publications/ethiopia-on-the-brink-international-community-must-act-urgently-to-prevent-mass-atrocities/)
@@ -2102,13 +2114,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
-
-## Needs Review
-
-- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data)
-
----
-
-- ### [Data Sources](https://github.com/Mahdere731/Tigray-Humanitarian-Crisis/tree/main/Data/Data%20Sources.md)
-
----
