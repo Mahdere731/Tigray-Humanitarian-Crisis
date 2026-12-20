@@ -36,10 +36,9 @@ A thorough chronology of events from the Tigray conflict, from 2020 to today, wi
 
 - ### [Tigray Conflict Timeline](./timeline/Tigray%20Conflict%20Timeline.md)
 
-- - ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
+- ### [Tableau Dashboards and Story](./statistics/tableau/README.md)
   Five interactive dashboards and a guided story built from the same zone-level data, including a zone map with a dropdown to switch between indicators.
-  ***
-
+  
 ---
 
 ### Tigray Humanitarian Assessment
