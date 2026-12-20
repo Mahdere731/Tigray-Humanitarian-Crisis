@@ -185,10 +185,6 @@ Key results from the zone-level statistical analysis. The full write-up, with al
 
 _Western (77.2) and Northwestern (71.2) scored the highest on a 0–100 scale that took into account food need, medical need, access constraints, health facilities and market functionality._
 
-
-**[Explore the interactive Tableau dashboards and story](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)**
-
-![Tableau Interactive Map dashboard](statistics/tableau/Tableau_Interactive_Map.png)
 ---
 
 ### Severity vs Displacement
@@ -206,6 +202,14 @@ _Zones that had the highest scores were also associated with much higher displac
 _In the dataset, the strongest relationship was between the availability of health facilities and the level of medical need (r = −0.98)._
 
 ➡️ **[See all seven charts and the full analysis](statistics/analysis.md)**
+
+---
+
+### Tableau
+
+![Explore the interactive Tableau dashboards and story](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)
+
+![Tableau Interactive Map dashboard](statistics/tableau/Tableau_Interactive_Map.png)
 
 ---
 
