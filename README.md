@@ -205,12 +205,12 @@ This project shows us how to apply geographical analysis to examine the state of
 
 ## Limitations & Ethics
 
-- Pre-2020 subnational humanitarian data availability is limited
-- Reporting constraints during conflict affect completeness of data
-- Maps represent relative patterns, not exact measurements
-- The statistical analysis covers six zones, so correlations describe patterns in this data rather than tested or causal relationships
-- Certain crisis dimensions are discussed contextually rather than geographically for clarity and to avoid misrepresentation
-
+- Subnational humanitarian data was not available before 2020
+- The constraints in reporting during periods of conflict affect the accuracy of the data captured
+- The maps capture relative trends, not exact figures or measurements
+- The statistical analyses include data for six zones, so the correlations described are trends identified from patterns in this data, not relationships based upon testing or causation
+- For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
+  
 ---
 
 ## Repository Structure
