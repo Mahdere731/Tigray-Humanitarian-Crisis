@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-20T21:26:00.134359+00:00",
+  "generated_at_utc": "2026-12-20T21:29:04.141792+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
   "total_references_found": 217,
-  "already_present": 216,
-  "added": 1,
-  "skipped_duplicates": 164,
-  "uncategorized_unknown": 1,
+  "already_present": 217,
+  "added": 0,
+  "skipped_duplicates": 165,
+  "uncategorized_unknown": 0,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
   ],
@@ -20,10 +20,6 @@
     "statistics/tableau/README.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {
-    "Needs Review": [
-      "https://public.tableau.com/shared/HSMDP5JJC?%3Adisplay_count=n&%3Aorigin=viz_share_link"
-    ]
-  },
-  "modified_references_file": true
+  "added_by_category": {},
+  "modified_references_file": false
 }
