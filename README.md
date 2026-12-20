@@ -207,7 +207,7 @@ _In the dataset, the strongest relationship was between the availability of heal
 
 ### Tableau
 
-![Explore the interactive Tableau dashboards and story](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)
+**[Explore the interactive Tableau dashboards and story](https://public.tableau.com/shared/HSMDP5JJC?:display_count=n&:origin=viz_share_link)**
 
 ![Tableau Interactive Map dashboard](statistics/tableau/Tableau_Interactive_Map.png)
 
