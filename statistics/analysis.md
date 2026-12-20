@@ -70,7 +70,7 @@ _This chart compares each zone's share of Tigray's population with its share of 
 
 _This chart shows how each zone's share of IDPs compares with its share of the population; the line marks 1.0, where the two are equal._
 
--**Takeaway:** Only Western (1.96) and Northwestern (1.41) are above 1.0. Almost all Western displacement is from the Western population. Eastern (0.90), Central (0.79), Southeastern (0.79) and Southern (0.44) are under 1.0.
+- **Takeaway:** Only Western (1.96) and Northwestern (1.41) are above 1.0. Almost all Western displacement is from the Western population. Eastern (0.90), Central (0.79), Southeastern (0.79) and Southern (0.44) are under 1.0.
 
 - **Calculation:** Displacement ratio = share of IDPs ÷ share of population.
 - **Relevance:** This number represents displacement imbalance. As we expected, western areas are the zones of displacement.
@@ -98,7 +98,7 @@ _This chart shows how far each zone's displacement rate sits above or below the 
 
 _This chart summarizes seven relationships between indicators (Pearson r; −1 = perfectly opposite, +1 = perfectly aligned)._
 
--**Key Takeaway:** out of seven correlations there are six strong correlations (|r| ≥ 0.90). Functional health facilities and active markets tend to move inversely to need. Constraints on access tend to move with food insecurity (0.95) and displacement (0.91). There is one exception, which is population size vs. number of IDPs (r = 0.03), where no correlation exists.
+- **Key Takeaway:** out of seven correlations there are six strong correlations (|r| ≥ 0.90). Functional health facilities and active markets tend to move inversely to need. Constraints on access tend to move with food insecurity (0.95) and displacement (0.91). There is one exception, which is population size vs. number of IDPs (r = 0.03), where no correlation exists.
 
 - **Calculation methodology:** The CORREL function was used in order to calculate the correlations for each pair over the six zones. Strengths correspond to the standard guideline: below 0.3 - weak, 0.3-0.7 - moderate, above 0.7 - strong correlation.
 - **Implications:** There is a clear pattern in the indicators where access to services and needs are inversely correlated; where there is access constraint there is an increase in need as well as services failing. The zero-level correlation between population and IDPs means that displacement is not related to the size of the zone.
