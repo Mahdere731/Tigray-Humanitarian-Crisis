@@ -121,8 +121,6 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 - Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`, z-scores = `STANDARDIZE`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
 - This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](Tigray_Zone_Statistics-Github.v1.xlsx)
 
----
-
 ## QGIS Map Visualizations
 
 ### Food Insecurity Severity Across Tigray Zones
