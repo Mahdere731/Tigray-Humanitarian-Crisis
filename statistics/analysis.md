@@ -27,11 +27,11 @@ _This chart ranks the six zones by a single 0–100 score that combines five hum
 
 _This chart compares each zone's severity score with the number of displaced people per 1,000 residents._
 
--**Key Takeaway**: areas with more severe scores also experience more displacement; the correlation is very strong and positive (r = 0.96, R² = 0.93). The displacement count goes from Southern (45.0, 114 displacement per 1,000 population) to Western (77.2, 512 displacement per 1,000 population).  
+-**Key Takeaway**: areas with more severe scores also experience more displacement; the correlation is very strong and positive (r = 0.96, R² = 0.93). The displacement count goes from Southern (45.0, 114 displacement per 1,000 population) to Western (77.2, 512 displacement per 1,000 population).
 
-- **How was it calculated?** Pearson correlation (`CORREL`) between the Severity Index and number of Internally Displaced People (IDPs) per 1,000 residents (IDPs count ÷ population × 1,000), based on a linear trendline.  
+- **How was it calculated?** Pearson correlation (`CORREL`) between the Severity Index and number of Internally Displaced People (IDPs) per 1,000 residents (IDPs count ÷ population × 1,000), based on a linear trendline.
 - **Why it is important**: displacement is not an input to the index. Therefore, the proximity of this measure provides us with another indication of the effectiveness of the index.
--In the context of documentation reporting, it notes the connection with the exact conditions related to the conflict. [Human Rights Watch](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone) and [Amnesty International](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone) noted the forced expulsion of more than a hundred thousand of Tigrayans from Western Tigray between November 2020 and onwards. These included killings, mass detentions, the looting of crops and livestock, as well as cutting off of assistance. [Addis Standard](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care) and [Al Jazeera](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts) further noted that people who had been displaced continued to experience issues with hunger and access to medical care.
+  -In the context of documentation reporting, it notes the connection with the exact conditions related to the conflict. [Human Rights Watch](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone) and [Amnesty International](https://amnesty.org/en/latest/news/2022/04/ethiopia-crimes-against-humanity-in-western-tigray-zone) noted the forced expulsion of more than a hundred thousand of Tigrayans from Western Tigray between November 2020 and onwards. These included killings, mass detentions, the looting of crops and livestock, as well as cutting off of assistance. [Addis Standard](https://addisstandard.com/over-1700-idps-at-hitsats-center-in-tigray-in-critical-condition-amid-severe-hunger-lack-of-medical-care) and [Al Jazeera](https://www.aljazeera.com/features/2026/1/23/hunger-death-devastation-no-respite-in-tigray-a-year-after-us-aid-cuts) further noted that people who had been displaced continued to experience issues with hunger and access to medical care.
 
 ---
 
@@ -44,7 +44,7 @@ _This chart compares the share of health facilities still operating with the lev
 - **Takeaway:** when less health facilities are working, the Medical Need Index becomes greater (r = −0.98, R² = 0.97). Western has only 29% of its facilities working with a Medical Need score of 75; Southern has 55% facilities working with a Medical Need score of 45.
 - **Calculation:** correlation (CORREL) was calculated using the percentage of operational health facilities with the Medical Need Index and linear trendline was built.
 - **Relevance:** this is the strongest correlation that is present in the whole dataset. This correlation demonstrates direct link between the level of damage to the health care systems and unmet medical need. This correlation validates that the disruption in healthcare system should be included among the key components in crisis.
-**Context from reporting:** a [study published in Frontiers in Public Health (2024)](https://doi.org/10.3389/fpubh.2024.1271028) found that of all health posts, health centers, and hospitals in the areas it reached, 81% were fully or partially destroyed or looted (not Western Tigray), which had implications for chronic condition treatments and caused spikes in infectious diseases, as well as cases of severe acute malnutrition and maternal and child deaths. [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) found many of the country's health facilities were destroyed or vandalized. [Doctors Without Borders (MSF)](https://www.doctorswithoutborders.org/latest/tigray-crisis-we-are-suffering-lack-medical-care) reported the displaced not having access to health care for extended periods. Following the resumption of violence, the [WHO issued a warning](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who) that the system was teetering on the edge due to a shortage of health workers, supplies, and medicines.
+  **Context from reporting:** a [study published in Frontiers in Public Health (2024)](https://doi.org/10.3389/fpubh.2024.1271028) found that of all health posts, health centers, and hospitals in the areas it reached, 81% were fully or partially destroyed or looted (not Western Tigray), which had implications for chronic condition treatments and caused spikes in infectious diseases, as well as cases of severe acute malnutrition and maternal and child deaths. [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) found many of the country's health facilities were destroyed or vandalized. [Doctors Without Borders (MSF)](https://www.doctorswithoutborders.org/latest/tigray-crisis-we-are-suffering-lack-medical-care) reported the displaced not having access to health care for extended periods. Following the resumption of violence, the [WHO issued a warning](https://www.aljazeera.com/news/2026/11/2/violence-in-northern-ethiopia-pushing-health-system-towards-collapse-who) that the system was teetering on the edge due to a shortage of health workers, supplies, and medicines.
 
 ---
 
@@ -70,9 +70,10 @@ _This chart compares each zone's share of Tigray's population with its share of 
 
 _This chart shows how each zone's share of IDPs compares with its share of the population; the line marks 1.0, where the two are equal._
 
--**Takeaway:** Only Western (1.96) and Northwestern (1.41) are above 1.0. Almost all Western displacement is from the Western population. Eastern (0.90), Central (0.79), Southeastern (0.79) and Southern (0.44) are under 1.0.  
-- **Calculation:** Displacement ratio = share of IDPs ÷ share of population.  
-- **Relevance:** This number represents displacement imbalance. As we expected, western areas are the zones of displacement.  
+-**Takeaway:** Only Western (1.96) and Northwestern (1.41) are above 1.0. Almost all Western displacement is from the Western population. Eastern (0.90), Central (0.79), Southeastern (0.79) and Southern (0.44) are under 1.0.
+
+- **Calculation:** Displacement ratio = share of IDPs ÷ share of population.
+- **Relevance:** This number represents displacement imbalance. As we expected, western areas are the zones of displacement.
 - **From reporting:** two zones with above 1.0 are in accordance with the zones reported in the [timeline](../timeline/Tigray%20Conflict%20Timeline.md). In case of the Western zone, as documented by [Human Rights Watch](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone), hundreds of thousands of Tigray civilians, forced to flee to other parts of the country since November 2020, were expelled out of the zone; while ReliefWeb (April 2025) reported that the Northwest hosted about 40% of 760,000 who were displaced from the zone.
 
 ---
@@ -84,10 +85,10 @@ _This chart shows how each zone's share of IDPs compares with its share of the p
 _This chart shows how far each zone's displacement rate sits above or below the average of the six zones, measured in standard deviations._
 
 - **Takeaway:** The Western zone ranks 1.67 standard deviations above the average; Northwestern is at 0.66 above average. Eastern (−0.26), Central (−0.47), and Southeastern (−0.48) regions were just slightly below the mean while Southern was the furthest below at −1.12.
-- **Calculations:** We performed the *STANDARDIZE* function for IDPs per 1,000 residents, using the average of 273.8 and standard deviation of 142.7 for the six zones.
+- **Calculations:** We performed the _STANDARDIZE_ function for IDPs per 1,000 residents, using the average of 273.8 and standard deviation of 142.7 for the six zones.
 - **Importance of these data:** Z-scores enable us to compare data from different zones on the same scale. They show Western has not the highest rate among all of Tigray, but an unusually high rate relative to others.
 - **Context from the above report:** The above report explains the reasons behind the continued gap.
-Returning to Western Tigray has not resolved as of the end of the ceasefire in 2022 (see [HRW 2023](https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce) and [Al Jazeera 2026](https://aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade)). Moreover, conflicts resumé in 2026 further increased the difficulties of displaced families in Western Tigray.
+  Returning to Western Tigray has not resolved as of the end of the ceasefire in 2022 (see [HRW 2023](https://hrw.org/news/2023/06/01/ethiopia-ethnic-cleansing-persists-under-tigray-truce) and [Al Jazeera 2026](https://aljazeera.com/news/2026/11/11/tigray-displaced-families-fear-renewed-war-as-hopes-of-returning-home-fade)). Moreover, conflicts resumé in 2026 further increased the difficulties of displaced families in Western Tigray.
 
 ---
 
@@ -101,7 +102,7 @@ _This chart summarizes seven relationships between indicators (Pearson r; −1 =
 
 - **Calculation methodology:** The CORREL function was used in order to calculate the correlations for each pair over the six zones. Strengths correspond to the standard guideline: below 0.3 - weak, 0.3-0.7 - moderate, above 0.7 - strong correlation.
 - **Implications:** There is a clear pattern in the indicators where access to services and needs are inversely correlated; where there is access constraint there is an increase in need as well as services failing. The zero-level correlation between population and IDPs means that displacement is not related to the size of the zone.
-  
+
 **From documented reporting:** [Humanitarian Outcomes (2021)](https://humanitarianoutcomes.org/sites/default/files/score/score_tigray_report_2021_v2.pdf) estimated that at the most only 39% of those in need were able to access any aid. Respondents most often pointed to government restrictions (again), and insecurity, as obstacles. [GEOGLAM Crop Monitor](https://www.cropmonitor.org/conflict-reports) reports that market infrastructure was either damaged or destroyed in 85 out of the 200 Tigray markets; 83% of households faced challenges getting to the market in January 2022, with aid only being received by air starting in December 2021. Restricted access, damaged markets and deteriorated services, the same links of correlation.
 
 ---

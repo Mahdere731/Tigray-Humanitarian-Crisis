@@ -17,11 +17,11 @@ It must be mentioned that the project did not attempt to depict all possible loc
 ## Key Findings
 
 - **Western and Northwestern Tigray are the most severely impacted zones** compared to others (scores of 77.2 and 71.2, respectively) in contrast to Southern Tigray, which has the least (45.0).
-  
+
 - **There is a strong positive relationship between severity and displacement (r = 0.96).** Note again, Displacement is not part of the index, but we have an external indicator in displacement as shown above.
-  
+
 - **Health system collapse tracks medical need (r = -0.98).** Zones with reduced working health facilities are seen to show a higher need for medical support.
-  
+
 - **Displacement is highly clustered, not proportional to population distribution.** The Western Zone of Tigray represents approximately 13.2% of the total population of the region and yet accounts for over 25.9% of the internally displaced persons (IDPs). There is no correlation between the area of zones and the number of IDPs (r = 0.03).
 
 _Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
@@ -117,6 +117,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 - Each thematic layer was exported as static PNG outputs with consistent map extent and styling
 
 ### Excel
+
 - The same data at the zone level was entered into an Excel spreadsheet using live formulae, making it possible to trace back each result to the data upon which it was based.
 - Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`, z-scores = `STANDARDIZE`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
 - This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
@@ -206,7 +207,7 @@ This project shows us how to apply geographical analysis to examine the state of
 - The maps capture relative trends, not exact figures or measurements
 - The statistical analyses include data for six zones, so the correlations described are trends identified from patterns in this data, not relationships based upon testing or causation
 - For flow and clarity of communication and to prevent inaccurate representation of the crisis, some crisis-related aspects are explained using a contextual approach instead of a geospatial approach
-  
+
 ---
 
 ## Repository Structure
