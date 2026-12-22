@@ -456,6 +456,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Science of Remote Sensing – _Satellite data shows resilience of Tigrayan farmers in crop cultivation during civil war_ (2024)](https://doi.org/10.1016/j.srs.2024.100140)
+
+---
+
 ## **Frontiers in Public Health**
 
 - ### [Frontiers in Public Health – _Damage to the public health system caused by war-related looting or vandalism in the Tigray region of Northern Ethiopia_ (2024)](https://doi.org/10.3389/fpubh.2024.1271028)
@@ -1653,6 +1657,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Science of Remote Sensing**
 
 - ### [Science of Remote Sensing – _Eyes in the sky on Tigray, Ethiopia - Monitoring the impact of armed conflict on cultivated highlands using satellite imagery_ (2024)](https://www.sciencedirect.com/science/article/pii/S2666017224000178)
+
+---
+
+- ### [Science of Remote Sensing – _Satellite data shows resilience of Tigrayan farmers in crop cultivation during civil war_ (2024)](https://doi.org/10.1016/j.srs.2024.100140)
 
 ---
 
