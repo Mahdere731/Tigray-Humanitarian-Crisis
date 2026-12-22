@@ -22,7 +22,7 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 - **Health system collapse tracks medical need (r = -0.98).** Zones with reduced working health facilities are seen to show a higher need for medical support.
 
-- **Displacement is highly clustered, not proportional to population distribution.** The Western Zone of Tigray represents approximately 13.2% of the total population of the region and yet accounts for over 25.9% of the internally displaced persons (IDPs). There is no correlation between the area of zones and the number of IDPs (r = 0.03).
+- **- **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
 
 _Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
 
