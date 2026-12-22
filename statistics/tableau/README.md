@@ -12,13 +12,14 @@ _Six zones; correlations describe patterns in this data, not causes._
 
 The story walks through the five dashboards in order. Each story point has a caption that states one finding:
 
-| #   | Dashboard       | Caption                                                                                                  |
-| --- | --------------- | -------------------------------------------------------------------------------------------------------- |
-| 1   | Overview        | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
-| 2   | Displacement    | Western and North Western hold 47.5% of IDPs but 28.5% of the population                                 |
-| 3   | Food & Markets  | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
-| 4   | Health & Access | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
-| 5   | Interactive Map | Explore by zone: Western and North Western rank highest on every indicator                               |
+| #   | Dashboard                 | Caption                                                                                                  |
+| --- | ------------------------- | -------------------------------------------------------------------------------------------------------- |
+| 1   | Overview                  | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
+| 2   | Displacement              | Northwestern and Central host 67.5% of Tigray's displaced people (IOM, 2024)                             |
+| 3   | Food & Markets            | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
+| 4   | Health & Access           | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
+| 5   | Interactive Map           | Explore by zone: Western and North Western rank highest on every indicator                               |
+| 6   | Sources, methods & limits | Sources, methods and limits of this analysis                                                             |
 
 ---
 
@@ -29,7 +30,6 @@ The story walks through the five dashboards in order. Each story point has a cap
 ![Tableau Overview dashboard](Tableau_Overview.png)
 
 - Composite Severity Index by Zone (0–100)
-- Severity vs Displacement (r = 0.96, R² = 0.93)
 - Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
 - Correlation Between Humanitarian Indicators (n = 6 zones)
 
@@ -37,9 +37,10 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ![Tableau Displacement dashboard](Tableau_Displacement.png)
 
-- Displacement Ratio by Zone (above 1.0 = disproportionately displaced)
-- Share of Population vs Share of IDPs
-- Displacement Relative to Average (z-score)
+- Where displaced people are staying (IOM, July–August 2024)
+- Where the largest group at each site came from (IOM, July–August 2024)
+- Share of displaced people in sites where the largest group is from Western Tigray (IOM, July–August 2024)
+- Source: IOM DTM Site Assessment Round 37. Western Tigray has no surveyed sites in this data, which does not mean zero.
 
 ### 3. Food & Markets
 
@@ -61,7 +62,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ![Tableau Interactive Map dashboard](Tableau_Interactive_Map.png)
 
-- A zone map of Tigray, with a dropdown to switch between six indicators: Severity Index, Food Need, Medical Need, IDPs per 1,000, Health Facilities Not Operational (%) and Markets Not Functional (%)
+- A zone map of Tigray, with a dropdown to switch between five indicators: Severity Index, Food Need, Medical Need, Health Facilities Not Operational (%) and Markets Not Functional (%)
 - Health facilities and markets are shown as "not operational" and "not functional", so darker red always means worse conditions
 - A bar chart beside the map follows the same dropdown. Clicking a zone on the map highlights it in the bars.
 - Mekelle (city zone) is not included in the six-zone data and appears without color
@@ -70,13 +71,13 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ## How It Was Built
 
-- **Data:** [`Tigray_Tableau_Data.xlsx`](Tigray_Tableau_Data.xlsx) is a Tableau-ready copy of the zone-level data and calculated values from [`Tigray_Zone_Statistics.xlsx`](../Tigray_Zone_Statistics.xlsx), with one row per zone.
+- **Data:** [`Tigray_Tableau_Data.xlsx`](Tigray_Tableau_Data.xlsx) is a Tableau-ready copy of the zone-level data and calculated values from [`Tigray_Zone_Statistics.xlsx`](../Tigray_Zone_Statistics.xlsx), with one row per zone. Its Displacement and Origin sheets are totals from the 654 Tigray site records in IOM DTM Site Assessment Round 37 (July–August 2024).
 - **Boundaries:** Ethiopia admin-level-2 (zone) boundaries, related to the data on zone name and filtered to Tigray.
 - **Calculated fields:**
-  - `Over-represented`: flags zones with a displacement ratio above 1.0
-  - `Above Average`: flags zones with a positive IDPs per 1,000 z-score
+  - `Top Hosting Zones`: highlights Northwestern and Central on the displacement chart
+  - `Western`: highlights Western Tigray on the origin chart
   - `Selected Indicator`: switches the map and bars between indicators using the `Map Indicator` parameter
-- **Analytics:** linear trend lines on the scatter plots (one line across all six zones), and a reference line at 1.0 on the displacement ratio
+- **Analytics:** linear trend lines on the scatter plots (one line across all six zones)
 - **Interactivity:** the indicator dropdown, and a highlight action from the map to the bar chart
 
 ---
