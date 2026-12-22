@@ -13,14 +13,15 @@ This file lists the datasets, assessments and reports behind the project's QGIS 
 
 ### 1. Datasets Used in the QGIS Maps and Excel Workbook
 
-| Dataset                                                                                                                                       | Used for                                                                         |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [Humanitarian Data Exchange (HDX) – Ethiopia (incl. IOM / DTM internal displacement datasets)](https://data.humdata.org/group/eth)            | Zone-level administrative boundaries for the QGIS joins; displacement data       |
-| [HDX – Ethiopia IDP Subnational (zone-level) datasets](https://data.humdata.org/search?q=ethiopia+idp)                                        | IDP map layer, IDP counts and IDPs per 1,000 residents                           |
-| [HDX – Functional Markets and Market Functionality datasets (Ethiopia)](https://data.humdata.org/search?q=functional+markets+ethiopia)        | Functional markets map layer and Markets Functional column                       |
-| [HDX – Health Facilities Operational Status datasets (Ethiopia / Tigray)](https://data.humdata.org/search?q=health+facilities+ethiopia)       | Operational health facilities map layer and Health Facilities Operational column |
-| [HDX – Medical Need and Humanitarian Needs Overview datasets](https://data.humdata.org/search?q=medical+need+ethiopia)                        | Medical needs map layer and Medical Need Index                                   |
-| [HDX – Access Severity and Regional Access Constraint datasets (OCHA / REACH)](https://data.humdata.org/search?q=access+constraints+ethiopia) | Access Constraint Score                                                          |
+| Dataset                                                                                                                                               | Used for                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [Humanitarian Data Exchange (HDX) – Ethiopia (incl. IOM / DTM internal displacement datasets)](https://data.humdata.org/group/eth)                    | Zone-level administrative boundaries for the QGIS joins; displacement data         |
+| [HDX – Ethiopia IDP Subnational (zone-level) datasets](https://data.humdata.org/search?q=ethiopia+idp)                                                | IDP map layer (earlier IDP figures, being revised)                                 |
+| [IOM DTM – Ethiopia Site Assessment Round 37 (July–August 2024), via HDX](https://data.humdata.org/dataset/ethiopia-baseline-assessment-data-iom-dtm) | Displacement charts: IDPs hosted by zone; origin of the largest group at each site |
+| [HDX – Functional Markets and Market Functionality datasets (Ethiopia)](https://data.humdata.org/search?q=functional+markets+ethiopia)                | Functional markets map layer and Markets Functional column                         |
+| [HDX – Health Facilities Operational Status datasets (Ethiopia / Tigray)](https://data.humdata.org/search?q=health+facilities+ethiopia)               | Operational health facilities map layer and Health Facilities Operational column   |
+| [HDX – Medical Need and Humanitarian Needs Overview datasets](https://data.humdata.org/search?q=medical+need+ethiopia)                                | Medical needs map layer and Medical Need Index                                     |
+| [HDX – Access Severity and Regional Access Constraint datasets (OCHA / REACH)](https://data.humdata.org/search?q=access+constraints+ethiopia)         | Access Constraint Score                                                            |
 
 ---
 
@@ -29,6 +30,7 @@ This file lists the datasets, assessments and reports behind the project's QGIS 
 - [GEOGLAM Crop Monitor – Conflict and Food Insecurity Reports (2021–2022)](https://www.cropmonitor.org/conflict-reports): displacement estimates for Tigray in 2021
 - [HDX – Ethiopia Internal Displacement datasets (IOM / DTM)](https://data.humdata.org/group/eth)
 - [HDX – Ethiopia IDP Subnational (zone-level) datasets](https://data.humdata.org/search?q=ethiopia+idp)
+- [IOM DTM – Ethiopia Site Assessment Round 37 (July–August 2024), via HDX](https://data.humdata.org/dataset/ethiopia-baseline-assessment-data-iom-dtm): IDPs hosted by zone and origin of the largest group at each site, totaled from 654 Tigray site records
 
 ---
 
