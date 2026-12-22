@@ -788,6 +788,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [BBC – _Tigray party says ban threatens Ethiopia peace deal_ (2025)](https://www.bbc.com/news/articles/czxykqdlkego)
+
+---
+
 - ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
 
 ---
@@ -797,6 +801,18 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [BBC – _Ethiopia's Virgin Mary festival in Tigray cancelled over drone strike fears_ (2026)](https://bbc.com/news/articles/c24me64n31qo)
+
+---
+
+- ### [BBC – _Internet restricted after fighting breaks out in Ethiopia's Tigray region_ (2026)](https://www.bbc.com/news/articles/cqp8dxxg325no)
+
+---
+
+- ### [BBC – _Ethiopia warns Eritrea it will defend itself after troops cross border_ (2026)](https://www.bbc.com/news/articles/c65ynvw250y1o)
+
+---
+
+- ### [BBC – _Ethiopia acquires Russian fighter jets and air defence systems amid war in Tigray_ (2026)](https://www.bbc.com/news/articles/cw78prj801pvo)
 
 ---
 
@@ -2002,7 +2018,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **BBC**
 
+- ### [BBC – _Tigray party says ban threatens Ethiopia peace deal_ (2025)](https://www.bbc.com/news/articles/czxykqdlkego)
+
+---
+
 - ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
+
+---
+
+- ### [BBC – _Internet restricted after fighting breaks out in Ethiopia's Tigray region_ (2026)](https://www.bbc.com/news/articles/cqp8dxxg325no)
+
+---
+
+- ### [BBC – _Ethiopia warns Eritrea it will defend itself after troops cross border_ (2026)](https://www.bbc.com/news/articles/c65ynvw250y1o)
+
+---
+
+- ### [BBC – _Ethiopia acquires Russian fighter jets and air defence systems amid war in Tigray_ (2026)](https://www.bbc.com/news/articles/cw78prj801pvo)
 
 ---
 
