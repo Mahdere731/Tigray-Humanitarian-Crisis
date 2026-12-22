@@ -112,6 +112,10 @@
 
 ---
 
+- ### [Human Rights Watch – _Ethiopia: Eritrean Refugees Targeted in Tigray_ (2021)](https://www.hrw.org/news/2021/09/16/ethiopia-eritrean-refugees-targeted-tigray)
+
+---
+
 - ### [Human Rights Watch – _Crimes against Humanity and Ethnic Cleansing in Ethiopia’s Western Tigray Zone: "We Will Erase You from This Land"_ (2022)](https://www.hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone)
 
 ---
@@ -310,6 +314,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+- ### [UNHCR – _Briefing Notes: Eritrean refugees in Tigray caught up in conflict_ (2021)](https://www.unhcr.org/us/news/briefing-notes/eritrean-refugees-tigray-caught-conflict)
+
+---
+
 - ### [UNHCR – _EMERGENCY APPEAL: Ethiopia Tigray emergency_](https://www.unhcr.org/africa/emergencies/ethiopia-tigray-emergency)
 
 ---
@@ -319,6 +327,12 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [UNHCR – _ETHIOPIA HUMANITARIAN CRISIS_](https://www.unrefugees.org/emergencies/ethiopia/)
+
+---
+
+## **European Council on Refugees and Exiles (ECRE)**
+
+- ### [ECRE – _Ethiopia: UN Given Access to Deliver Aid as Conflict Continues, Eritrean Refugees Abducted in Tigray_ (2020)](https://ecre.org/ethiopia-un-given-access-to-deliver-aid-to-the-tigray-region-as-conflict-continues-eritrean-refugees-abducted-in-tigray/)
 
 ---
 
@@ -333,6 +347,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 ## **Refugees International**
+
+- ### [Refugees International – _Nowhere to Run: Eritrean Refugees in Tigray_ (2022)](https://www.refugeesinternational.org/reports-briefs/nowhere-to-run-eritrean-refugees-in-tigray/)
+
+---
 
 - ### [Refugees International – _Scars of War and Deprivation: An Urgent Call to Reverse Tigray’s Humanitarian Crisis_ (2024)](https://www.refugeesinternational.org/reports-briefs/scars-of-war-and-deprivation-an-urgent-call-to-reverse-tigrays-humanitarian-crisis/)
 
@@ -720,6 +738,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [AP – _Eritrean refugees under attack in Ethiopia’s Tigray war_ (2021)](https://apnews.com/article/africa-united-nations-ethiopia-eritrea-edbf5a0a2b903745642d7c73d36b8b17)
+
+---
+
 - ### [AP – _Ethiopia's prime minister accuses Eritrea of mass killings during Tigray war_ (2026)](https://apnews.com/article/ethiopia-eritrea-tigray-war-108f32cdd0c24ed009bb623b597b7c96)
 
 ---
@@ -761,6 +783,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 ## **BBC**
+
+- ### [BBC – _Ethiopia's Tigray crisis: UN 'alarmed' by treatment of Eritrean refugees_ (2020)](https://www.bbc.com/news/world-africa-55277843)
+
+---
 
 - ### [BBC – _Hundreds flee fighting in northern Ethiopia as fears rise of return to civil war_ (2026)](https://www.bbc.com/news/articles/cdrv6r3xgyeo)
 
@@ -1007,6 +1033,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Reuters – _Government Forces Seize Capital of Ethiopia's Tigray Region From Rebels_ (2026)](https://www.usnews.com/news/world/articles/2026-10-04/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels)
+
+---
+
+- ### [Reuters – _Eritrean refugees in Ethiopia's Tigray region displaced again by violence_](https://www.reuters.com/graphics/ETHIOPIA-CONFLICT/ERITREA/egpbkmmozvq/)
 
 ---
 
@@ -1630,9 +1660,33 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **AP**
+
+- ### [AP – _Eritrean refugees under attack in Ethiopia’s Tigray war_ (2021)](https://apnews.com/article/africa-united-nations-ethiopia-eritrea-edbf5a0a2b903745642d7c73d36b8b17)
+
+---
+
+## **BBC**
+
+- ### [BBC – _Ethiopia's Tigray crisis: UN 'alarmed' by treatment of Eritrean refugees_ (2020)](https://www.bbc.com/news/world-africa-55277843)
+
+---
+
 ## **Discover Mental Health**
 
 - ### [Discover Mental Health – _Post-traumatic stress disorder symptoms among internally displaced persons: unveiling the impact of the war of Tigray_ (2024)](https://doi.org/10.1007/s44192-024-00069-2)
+
+---
+
+## **European Council on Refugees and Exiles (ECRE)**
+
+- ### [ECRE – _Ethiopia: UN Given Access to Deliver Aid as Conflict Continues, Eritrean Refugees Abducted in Tigray_ (2020)](https://ecre.org/ethiopia-un-given-access-to-deliver-aid-to-the-tigray-region-as-conflict-continues-eritrean-refugees-abducted-in-tigray/)
+
+---
+
+## **Human Rights Watch**
+
+- ### [Human Rights Watch – _Ethiopia: Eritrean Refugees Targeted in Tigray_ (2021)](https://www.hrw.org/news/2021/09/16/ethiopia-eritrean-refugees-targeted-tigray)
 
 ---
 
@@ -1642,15 +1696,31 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Refugees International**
+
+- ### [Refugees International – _Nowhere to Run: Eritrean Refugees in Tigray_ (2022)](https://www.refugeesinternational.org/reports-briefs/nowhere-to-run-eritrean-refugees-in-tigray/)
+
+---
+
 ## **ReliefWeb**
 
 - ### [ReliefWeb – _Unsafe and Overcrowded: The Shelter Crisis Facing Displaced Families in Tigray (April 2025)_](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)
 
 ---
 
+## **Reuters**
+
+- ### [Reuters – _Eritrean refugees in Ethiopia's Tigray region displaced again by violence_](https://www.reuters.com/graphics/ETHIOPIA-CONFLICT/ERITREA/egpbkmmozvq/)
+
+---
+
 ## **United Nations High Commissioner for Refugees (UNHCR)**
 
 - ### [UNHCR – _Briefing Notes: UNHCR reaches destroyed camps in northern Tigray_ (2021)](https://www.unhcr.org/us/news/briefing-notes/unhcr-reaches-destroyed-camps-northern-tigray)
+
+---
+
+- ### [UNHCR – _Briefing Notes: Eritrean refugees in Tigray caught up in conflict_ (2021)](https://www.unhcr.org/us/news/briefing-notes/eritrean-refugees-tigray-caught-conflict)
 
 ---
 
