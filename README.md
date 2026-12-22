@@ -18,11 +18,9 @@ It must be mentioned that the project did not attempt to depict all possible loc
 
 - **Western and Northwestern Tigray are the most severely impacted zones** compared to others (scores of 77.2 and 71.2, respectively) in contrast to Southern Tigray, which has the least (45.0).
 
-- **There is a strong positive relationship between severity and displacement (r = 0.96).** Note again, Displacement is not part of the index, but we have an external indicator in displacement as shown above.
-
 - **Health system collapse tracks medical need (r = -0.98).** Zones with reduced working health facilities are seen to show a higher need for medical support.
 
-- **- **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
+- **Displacement is concentrated in two zones.** Northwestern and Central Tigray host about two-thirds of the region's 760,406 displaced people (IOM data from 2024, reported by [OCHA, April 2025](https://reliefweb.int/report/ethiopia/unsafe-and-overcrowded-shelter-crisis-facing-displaced-families-tigray-april-2025)). Many were expelled from Western Tigray, as documented by Human Rights Watch and Amnesty International.
 
 _Based on six zones; these are descriptive patterns, not causal claims. See the [full statistical analysis](statistics/analysis.md)._
 
@@ -72,7 +70,7 @@ The library can be browsed two ways:
 
 ### Statistical Analysis
 
-This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics to a composite severity index, displacement ratios, z-scores and correlations between indicators of the humanitarian crisis. Each of the 7 figures includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
+This is a zone-level statistical analysis that was developed in Excel using the same data sources as the QGIS maps. It includes a wide range of analyses, from descriptive statistics to a composite severity index and correlations between indicators of the humanitarian crisis. Each figure includes an explanation of how the figure was developed, its relevance and meaning, and reference support from the Reference Library.
 
 - ### [Statistics and Graph Analysis](./statistics/analysis.md)
 
@@ -128,7 +126,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 
 - The zone-level data and calculated values were rebuilt as five interactive dashboards and a story in Tableau Desktop Public Edition
 - Ethiopia admin-level-2 boundaries were related to the data on zone name to map each indicator by zone
-- A parameter and calculated field let viewers switch the map between six indicators; health facilities and markets are shown as "not operational/functional" so darker always means worse
+- A parameter and calculated field let viewers switch the map between five indicators; health facilities and markets are shown as "not operational/functional" so darker always means worse
 - Files and details: [`statistics/tableau/`](statistics/tableau/README.md)
 
 ---
@@ -157,6 +155,8 @@ _This map visualizes relative differences in constraints on access to medical se
 
 _This map displays the distribution of internally displaced persons (IDPs) aggregated by administrative zone, emphasizing relative displacement patterns._
 
+_Note: IDP figures in this map are being revised. Western Tigray's figure counts people displaced from the zone, not people sheltering there._
+
 ---
 
 ### Operational Health Facilities Across Tigray Zones
@@ -177,7 +177,7 @@ _This map shows reported levels of market functionality across Tigray zones, ind
 
 ## Statistical Analysis
 
-Key results from the zone-level statistical analysis. The full write-up, with all seven charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
+Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
 
 ### Composite Severity Index by Zone
 
@@ -187,21 +187,13 @@ _Western (77.2) and Northwestern (71.2) scored the highest on a 0–100 scale th
 
 ---
 
-### Severity vs Displacement
-
-![Severity vs Displacement](statistics/charts/Severity_vs_Displacement.png)
-
-_Zones that had the highest scores were also associated with much higher displacement (r = 0.96). However, note that displacement was not included as part of the index, thereby making this a good independent check._
-
----
-
 ### Fewer Working Health Facilities, Higher Medical Need
 
 ![Fewer Working Health Facilities, Higher Medical Need](statistics/charts/Fewer_Working_Health_Facilities_Higher_Medical_Need.png)
 
 _In the dataset, the strongest relationship was between the availability of health facilities and the level of medical need (r = −0.98)._
 
-➡️ **[See all seven charts and the full analysis](statistics/analysis.md)**
+➡️ **[See all charts and the full analysis](statistics/analysis.md)**
 
 ---
 
