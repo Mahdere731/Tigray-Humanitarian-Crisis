@@ -404,6 +404,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ## **Humanitarian Data Exchange (HDX)**
 
+- ### [Humanitarian Data Exchange – _IOM DTM Ethiopia Site Assessment Round 37 (July–August 2024)_ (2024)](https://data.humdata.org/dataset/ethiopia-baseline-assessment-data-iom-dtm)
+
+---
+
 - ### [Humanitarian Data Exchange – _Humanitarian datasets, administrative boundaries, displacement, and crisis mapping resources_](https://data.humdata.org/group/eth)
 
 ---
@@ -1733,6 +1737,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Human Rights Watch**
 
 - ### [Human Rights Watch – _Ethiopia: Eritrean Refugees Targeted in Tigray_ (2021)](https://www.hrw.org/news/2021/09/16/ethiopia-eritrean-refugees-targeted-tigray)
+
+---
+
+## **Humanitarian Data Exchange (HDX)**
+
+- ### [Humanitarian Data Exchange – _IOM DTM Ethiopia Site Assessment Round 37 (July–August 2024)_ (2024)](https://data.humdata.org/dataset/ethiopia-baseline-assessment-data-iom-dtm)
 
 ---
 
