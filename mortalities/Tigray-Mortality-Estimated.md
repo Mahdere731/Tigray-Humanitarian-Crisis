@@ -1,6 +1,6 @@
 # Mortality in the Tigray War
 
-There is no single agreed death toll for the Tigray war (November 2020 – November 2022). The sources below measure **different things**: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their figures should not be added together or compared as if they were the same measure.
+There is no one agreed death toll for the Tigray war (November 2020 – November 2022). The sources below measure **different things**: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their figures should not be added together or compared as if they were the same measure.
 
 All sources are also listed in the [Reference Library](../references/Reference-Library.md).
 
@@ -17,7 +17,7 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 **Notes**
 
-- Ghent's figure covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is higher.
+- Ghent's figure covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is higher as the war was not contained within Tigray but also dragged out to neighboring regions.
 - Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022).
 - The "up to 800,000" figures match Ghent's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
 
@@ -50,7 +50,7 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 
 ## Civilian deaths and injuries: evidence from inside Tigray
 
-These studies were carried out by researchers in Tigray after the fighting stopped. They cover the six accessible zones; Western Tigray could not be reached.
+These studies were carried out by researchers in Tigray after the fighting stopped. They cover the six accessible zones; Western Tigray could not be reached, Western Tigray was subject to extreme ethnic violence and extrajudicial killings.
 
 - [Gebregziabher et al., _Population Health Metrics_ (2025)](https://doi.org/10.1186/s12963-025-00373-1): health facility records from June 2021 to October 2022 list **1,143 civilian casualties from airstrikes** (**385 killed**, 758 injured) across six zones. Almost a third of the victims (28.3%) were children.
 
