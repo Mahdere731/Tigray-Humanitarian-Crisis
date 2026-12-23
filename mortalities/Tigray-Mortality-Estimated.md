@@ -54,14 +54,14 @@ These studies were carried out by researchers in Tigray after the fighting stopp
 
 - [Gebregziabher et al., _Population Health Metrics_ (2025)](https://doi.org/10.1186/s12963-025-00373-1): health facility records from June 2021 to October 2022 list **1,143 civilian casualties from airstrikes** (**385 killed**, 758 injured) across six zones. Almost a third of the victims (28.3%) were children.
 
-  | Zone | Killed | Injured |
-  | --- | --- | --- |
-  | Southern | 112 | 216 |
-  | Southeastern | 101 | 196 |
-  | Northwestern | 95 | 233 |
-  | Central | 59 | 8 |
-  | Mekelle | 18 | 103 |
-  | Eastern | 0 | 3 |
+  | Zone         | Killed | Injured |
+  | ------------ | ------ | ------- |
+  | Southern     | 112    | 216     |
+  | Southeastern | 101    | 196     |
+  | Northwestern | 95     | 233     |
+  | Central      | 59     | 8       |
+  | Mekelle      | 18     | 103     |
+  | Eastern      | 0      | 3       |
 
 - [Civilian family members' deaths and perceived causes in war-torn Tigray](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/): a household survey from March to June 2023 found that **5%** of 13,915 participants had lost a civilian family member to the war.
 - [Haileselassie et al., _BMC Public Health_ (2024)](https://doi.org/10.1186/s12889-024-20932-9): in nine districts and 53 displacement sites, **2,694 deaths** were recorded between 2 November 2022 and 30 August 2023, after the Pretoria agreement. The study found that **starvation remained the leading cause of death**.

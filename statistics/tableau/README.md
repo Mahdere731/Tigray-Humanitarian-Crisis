@@ -35,7 +35,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Combatant vs civilian deaths as recorded by UCDP
 - Civilian airstrike casualties by type of site (Gebregziabher et al., Population Health Metrics, 2025; Western Tigray not covered)
 - Western Tigray is not completely included, as it was occupied by Amhara milita/Fano forces, Ethiopian Army and Eritrean Forces. Making this zone inaccessible to researchers, and the severe access constraints and telecommunications blackout imposed by the Ethiopian Government on the Tigray region as a whole strained accurate reporting and reporting in general.
-  
+
 ### 2. Overview
 
 ![Tableau Overview dashboard](Tableau_Overview.png)
