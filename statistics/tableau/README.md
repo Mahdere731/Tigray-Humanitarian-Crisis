@@ -14,12 +14,13 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 | #   | Dashboard                 | Caption                                                                                                  |
 | --- | ------------------------- | -------------------------------------------------------------------------------------------------------- |
-| 1   | Overview                  | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
-| 2   | Displacement              | Northwestern and Central host 67.5% of Tigray's displaced people (IOM, 2024)                             |
-| 3   | Food & Markets            | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
-| 4   | Health & Access           | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
-| 5   | Interactive Map           | Explore by zone: Western and North Western rank highest on every indicator                               |
-| 6   | Sources, methods & limits | Sources, methods and limits of this analysis                                                             |
+| 1   | Mortality                 | Ghent University estimates 311,000–808,000 civilian deaths in Tigray (2020–2022)                         |
+| 2   | Overview                  | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
+| 3   | Displacement              | Northwestern and Central host 67.5% of Tigray's displaced people (IOM, 2024)                             |
+| 4   | Food & Markets            | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
+| 5   | Health & Access           | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
+| 6   | Interactive Map           | Explore by zone: Western and North Western rank highest on every indicator                               |
+| 7   | Sources, methods & limits | Sources, methods and limits of this analysis                                                             |
 
 ---
 
