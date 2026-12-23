@@ -183,13 +183,13 @@ _This map shows reported levels of market functionality across Tigray zones, ind
 
 ## Statistical Analysis
 
-Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).
+Key results from the zone-level statistical analysis. The full write-up, with all charts, calculations and supporting reporting, is in [`statistics/analysis.md`](statistics/analysis.md).\
 
-### Mortality: Reported and Estimated Deaths
+### Composite Severity Index by Zone
 
-![Tableau Mortality dashboard](statistics/tableau/Tableau_Mortality.png)
+![Composite Severity Index by Zone](statistics/charts/Composite_Severity_Index_by_Zone.png)
 
-_Ghent University recorded estimates of **311,000–808,000** civilian deaths in Tigray between November 2020 and December 2022. UCDP records 39,019 deaths in events located in Tigray, a minimum count of reported deaths. These figures measure different things and should not be added together. See [Tigray Mortality Estimates](mortalities/Tigray-Mortality-Estimated.md) for sources and limits._
+_Western (77.2) and Northwestern (71.2) scored the highest on a 0–100 scale that took into account food need, medical need, access constraints, health facilities and market functionality._
 
 ---
 
@@ -204,6 +204,13 @@ _In the dataset, the strongest relationship was between the availability of heal
 ---
 
 ### Tableau
+
+### Mortality: Reported and Estimated Deaths
+
+![Tableau Mortality dashboard](statistics/tableau/Tableau_Mortality.png)
+
+_Ghent University recorded estimates of **311,000–808,000** civilian deaths in Tigray between November 2020 and December 2022. UCDP records 39,019 deaths in events located in Tigray, a minimum count of reported deaths. These figures measure different things and should not be added together. See [Tigray Mortality Estimates](mortalities/Tigray-Mortality-Estimated.md) for sources and limits._
+
 
 **[Explore the interactive Tableau dashboards and story](https://public.tableau.com/views/TigrayHumanitarianCrisisWhattheDataShows/TigrayHumanitarianCrisisWhattheDataShows)**
 
