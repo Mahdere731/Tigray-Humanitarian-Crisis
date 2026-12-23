@@ -54,6 +54,14 @@ Included below is a full written assessment analyzing humanitarian conditions in
 
 ---
 
+### Mortality Estimates
+
+Estimates of the death toll in the Tigray war from Ghent University, the London School of Hygiene & Tropical Medicine, and other sources, with notes on what each figure measures and the limits of the data.
+
+- ### [Tigray Mortality Estimates](./mortalities/Tigray-Mortality-Estimated.md)
+
+---
+
 ### Reference Library
 
 **A curated collection of reports, investigations, humanitarian updates, government publications, academic research, and international news resources documenting the humanitarian crisis in the Tigray Region.**
