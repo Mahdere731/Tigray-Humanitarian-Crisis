@@ -5,8 +5,9 @@ Tigray Humanitarian Crisis Analysis
 Purpose
 -------
 Compares relative humanitarian conditions across Tigray's administrative
-zones (food need, medical need, displacement, access constraints, health
-facility functionality, and market functionality). The ranked tables and
+zones (food need, medical need, access constraints, health facility
+functionality, and market functionality), and summarizes where displaced
+people are staying using IOM DTM site data. The ranked tables and
 bar charts produced here were used to check patterns before the zone-level
 maps were built in QGIS.
 
@@ -18,8 +19,7 @@ as other sources listed in the repository's Reference Library. They were
 compiled by the analyst across these sources rather than taken from a
 single dataset.
 
-- Population and IDP figures are taken from the cited sources and
-  rounded.
+- Population figures are taken from the cited sources and rounded.
 - Need indices and the access constraint score are on a 0-100 scale.
   The analyst derived them from the figures reported in the sources so
   that zones can be compared with each other. Higher values mean
@@ -27,12 +27,19 @@ single dataset.
   those organizations.
 - Health facility and market percentages are based on reported
   functionality figures in the cited sources.
-- Western zone: Western Tigray has been under Amhara administration since
-  late 2020, and most Tigrayans displaced from it now shelter in the
-  Northwestern and Central zones. Its IDP figure represents people
-  displaced FROM the zone, not IDPs sheltered within it.
-- The Mekelle Special Zone is not included because comparable figures
-  were not compiled for it.
+- Displacement: IOM DTM Ethiopia Site Assessment Round 37 (July-August
+  2024), via HDX. The 654 Tigray site records are stored in the
+  IOM_R37_Tigray sheet of statistics/tableau/Tigray_Tableau_Data.xlsx,
+  and this script totals them by zone. Western Tigray has no surveyed
+  sites in this data, which does not mean zero displaced people there.
+- Correction (December 2026): an earlier version used an IDP_Count
+  column that mixed two measures. Western's figure counted people
+  displaced FROM the zone, while the other zones counted people
+  sheltering in them. That column and the IDPs-per-1,000 rate built on
+  it were removed.
+- The Mekelle Special Zone is not included in the zone indicators
+  because comparable figures were not compiled for it. It is included
+  in the IOM displacement totals.
 
 The derived indices show relative patterns between zones. For the
 underlying figures, cite the original sources.
@@ -53,6 +60,8 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 DATA_FILE = Path("tigray_humanitarian_needs.csv")
+IOM_FILE = Path("statistics/tableau/Tigray_Tableau_Data.xlsx")
+IOM_SHEET = "IOM_R37_Tigray"
 CHART_DIR = Path("maps/charts")
 
 ZONE_COLORS = {
@@ -76,7 +85,6 @@ def create_tigray_data() -> pd.DataFrame:
             "Population": 1_500_000,
             "Food_Need_Index": 72,
             "Medical_Need_Index": 58,
-            "IDP_Count": 310_000,
             "Access_Constraint_Score": 65,
             "Health_Facilities_Operational_Pct": 48,
             "Markets_Functional_Pct": 52,
@@ -86,7 +94,6 @@ def create_tigray_data() -> pd.DataFrame:
             "Population": 1_100_000,
             "Food_Need_Index": 67,
             "Medical_Need_Index": 63,
-            "IDP_Count": 260_000,
             "Access_Constraint_Score": 70,
             "Health_Facilities_Operational_Pct": 42,
             "Markets_Functional_Pct": 49,
@@ -96,18 +103,15 @@ def create_tigray_data() -> pd.DataFrame:
             "Population": 950_000,
             "Food_Need_Index": 81,
             "Medical_Need_Index": 72,
-            "IDP_Count": 350_000,
             "Access_Constraint_Score": 78,
             "Health_Facilities_Operational_Pct": 35,
             "Markets_Functional_Pct": 40,
         },
         {
-            # IDP_Count = people displaced FROM Western Tigray (see docstring)
             "Zone": "Western",
             "Population": 820_000,
             "Food_Need_Index": 88,
             "Medical_Need_Index": 75,
-            "IDP_Count": 420_000,
             "Access_Constraint_Score": 85,
             "Health_Facilities_Operational_Pct": 29,
             "Markets_Functional_Pct": 33,
@@ -117,7 +121,6 @@ def create_tigray_data() -> pd.DataFrame:
             "Population": 1_050_000,
             "Food_Need_Index": 55,
             "Medical_Need_Index": 45,
-            "IDP_Count": 120_000,
             "Access_Constraint_Score": 40,
             "Health_Facilities_Operational_Pct": 55,
             "Markets_Functional_Pct": 60,
@@ -127,7 +130,6 @@ def create_tigray_data() -> pd.DataFrame:
             "Population": 780_000,
             "Food_Need_Index": 62,
             "Medical_Need_Index": 57,
-            "IDP_Count": 160_000,
             "Access_Constraint_Score": 55,
             "Health_Facilities_Operational_Pct": 47,
             "Markets_Functional_Pct": 50,
@@ -150,21 +152,43 @@ def inspect_and_derive(df: pd.DataFrame) -> pd.DataFrame:
     print("\nMissing values per column:")
     print(df.isna().sum())
 
-    # Displacement relative to population
-    df["IDP_Rate_per_1000"] = (df["IDP_Count"] / df["Population"]) * 1000
-
     print("\n--- Derived metrics ---")
     print(
         df[
             [
                 "Zone",
-                "IDP_Rate_per_1000",
                 "Health_Facilities_Operational_Pct",
                 "Markets_Functional_Pct",
             ]
         ].round(1)
     )
     return df
+
+
+def load_iom_displacement() -> pd.DataFrame:
+    """Total IOM DTM Round 37 site records by the zone where people are staying."""
+    sites = pd.read_excel(IOM_FILE, sheet_name=IOM_SHEET)
+    hosted = (
+        sites.groupby("Zone", as_index=False)["IDPs (individuals)"]
+        .sum()
+        .rename(columns={"IDPs (individuals)": "IDPs_Hosted"})
+        .sort_values("IDPs_Hosted", ascending=False)
+    )
+    total = hosted["IDPs_Hosted"].sum()
+    hosted["Share_Pct"] = hosted["IDPs_Hosted"] / total * 100
+
+    from_western = sites.loc[
+        sites["Largest Group: Zone of Origin"] == "Western", "IDPs (individuals)"
+    ].sum()
+
+    print("\n--- IDPs HOSTED BY ZONE (IOM DTM ROUND 37, JULY-AUGUST 2024) ---")
+    print(hosted.round(1))
+    print(f"Total: {total:,} people in {len(sites)} sites")
+    print(
+        f"In sites where the largest group is from Western Tigray: "
+        f"{from_western / total:.1%}"
+    )
+    return hosted
 
 
 # ---------------------------------------------------------------------------
@@ -182,7 +206,7 @@ def rank_zones(df: pd.DataFrame) -> None:
 
     print("\n--- HIGH FOOD NEED (>= 70) AND HIGH ACCESS CONSTRAINT (>= 70) ---")
     high_need = df[(df["Food_Need_Index"] >= 70) & (df["Access_Constraint_Score"] >= 70)]
-    print(high_need[["Zone", "Food_Need_Index", "Access_Constraint_Score", "IDP_Count"]])
+    print(high_need[["Zone", "Food_Need_Index", "Access_Constraint_Score"]])
 
 
 # ---------------------------------------------------------------------------
@@ -212,7 +236,7 @@ def bar_chart(df, column, colors, title, ylabel, legend_handles, legend_title, f
     plt.show()
 
 
-def make_charts(df: pd.DataFrame) -> None:
+def make_charts(df: pd.DataFrame, hosted: pd.DataFrame) -> None:
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
     # Food need
@@ -228,18 +252,19 @@ def make_charts(df: pd.DataFrame) -> None:
         "Food Severity", "food_need_by_zone.png",
     )
 
-    # Displacement rate
-    bar_chart(
-        df, "IDP_Rate_per_1000",
-        df["IDP_Rate_per_1000"].apply(three_level_color, high=300, moderate=200),
-        "Displacement per 1,000 Residents by Zone", "IDPs per 1,000 residents",
-        [
-            mpatches.Patch(color="#d62728", label="High (≥ 300)"),
-            mpatches.Patch(color="#ff7f0e", label="Moderate (200–299)"),
-            mpatches.Patch(color="#2ca02c", label="Lower (< 200)"),
-        ],
-        "Displacement Severity", "idp_rate_by_zone.png",
+    # Displacement: where people are staying (IOM DTM Round 37)
+    ax = hosted.plot(x="Zone", y="IDPs_Hosted", kind="bar", color="#555555", legend=False)
+    ax.set_title("IDPs Hosted by Zone (IOM DTM Round 37, July-August 2024)")
+    ax.set_xlabel("Zone")
+    ax.set_ylabel("Displaced people in surveyed sites")
+    ax.figure.text(
+        0.01, 0.01,
+        "Source: IOM DTM Site Assessment Round 37. Western Tigray has no surveyed sites (not zero).",
+        fontsize=7, color="gray",
     )
+    plt.tight_layout()
+    ax.figure.savefig(CHART_DIR / "idps_hosted_by_zone.png", dpi=200)
+    plt.show()
 
     # Medical need
     bar_chart(
@@ -256,4 +281,5 @@ if __name__ == "__main__":
     df = create_tigray_data()
     df = inspect_and_derive(df)
     rank_zones(df)
-    make_charts(df)
+    hosted = load_iom_displacement()
+    make_charts(df, hosted)
