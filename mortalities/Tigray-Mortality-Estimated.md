@@ -40,6 +40,31 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 
 - [Ghent University – Ethiopia Tigray War database](https://www.ethiopiatigraywar.com): **478 incidents** with **8,946 – 16,291** victims (as of December 2026). These are documented civilian victims, so they are far below the estimated total.
 - [Uppsala Conflict Data Program (UCDP) – Georeferenced Event Dataset](https://ucdp.uu.se/downloads/) and [ACLED – Ethiopia data](https://acleddata.com/country/ethiopia): event-level datasets of **reported** conflict deaths by date and location. These are minimum counts that mostly miss deaths from famine and disease.
+- **UCDP GED v26.1, Tigray only:** 697 events located in Tigray during the war (3 Nov 2020 – 2 Nov 2022), with **39,019** reported deaths (best estimate; range 37,395 – 64,250). UCDP's split of these deaths:
+  - **Combatants:** 20,364 on the Ethiopian government side and 4,623 on the TPLF side. One event alone (3 Nov – 31 Dec 2020) records 19,254 battle deaths in Tigray without a zone.
+  - **Civilians:** 7,927, including 6,892 killed in one-sided violence (the intentional killing of civilians).
+  - **Status unknown:** 6,105.
+  - Data: [zone totals](data/UCDP_Tigray_Zone_Deaths_War_Period.csv), [all events](data/UCDP_Tigray_Events_2020_2025.csv).
+
+---
+
+## Civilian deaths and injuries: evidence from inside Tigray
+
+These studies were carried out by researchers in Tigray after the fighting stopped. They cover the six accessible zones; Western Tigray could not be reached.
+
+- [Gebregziabher et al., _Population Health Metrics_ (2025)](https://doi.org/10.1186/s12963-025-00373-1): health facility records from June 2021 to October 2022 list **1,143 civilian casualties from airstrikes** (**385 killed**, 758 injured) across six zones. Almost a third of the victims (28.3%) were children.
+
+  | Zone | Killed | Injured |
+  | --- | --- | --- |
+  | Southern | 112 | 216 |
+  | Southeastern | 101 | 196 |
+  | Northwestern | 95 | 233 |
+  | Central | 59 | 8 |
+  | Mekelle | 18 | 103 |
+  | Eastern | 0 | 3 |
+
+- [Civilian family members' deaths and perceived causes in war-torn Tigray](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/): a household survey from March to June 2023 found that **5%** of 13,915 participants had lost a civilian family member to the war.
+- [Haileselassie et al., _BMC Public Health_ (2024)](https://doi.org/10.1186/s12889-024-20932-9): in nine districts and 53 displacement sites, **2,694 deaths** were recorded between 2 November 2022 and 30 August 2023, after the Pretoria agreement. The study found that **starvation remained the leading cause of death**.
 
 ---
 
@@ -48,3 +73,4 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 - **Western Tigray** was excluded from the community surveys for security reasons, and access to areas bordering Eritrea was limited.
 - The zone breakdown in McGowan et al. (2025) shows where deaths among respondents' families occurred. It reflects who took the survey, so it is **not** a map of where deaths were concentrated.
 - Communication blackouts and the siege during the war limited reporting, so every count here is likely to be an undercount.
+- UCDP data in this folder runs to December 2025, so it does not include the renewed fighting in Tigray in 2026.
