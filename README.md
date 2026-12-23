@@ -254,6 +254,8 @@ references/
 └── sync-ignore.txt
 timeline/
 └── Tigray Conflict Timeline.md
+mortalities/
+└── Tigray-Mortality-Estimated.md
 reports/
 └── Tigray_Humanitarian_Assessment_and_Sources/
     ├── Analysis_of_Humanitarian_Crisis.pdf
