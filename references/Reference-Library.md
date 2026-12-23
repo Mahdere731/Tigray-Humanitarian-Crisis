@@ -496,6 +496,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **BMC Public Health**
+
+- ### [BMC Public Health – _Starvation remains the leading cause of death in Tigray, northern Ethiopia, after the Pretoria deal: a call for expedited action_ (2024)](https://doi.org/10.1186/s12889-024-20932-9)
+
+---
+
 ## **Conflict and Health**
 
 - ### [Conflict and Health – _Under-five mortality during the war in Tigray: A community-based study_ (2024)](https://doi.org/10.1186/s13031-024-00614-4)
@@ -577,6 +583,18 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Political Geography**
 
 - ### [Political Geography – _Tigray war: Modern geographies of mass violence and the invisibilization of populations (Weldemichel)_ (2025)](https://doi.org/10.1016/j.polgeo.2025.103298)
+
+---
+
+## **Population Health Metrics**
+
+- ### [Population Health Metrics – _Civilian death and injury from airstrikes: evidence from the war in Tigray, Ethiopia_ (2025)](https://doi.org/10.1186/s12963-025-00373-1)
+
+---
+
+## **PubMed Central**
+
+- ### [PubMed Central – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
 
 ---
 
@@ -1364,6 +1382,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **PubMed Central**
+
+- ### [PubMed Central – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
+
+---
+
 ## **The Telegraph**
 
 - ### [The Telegraph – _‘Should Have Finished Him’: Survivors Say Ethiopian Army Implicated in Brutal Attack_ (2021)](https://telegraph.co.uk/news/2021/02/19/should-have-finished-survivors-ethiopian-army-implicated-brutal)
@@ -1465,6 +1489,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Omna Tigray**
 
 - ### [Omna Tigray – _Togoga Massacre and Ethiopia’s History of Aerial Bombardments_ (2021)](https://omnatigray.org/?p=7795)
+
+---
+
+## **Population Health Metrics**
+
+- ### [Population Health Metrics – _Civilian death and injury from airstrikes: evidence from the war in Tigray, Ethiopia_ (2025)](https://doi.org/10.1186/s12963-025-00373-1)
 
 ---
 
@@ -1643,6 +1673,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **BBC**
 
 - ### [BBC – _Ethiopia’s Tigray Conflict: UN Warns of Worsening Humanitarian Crisis_](https://bbc.com/news/world-africa-59288744)
+
+---
+
+## **BMC Public Health**
+
+- ### [BMC Public Health – _Starvation remains the leading cause of death in Tigray, northern Ethiopia, after the Pretoria deal: a call for expedited action_ (2024)](https://doi.org/10.1186/s12889-024-20932-9)
 
 ---
 
