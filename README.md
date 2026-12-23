@@ -205,7 +205,7 @@ _In the dataset, the strongest relationship was between the availability of heal
 
 ### Tableau
 
-### Mortality: Reported and Estimated Deaths
+## Mortality: Reported and Estimated Deaths
 
 ![Tableau Mortality dashboard](statistics/tableau/Tableau_Mortality.png)
 
