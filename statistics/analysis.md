@@ -52,7 +52,7 @@ _This chart summarizes four relationships between indicators (Pearson r; −1 = 
 ## Statistical Notes
 
 - **Population-weighted averages** differ from simple averages by less than 1 point on every indicator, so need is spread fairly evenly across larger and smaller zones.
-- **Displacement charts removed (December 2026):** earlier versions included charts built on an IDP column that mixed people displaced _from_ Western Tigray with people sheltering in the other zones. Those charts and the three correlations that used them were removed. The correlation chart image above is being updated to show the four remaining pairs.
+- **Displacement charts removed (December 2026):** earlier versions included charts built on an IDP column that mixed people displaced _from_ Western Tigray with people sheltering in the other zones. Those charts and the three correlations that used them were removed.
 - **Reporting is context, not data:** the articles cited above come from the Reference Library and are used as documented evidence of causes and effects. The workbook's figures come from the HDX datasets and other humanitarian sources behind the QGIS maps, described in [Data Sources](../Data/Data%20Sources.md)
 - **Small sample:** with only six zones, these results describe patterns in this data. They are not tests of statistical significance, and correlation does not show cause. See the project's [assessment analysis](../reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md) for wider data limitations.
 - **Equal weights:** the severity index weights its five inputs equally. Different weights would produce different scores.
