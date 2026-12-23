@@ -2,7 +2,7 @@
 
 There is no single agreed death toll for the Tigray war (November 2020 – November 2022). The sources below measure **different things**: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their figures should not be added together or compared as if they were the same measure.
 
-All sources are also listed in the [Reference Library](../../references/Reference-Library.md).
+All sources are also listed in the [Reference Library](../references/Reference-Library.md).
 
 ---
 
