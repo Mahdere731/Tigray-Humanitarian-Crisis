@@ -26,7 +26,16 @@ The story walks through the five dashboards in order. Each story point has a cap
 
 ## Dashboards
 
-### 1. Overview
+### 1. Mortality
+
+![Tableau Mortality dashboard](Tableau_Mortality.png)
+
+- Reported deaths by zone (UCDP GED v26.1, events located in Tigray, Nov 2020 – Nov 2022)
+- Death toll estimates by source: Ghent University (2023), McGowan et al. (2025), UCDP and the Ghent victims database. These measure different things and should not be added together.
+- Combatant vs civilian deaths as recorded by UCDP
+- Civilian airstrike casualties by type of site (Gebregziabher et al., Population Health Metrics, 2025; Western Tigray not covered)
+  
+### 2. Overview
 
 ![Tableau Overview dashboard](Tableau_Overview.png)
 
@@ -34,7 +43,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
 - Correlation Between Humanitarian Indicators (n = 6 zones)
 
-### 2. Displacement
+### 3. Displacement
 
 ![Tableau Displacement dashboard](Tableau_Displacement.png)
 
@@ -43,7 +52,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Share of displaced people in sites where the largest group is from Western Tigray (IOM, July–August 2024)
 - Source: IOM DTM Site Assessment Round 37. Western Tigray has no surveyed sites in this data, which does not mean zero.
 
-### 3. Food & Markets
+### 4. Food & Markets
 
 ![Tableau Food and Markets dashboard](Tableau_Food_Markets.png)
 
@@ -51,7 +60,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Fewer Functioning Markets, Higher Food Need (r = −0.94)
 - More Access Constraints, Higher Food Need (r = 0.95)
 
-### 4. Health & Access
+### 5. Health & Access
 
 ![Tableau Health and Access dashboard](Tableau_Health_%20Access_Constraints.png)
 
@@ -59,7 +68,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - More Access Constraints, Fewer Working Health Facilities (r = −0.95)
 - Access Constraints vs Severity Index (r = 0.98). Access is one of the five components of the Severity Index, so part of this relationship is built into the index.
 
-### 5. Interactive Map
+### 6. Interactive Map
 
 ![Tableau Interactive Map dashboard](Tableau_Interactive_Map.png)
 
