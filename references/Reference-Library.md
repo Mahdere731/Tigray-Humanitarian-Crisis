@@ -182,6 +182,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+- ### [Omna Tigray – _OMNA TIGRAY – NOVEMBER 2023 QUARTERLY SITUATION REPORT_ (2023)](https://omnatigray.org/omna-tigray-november-2023-quarterly-situation-report/)
+
+---
+
 - ### [Omna Tigray – _OMNA TIGRAY – MARCH 2026 QUARTERLY SITUATION REPORT_ (2026)](https://omnatigray.org/?p=16212)
 
 ---
@@ -402,6 +406,16 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [ACLED – _Ethiopia country profile and data downloads_](https://acleddata.com/country/ethiopia)
+
+---
+
+## **Uppsala Conflict Data Program (UCDP)**
+
+- ### [UCDP – _Uppsala Conflict Data Program: Georeferenced Event Dataset (GED) downloads_](https://ucdp.uu.se/downloads/)
+
+---
+
 ## **Humanitarian Data Exchange (HDX)**
 
 - ### [Humanitarian Data Exchange – _IOM DTM Ethiopia Site Assessment Round 37 (July–August 2024)_ (2024)](https://data.humdata.org/dataset/ethiopia-baseline-assessment-data-iom-dtm)
@@ -482,6 +496,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Conflict and Health**
+
+- ### [Conflict and Health – _Under-five mortality during the war in Tigray: A community-based study_ (2024)](https://doi.org/10.1186/s13031-024-00614-4)
+
+---
+
 ## **Critical Threats Project (AEI)**
 
 - ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 1, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
@@ -489,6 +509,24 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 8, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026)
+
+---
+
+## **Ghent University**
+
+- ### [Ghent University – _Tigray: one year of conflict – Casualties of the armed conflict, 2020-2021 – Tigray (Ethiopia)_ (2021)](https://zenodo.org/record/5804251)
+
+---
+
+- ### [Ghent University – _Documenting the humanitarian situation and civilian mortality in the Tigray war (presentation at a hearing organized by the Health Professionals Network for Tigray, 4 April 2022)_ (2022)](https://doi.org/10.5281/zenodo.6414225)
+
+---
+
+- ### [Ghent University – _Documenting the civilian victims of the Tigray war (webinar organised by Royal Holloway University of London and Every Casualty Counts)_ (2023)](https://www.researchgate.net/publication/367272415_Documenting_the_civilian_victims_of_the_Tigray_war)
+
+---
+
+- ### [Ghent University – _Ethiopia Tigray War: database of incidents and civilian victims_](https://www.ethiopiatigraywar.com)
 
 ---
 
@@ -533,6 +571,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Peace Agreements Database (PA-X)**
 
 - ### [PA-X – _Agreement for Lasting Peace through a Permanent Cessation of Hostilities between the Government of the Federal Democratic Republic of Ethiopia and the Tigray People’s Liberation Front (TPLF)_ (2022)](https://www.peaceagreements.org/view/2443/)
+
+---
+
+## **Political Geography**
+
+- ### [Political Geography – _Tigray war: Modern geographies of mass violence and the invisibilization of populations (Weldemichel)_ (2025)](https://doi.org/10.1016/j.polgeo.2025.103298)
 
 ---
 
@@ -1256,6 +1300,20 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Ghent University**
+
+- ### [Ghent University – _Tigray: one year of conflict – Casualties of the armed conflict, 2020-2021 – Tigray (Ethiopia)_ (2021)](https://zenodo.org/record/5804251)
+
+---
+
+- ### [Ghent University – _Documenting the humanitarian situation and civilian mortality in the Tigray war (presentation at a hearing organized by the Health Professionals Network for Tigray, 4 April 2022)_ (2022)](https://doi.org/10.5281/zenodo.6414225)
+
+---
+
+- ### [Ghent University – _Documenting the civilian victims of the Tigray war (webinar organised by Royal Holloway University of London and Every Casualty Counts)_ (2023)](https://www.researchgate.net/publication/367272415_Documenting_the_civilian_victims_of_the_Tigray_war)
+
+---
+
 ## **The Guardian**
 
 - ### [The Guardian – _Hundreds Died in Axum Massacre During Tigray War, Says Amnesty_ (2021)](https://theguardian.com/world/2021/feb/26/hundreds-died-in-axum-massacre-during-tigray-war-says-amnesty)
@@ -1291,6 +1349,18 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Martin Plaut**
 
 - ### [Martin Plaut – _New estimate of the Tigray death toll_ (2022)](https://martinplaut.com/2022/10/19/new-estimate-of-the-tigray-death-toll)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _OMNA TIGRAY – NOVEMBER 2023 QUARTERLY SITUATION REPORT_ (2023)](https://omnatigray.org/omna-tigray-november-2023-quarterly-situation-report/)
+
+---
+
+## **Political Geography**
+
+- ### [Political Geography – _Tigray war: Modern geographies of mass violence and the invisibilization of populations (Weldemichel)_ (2025)](https://doi.org/10.1016/j.polgeo.2025.103298)
 
 ---
 
@@ -1573,6 +1643,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **BBC**
 
 - ### [BBC – _Ethiopia’s Tigray Conflict: UN Warns of Worsening Humanitarian Crisis_](https://bbc.com/news/world-africa-59288744)
+
+---
+
+## **Conflict and Health**
+
+- ### [Conflict and Health – _Under-five mortality during the war in Tigray: A community-based study_ (2024)](https://doi.org/10.1186/s13031-024-00614-4)
 
 ---
 
