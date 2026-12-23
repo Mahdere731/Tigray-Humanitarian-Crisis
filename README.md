@@ -155,8 +155,6 @@ _This map visualizes relative differences in constraints on access to medical se
 
 _This map displays the distribution of internally displaced persons (IDPs) aggregated by administrative zone, emphasizing relative displacement patterns._
 
-_Note: IDP figures in this map are being revised. Western Tigray's figure counts people displaced from the zone, not people sheltering there._
-
 ---
 
 ### Operational Health Facilities Across Tigray Zones
