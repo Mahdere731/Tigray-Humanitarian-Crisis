@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-23T17:56:36.409180+00:00",
+  "generated_at_utc": "2026-12-23T17:57:30.679828+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
   "total_references_found": 239,
   "already_present": 239,
   "added": 0,
-  "skipped_duplicates": 161,
+  "skipped_duplicates": 169,
   "uncategorized_unknown": 0,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
@@ -13,6 +13,7 @@
   "scanned_markdown_files": [
     "Data/Data Sources.md",
     "README.md",
+    "mortalities/Tigray-Mortality-Estimated.md",
     "references/Reference-Library.md",
     "reports/Tigray_Humanitarian_Assessment_and_Sources/Tigray_Assessment_Analysis.md",
     "statistics/analysis.md",
