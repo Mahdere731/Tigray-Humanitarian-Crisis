@@ -119,7 +119,7 @@ Python was used for data cleaning, preprocessing, and exploratory analysis, whic
 ### Excel
 
 - The same data at the zone level was entered into an Excel spreadsheet using live formulae, making it possible to trace back each result to the data upon which it was based.
-- Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`, z-scores = `STANDARDIZE`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
+- Use of the Analysis ToolPak to calculate descriptive statistics (mean = `AVERAGE`, rank = `RANK.EQ`). Pearson correlations between the indicators (`CORREL`) and population weighted averages (`SUMPRODUCT`).
 - This spreadsheet is located here: [`Tigray_Zone_Statistics.xlsx`](statistics/Tigray_Zone_Statistics.xlsx)
 
 ### Tableau
