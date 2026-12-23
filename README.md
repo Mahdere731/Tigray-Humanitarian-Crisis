@@ -267,11 +267,7 @@ statistics/
 │   ├── README.md
 │   ├── Composite_Severity_Index_by_Zone.png
 │   ├── Correlation_Between_Humanitarian_Indicators.png
-│   ├── Displacement_Ratio_by_Zone.png
-│   ├── Displacement_Relative_to_Average_z-score.png
-│   ├── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
-│   ├── Severity_vs_Displacement.png
-│   └── Share_of_Population_vs_Share_of_IDPs.png
+│   └── Fewer_Working_Health_Facilities_Higher_Medical_Need.png
 └── tableau/
     ├── README.md
     ├── Tigray Tableau Dashboards.twbx
