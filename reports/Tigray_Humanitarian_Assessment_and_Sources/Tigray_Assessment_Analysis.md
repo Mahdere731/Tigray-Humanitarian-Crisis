@@ -28,7 +28,7 @@ AI tools were utilized for language refinement, structural guidance, writing fee
 
 According to humanitarian reports, after the conflict started, displacement in Tigray reached previously unprecedented levels. In response to the ongoing conflict, there were an estimated 1.9 million internally displaced people in Tigray by May 2021; by the end of 2021, that number had doubled to an estimated 4.2 million (GEOGLAM Crop Monitor – Conflict and Food Insecurity Report, 2022).
 
-These figures show both the severity and the geographically restricted nature of displacement because the majority of population movement occurred within Tigray rather than across borders. Zone-level mapping shows that the western and central zones have higher displacement concentrations.
+These figures show both the severity and the geographically restricted nature of displacement because the majority of population movement occurred within Tigray rather than across borders. Zone-level mapping shows that the northwestern and central zones have higher displacement concentrations.
 
 ---
 
