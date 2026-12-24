@@ -211,8 +211,8 @@ _In the dataset, the strongest relationship was between the availability of heal
 
 _Ghent University recorded estimates of **311,000–808,000** civilian deaths in Tigray between November 2020 and December 2022. UCDP records 39,019 deaths in events located in Tigray, a minimum count of reported deaths. These figures measure different things and should not be added together. See [Tigray Mortality Estimates](mortalities/Tigray-Mortality-Estimated.md) for sources and limits._
 
-
 #### Interactive Map Link
+
 **[Explore the interactive Tableau dashboards and story](https://public.tableau.com/views/TigrayHumanitarianCrisisWhattheDataShows/TigrayHumanitarianCrisisWhattheDataShows)**
 
 ![Tableau Interactive Map dashboard](statistics/tableau/Tableau_Interactive_Map.png)
