@@ -17,9 +17,9 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 **Notes**
 
-- Ghent's statistics covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much much higher as the war was not contained within Tigray but was also dragged out to neighboring regions.
-- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). Which is still believed to be lower than the true count of mortalities.
-- The "up to 800,000" amount match Ghent University's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
+- Ghent's data covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much higher as the war was not contained within Tigray but was also dragged out to neighboring regions such as the Amhara and Afar regions.
+- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). Which is still believed to be lower than the true count of mortalities according to Ghent University's 2023 estimate and is not the final figure for the entirety of the war.
+- The "up to 800,000" figures match Ghent University's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
 
 ---
 
@@ -27,7 +27,7 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 From [McGowan et al. (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/):
 
-- **Cause of death:** of the 310 war-period related deaths reported within Tigray, 224 (**72.3%**) were from intentional acts of violence by perpetrators (Invading forces) and 64 (**20.6%**) from starvation or disease attributed to lack of access to medical care.
+- **Cause of death:** of the 310 war-period related deaths reported within Tigray, 224 (**72.3%**) were from intentional acts of violence by perpetrators (Invading forces) and 64 (**20.6%**) from starvation or disease. A United Nations commission later discovered reasonable grounds to believe that the Ethiopian federal government was intentional using the blockade of food and aid as a method of warefare, by denying humanitarian access to Tigray as a way to get the people of Tigray to submit.
 - **Older adults (60+):** a death rate of **45.1** per 1,000 person-years during the war, compared with **22.8** in 2010 – October 2020.
 
 From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s13031-024-00614-4):
@@ -41,7 +41,7 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 - [Ghent University – Ethiopia Tigray War database](https://www.ethiopiatigraywar.com): **478 incidents** with **8,946 – 16,291** victims (as of December 2026). These are documented civilian victims, so they are far below the estimated total.
 - [Uppsala Conflict Data Program (UCDP) – Georeferenced Event Dataset](https://ucdp.uu.se/downloads/) and [ACLED – Ethiopia data](https://acleddata.com/country/ethiopia): event-level datasets of **reported** conflict deaths by date and location. These are minimum counts that mostly miss deaths from famine and disease.
 - **UCDP GED v26.1, Tigray only:** 697 events found in Tigray during the war (3 Nov 2020 – 2 Nov 2022), with **39,019** reported deaths (best estimate; range 37,395 – 64,250). UCDP's split of these deaths:
-  - **Combatants:** 20,364 on the Ethiopian army side and 4,623 on the Tigray defense force side. One event alone (3 Nov – 31 Dec 2020) records 19,254 deaths directly accredited to battle in Tigray without a zone.
+  - **Combatants:** 20,364 on the Ethiopian army side and 4,623 on the Tigray defense force (TPLF) side. One event alone (3 Nov – 31 Dec 2020) records 19,254 deaths directly attributed to battle in Tigray without a zone.
   - **Civilians:** 7,927, which includes 6,892 killed in one-sided violence (the intentional killing of civilians).
   - **Status unknown:** 6,105.
   - Data: [zone totals](data/UCDP_Tigray_Zone_Deaths_War_Period.csv), [all events](data/UCDP_Tigray_Events_2020_2025.csv).
