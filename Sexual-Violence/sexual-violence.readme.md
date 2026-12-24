@@ -17,8 +17,8 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 **Notes**
 
-- The Health Bureau's figure comes from a survey report by the Tigray Regional Health Bureau and Mekelle University back in October 2021, which is not published online. It was made before the last nine months of the war and leaves out Western Tigray, so it is **highly likely an undercount.**
-- The Commission is a Tigray regional body. Its findings have not been independently verified. It also reported that about **70% of rape survivors were raped by more than one perpetrator, and that 21,117 survivors were held in sexual slavery.**
+- The Health Bureau's data comes from a survey report by the Tigray Regional Health Bureau and Mekelle University which took place back in October 2021, this survey is not published online. It was made prior the last nine months of the conflict and doesn't include Western Tigray, so it is **highly likely an undercount.**
+- The Commission is a Tigray regional government body. Its findings have not yet been independently verified. It also reported that about **70% of rape survivors were raped by more than one perpetrator (Gang-rape), and that 21,117 survivors were forced in to sexual slavery.**
 
 ---
 
@@ -26,11 +26,11 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 From [Woldemichael et al., _BMJ Global Health_ (2023)](https://doi.org/10.1136/bmjgh-2022-010270), a community survey of **5,171 women aged 15–49** in 52 of Tigray's 84 districts:
 
-- **43.3%** experienced at least one form of gender-based violence.
+- **43.3%** experienced at least one form of gender-based violence (GBV).
 - **9.7%** (500 women) experienced sexual violence, and **7.9%** (411) were raped.
-- Rape made up **82.2%** of sexual violence cases, and **68.4%** of rape survivors reported gang rape.
-- Young women aged 15–24 were the most affected group (**29.2%** of survivors).
-- **89.7%** of survivors received no medical or psychological support afterwards.
+- Rape consitituted **82.2%** of sexual violence cases, and **68.4%** of rape survivors reported being gang raped.
+- Young women ages 15–24 were the most affected group (**29.2%** of survivors).
+- **89.7%** of survivors received any medical or psychological support or resources afterwards.
 
 ---
 
@@ -38,7 +38,7 @@ From [Woldemichael et al., _BMJ Global Health_ (2023)](https://doi.org/10.1136/b
 
 From [Physicians for Human Rights and the Organization for Justice and Accountability in the Horn of Africa (August 2023)](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia/), a review of more than 300 randomly selected medical records from health facilities in Tigray, covering November 2020 to June 2023:
 
-- **169** incidents happened before the Pretoria agreement and **128** after it, showing that sexual violence continued after the fighting officially ended.
+- Physicians for Human Rights found that **12** incidents in the medical records from after the signing of the Pretoria Agreement. Compared to **169** incidents before the agreement. The Pretoria Agreement did not end any sexual violence in Tigray. 
 
 ---
 
