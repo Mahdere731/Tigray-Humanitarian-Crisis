@@ -1,0 +1,9 @@
+Zone,Boundary Name (ADM2),Events,Deaths Best,Deaths Low,Deaths High,Civilian Deaths,Deaths in One-sided Violence (Best),Population (project estimate),"Deaths Best per 100,000","Civilian Deaths per 100,000",Share of Located Deaths Best (%)
+Western,Western,73,1033,957,1654,745,715,820000.0,126.0,90.9,5.3
+Northwestern,North Western,142,5053,4602,8713,1821,1547,950000.0,531.9,191.7,25.7
+Central,Central,155,5983,5453,21117,2566,2343,1500000.0,398.9,171.1,30.5
+Eastern,Eastern,142,1994,1836,4409,1110,991,1100000.0,181.3,100.9,10.2
+Southeastern,South Eastern,95,3127,2790,4405,1147,1003,780000.0,400.9,147.1,15.9
+Southern,Southern,62,2276,2208,6332,350,227,1050000.0,216.8,33.3,11.6
+Mekelle,Mekelle,21,174,171,166,134,12,,,,0.9
+Zone not specified,,7,19379,19378,17454,54,54,,,,
