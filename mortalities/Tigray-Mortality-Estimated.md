@@ -1,6 +1,6 @@
 # Mortality in the Tigray War
 
-There is no one agreed death toll for the Tigray war (November 2020 – November 2022). The sources below measure **different things**: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their figures should not be added together or compared as if they were the same measure.
+There is no one agreed amount of deaths that occurred during the Tigray war (November 2020 – November 2022). Each of the sources below measure **different factors** some of which are: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their findings should not be added together or compared as if they were the same measure.
 
 All sources are also listed in the [Reference Library](../references/Reference-Library.md).
 
@@ -10,15 +10,15 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 | Source                                                                                                                                          | What it measures                                                                      | Period                   | Figure                                                                             |
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------ | ---------------------------------------------------------------------------------- |
-| [Ghent University (Nyssen et al., 2023)](https://www.researchgate.net/publication/367272415_Documenting_the_civilian_victims_of_the_Tigray_war) | Estimated civilian deaths in Tigray from violence, starvation and lack of health care | 4 Nov 2020 – 31 Dec 2022 | **518,000** average estimate (range **311,000 – 808,000**)                         |
+| [Ghent University (Nyssen et al., 2023)](https://www.researchgate.net/publication/367272415_Documenting_the_civilian_victims_of_the_Tigray_war) | Estimated count of civilian deaths in Tigray from acts of violence, starvation and lack of healthcare | 4 Nov 2020 – 31 Dec 2022 | **518,000** average estimate (range **311,000 – 808,000**)                         |
 | [McGowan et al., _Population Health Metrics_ (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/)                                        | Excess deaths among people aged 15 and over, from a survey of the Tigrayan diaspora   | Nov 2020 – Apr 2023      | **102,466** (95% CI 17,455 – 159,382); the authors note it may be an underestimate |
 | [Weldemichel, _Political Geography_ (2025)](https://doi.org/10.1016/j.polgeo.2025.103298)                                                       | Peer-reviewed article describing the toll                                             | 2020 – 2022              | "up to **800,000** people"                                                         |
 | [Omna Tigray (November 2023)](https://omnatigray.org/omna-tigray-november-2023-quarterly-situation-report/)                                     | Advocacy organization's estimate                                                      | 2020 – 2023              | "over **800,000** people"                                                          |
 
 **Notes**
 
-- Ghent's figure covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is higher as the war was not contained within Tigray but also dragged out to neighboring regions.
-- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022).
+- Ghent's figure covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much much higher as the war was not contained within Tigray but was also dragged out to neighboring regions.
+- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). Which is still believed to be lower than the true count of mortalities.
 - The "up to 800,000" figures match Ghent's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
 
 ---
