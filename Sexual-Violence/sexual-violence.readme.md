@@ -1,6 +1,6 @@
 # Sexual Violence in the Tigray War
 
-_Content note: this page reports data on sexual violence. **There are no personal accounts or idenitifying information of the victims of these crimes.**_
+_Content note: this page reports data on sexual violence. **There are no personal accounts or identifying information of the victims of these crimes.**_
 
 Sexual violence was rampant and widespread during the Tigray war and continued after the Pretoria agreement of November 2022. No set number exists. The sources displayed below measure **different factors**: an official estimate, a regional screening, a peer-reviewed survey, and a review of medical records. These different figures should not be added together.
 
@@ -17,8 +17,8 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 **Notes**
 
-- The Health Bureau's data comes from a survey report by the Tigray Regional Health Bureau and Mekelle University which took place back in October 2021, this survey is not published online. It was made prior the last nine months of the conflict and doesn't include Western Tigray, so it is **highly likely an undercount.**
-- The Commission is a Tigray regional government body. Its findings have not yet been independently verified. It also reported that about **70% of rape survivors were raped by more than one perpetrator (Gang-rape), and that 21,117 survivors were forced in to sexual slavery.**
+- The Health Bureau's data comes from a survey report by the Tigray Regional Health Bureau and Mekelle University which took place back in October 2021, this survey is not published online. It was made prior to the last nine months of the conflict and doesn't include Western Tigray, so it is **highly likely an undercount.**
+- The Commission is a Tigray regional government body. Its findings have not yet been independently verified. It also reported that about **70% of rape survivors were raped by more than one perpetrator (Gang-rape), and that 21,117 survivors were forced into sexual slavery.**
 
 ---
 
@@ -28,7 +28,7 @@ From [Woldemichael et al., _BMJ Global Health_ (2023)](https://doi.org/10.1136/b
 
 - **43.3%** experienced at least one form of gender-based violence (GBV).
 - **9.7%** (500 women) experienced sexual violence, and **7.9%** (411) were raped.
-- Rape consitituted **82.2%** of sexual violence cases, and **68.4%** of rape survivors reported being gang raped.
+- Rape constituted **82.2%** of sexual violence cases, and **68.4%** of rape survivors reported being gang raped.
 - Young women ages 15–24 were the most affected group (**29.2%** of survivors).
 - **89.7%** of survivors didn't receive any medical or psychological support or resources afterwards.
 
