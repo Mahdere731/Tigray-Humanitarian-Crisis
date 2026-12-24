@@ -56,7 +56,7 @@ Included below is a full written assessment analyzing humanitarian conditions in
 
 ### Sexual Violence
 
-Figures on conflict-related sexual violence in Tigray from the Tigray Regional Health Bureau, a regional commission of inquiry, a peer-reviewed survey and medical records, with notes on what each figure measures.
+Data on conflict-based sexual violence in Tigray from the Tigray Regional Health Bureau, a regional commission of inquiry,as well as peer-reviewed survey and medical records, with notes on what each figure measures.
 
 - ### [Sexual Violence in the Tigray War](./Sexual-Violence/sexual-violence.readme.md)
 
@@ -64,7 +64,7 @@ Figures on conflict-related sexual violence in Tigray from the Tigray Regional H
 
 ### Mortality Estimates
 
-Estimates of the death toll in the Tigray war from Ghent University, the London School of Hygiene & Tropical Medicine, and other sources, with notes on what each figure measures and the limits of the data.
+Estimates of the death toll in Tigray during the war from Ghent University, the London School of Hygiene & Tropical Medicine, and other credible sources, with notes on what each figure measures and the limits of the data.
 
 - ### [Tigray Mortality Estimates](./mortalities/Tigray-Mortality-Estimated.md)
 
