@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-24T19:14:06.641716+00:00",
+  "generated_at_utc": "2026-12-24T19:14:44.522724+00:00",
   "repository_root": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis",
   "references_file": "/home/runner/work/Tigray-Humanitarian-Crisis/Tigray-Humanitarian-Crisis/references/Reference-Library.md",
   "total_references_found": 248,
-  "already_present": 246,
-  "added": 2,
-  "skipped_duplicates": 178,
+  "already_present": 248,
+  "added": 0,
+  "skipped_duplicates": 181,
   "uncategorized_unknown": 0,
   "malformed_urls": [
     "https://img.shields.io/badge/License-CC--BY--NC--ND%204.0-lightgrey.svg"
@@ -22,13 +22,6 @@
     "statistics/tableau/README.md",
     "timeline/Tigray Conflict Timeline.md"
   ],
-  "added_by_category": {
-    "**Human Rights Watch**": [
-      "https://hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone]"
-    ],
-    "**UN News**": [
-      "https://news.un.org/en/story/2022/09/1127481]"
-    ]
-  },
-  "modified_references_file": true
+  "added_by_category": {},
+  "modified_references_file": false
 }
