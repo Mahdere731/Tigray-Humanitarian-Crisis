@@ -30,7 +30,7 @@ From [Woldemichael et al., _BMJ Global Health_ (2023)](https://doi.org/10.1136/b
 - **9.7%** (500 women) experienced sexual violence, and **7.9%** (411) were raped.
 - Rape consitituted **82.2%** of sexual violence cases, and **68.4%** of rape survivors reported being gang raped.
 - Young women ages 15–24 were the most affected group (**29.2%** of survivors).
-- **89.7%** of survivors received any medical or psychological support or resources afterwards.
+- **89.7%** of survivors didn't receive any medical or psychological support or resources afterwards.
 
 ---
 
