@@ -27,7 +27,7 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 From [McGowan et al. (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/):
 
-- **Cause of death:** of the 310 war-period related deaths reported within Tigray, 224 (**72.3%**) were from intentional acts of violence by perpetrators and 64 (**20.6%**) from starvation or disease. A United Nations commission later found reasonable grounds to believe that the Ethiopian federal government was intentionally using the blockade of food and aid as a method of warefare, by denying humanitarian access to Tigray. [International Commission of Human Rights Experts on Ethiopia, September 2022](https://news.un.org/en/story/2022/09/1127481).
+- **Cause of death:** of the 310 war-period related deaths reported within Tigray, 224 (**72.3%**) were from intentional acts of violence by perpetrators and 64 (**20.6%**) from starvation or disease. A United Nations commission later found reasonable grounds to believe that the Ethiopian federal government was intentionally implementing utlizing the blockade of food and aid as a method of warfare, by denying humanitarian access to Tigray. [International Commission of Human Rights Experts on Ethiopia, September 2022](https://news.un.org/en/story/2022/09/1127481).
 - **Older adults (60+):** a death rate of **45.1** per 1,000 person-years during the war, compared with **22.8** in 2010 – October 2020.
 
 From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s13031-024-00614-4):
