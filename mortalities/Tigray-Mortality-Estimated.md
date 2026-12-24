@@ -44,7 +44,7 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
   - **Combatants:** 20,364 on the Ethiopian army side and 4,623 on the Tigray defense force (TPLF) side. One event alone (3 Nov – 31 Dec 2020) records 19,254 deaths directly attributed to battle in Tigray without a zone.
   - **Civilians:** 7,927, which includes 6,892 killed in one-sided violence (the intentional killing of civilians).
   - **Status unknown:** 6,105.
-  - Data: [zone totals](data/UCDP_Tigray_Zone_Deaths_War_Period.csv), [all events](data/UCDP_Tigray_Events_2020_2025.csv).
+   - Data: [zone totals](UCDP_Tigray_Zone_Deaths_War_Period.csv), [all events](UCDP_Tigray_Events_2020_2025.csv), [full workbook](Tigray_Mortality_Data.xlsx)
 
 ---
 
