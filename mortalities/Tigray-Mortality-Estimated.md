@@ -1,6 +1,6 @@
 # Mortality in the Tigray War
 
-There is no one agreed amount of deaths that occurred during the Tigray war (November 2020 – November 2022). Each of the sources below measure **different factors** some of which are: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their findings should not be added together or compared as if they were the same measure.
+There is no one agreed amount of deaths that occurred during the Tigray war (November 2020 – November 2022). Each of the sources below measures **different factors** some of which are: estimated civilian deaths, excess deaths from a survey, documented victims, and reported conflict deaths. Their findings should not be added together or compared as if they were the same measure.
 
 All sources are also listed in the [Reference Library](../references/Reference-Library.md).
 
