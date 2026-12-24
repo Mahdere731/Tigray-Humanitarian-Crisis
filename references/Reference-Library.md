@@ -304,6 +304,12 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+## **Dangerous Speech Project**
+
+- ### [Dangerous Speech Project – _Appalling Dangerous Speech from Ethiopian Prime Minister's Aide_ (2021)](https://www.dangerousspeech.org/libraries/appalling-dangerous-speech-from-ethiopian-prime-ministers-aide)
+
+---
+
 ## **International Committee of the Red Cross (ICRC)**
 
 - ### [ICRC – _Ethiopia: even during period of peace, lasting humanitarian consequences of the conflict remain_ (2023)](https://www.icrc.org/en/document/ethiopia-even-during-period-peace-lasting-humanitarian-consequences-conflict-remain)
@@ -524,6 +530,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+- ### [Conflict and Health – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_ (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
+
+---
+
 ## **Critical Threats Project (AEI)**
 
 - ### [Critical Threats Project (AEI) – _Ethiopia War Security Review – December 1, 2026_ (2026)](https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026)
@@ -605,12 +615,6 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Population Health Metrics**
 
 - ### [Population Health Metrics – _Civilian death and injury from airstrikes: evidence from the war in Tigray, Ethiopia_ (2025)](https://doi.org/10.1186/s12963-025-00373-1)
-
----
-
-## **PubMed Central**
-
-- ### [PubMed Central – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
 
 ---
 
@@ -1314,6 +1318,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **Conflict and Health**
+
+- ### [Conflict and Health – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_ (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
+
+---
+
 ## **Daily Mail**
 
 - ### [Daily Mail – _Horrifying Video Shows Tigray Men Shot in Massacre by Ethiopian Troops_ (2021)](https://dailymail.com/news/article-9430671/Horrifying-video-shows-Tigray-men-shot-massacre-carried-Ethiopian-troops.html)
@@ -1399,12 +1409,6 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Political Geography**
 
 - ### [Political Geography – _Tigray war: Modern geographies of mass violence and the invisibilization of populations (Weldemichel)_ (2025)](https://doi.org/10.1016/j.polgeo.2025.103298)
-
----
-
-## **PubMed Central**
-
-- ### [PubMed Central – _Civilian family members' deaths and perceived causes in war-torn Tigray, Ethiopia: modified poisson regression_](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/)
 
 ---
 
@@ -1971,6 +1975,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **BBC**
 
 - ### [BBC – _US contractor gave Ethiopia secrets to help kill Tigray fighters_ (2026)](https://www.bbc.com/news/articles/c6y8lz73vmv7o)
+
+---
+
+## **Dangerous Speech Project**
+
+- ### [Dangerous Speech Project – _Appalling Dangerous Speech from Ethiopian Prime Minister's Aide_ (2021)](https://www.dangerousspeech.org/libraries/appalling-dangerous-speech-from-ethiopian-prime-ministers-aide)
 
 ---
 
