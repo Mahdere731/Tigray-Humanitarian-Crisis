@@ -10,17 +10,18 @@ _Six zones; correlations describe patterns in this data, not causes._
 
 ## Story: Tigray Humanitarian Crisis: What the Data Shows
 
-The story walks through the five dashboards in order. Each story point has a caption that states one finding:
+The story walks through the seven dashboards in order. Each story point has a caption that states one finding:
 
 | #   | Dashboard                 | Caption                                                                                                  |
 | --- | ------------------------- | -------------------------------------------------------------------------------------------------------- |
 | 1   | Mortality                 | Ghent University estimates 311,000–808,000 civilian deaths in Tigray (2020–2022)                         |
-| 2   | Overview                  | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
-| 3   | Displacement              | Northwestern and Central host 67.5% of Tigray's displaced people (IOM, 2024)                             |
-| 4   | Food & Markets            | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
-| 5   | Health & Access           | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
-| 6   | Interactive Map           | Explore by zone: Western and North Western rank highest on every indicator                               |
-| 7   | Sources, methods & limits | Sources, methods and limits of this analysis                                                             |
+| 2   | Sexual Violence           | The Tigray Health Bureau estimated about 120,000 survivors of sexual violence aged 15–49 (February 2022) |
+| 3   | Overview                  | Western and North Western Tigray rank highest on the composite severity index (77.2 and 71.2 out of 100) |
+| 4   | Displacement              | Northwestern and Central host 67.5% of Tigray's displaced people (IOM, 2024)                             |
+| 5   | Food & Markets            | Zones with fewer functioning markets show higher food need (r = −0.94)                                   |
+| 6   | Health & Access           | Zones with fewer working health facilities show higher medical need (r = −0.98)                          |
+| 7   | Interactive Map           | Explore by zone: Western and North Western rank highest on every indicator                               |
+| 8   | Sources, methods & limits | Sources, methods and limits of this analysis                                                             |
 
 ---
 
@@ -34,9 +35,19 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Death toll estimates by source: Ghent University (2023), McGowan et al. (2025), UCDP and the Ghent victims database. These measure different things and should not be added together.
 - Combatant vs civilian deaths as recorded by UCDP
 - Civilian airstrike casualties by type of site (Gebregziabher et al., Population Health Metrics, 2025; Western Tigray not covered)
-- Western Tigray is not completely included, as it was occupied by Amhara milita/Fano forces, Ethiopian Army and Eritrean Forces. Making this zone inaccessible to researchers, and the severe access constraints and telecommunications blackout imposed by the Ethiopian Government on the Tigray region as a whole strained accurate reporting and reporting in general.
+- Western Tigray is not completely included, as it was occupied by Amhara militia/Fano forces, the Ethiopian Army and Eritrean forces, making this zone inaccessible to researchers, and the severe access constraints and telecommunications blackout imposed by the Ethiopian Government on the Tigray region as a whole strained accurate reporting and reporting in general.
 
-### 2. Overview
+### 2. Sexual Violence
+
+![Tableau Sexual Violence dashboard](Tableau_Sexual_Violence.png)
+
+- Survivor estimates: the Tigray Regional Health Bureau estimate (February 2022, via Omna Tigray) and the Commission of Inquiry on Tigray Genocide screening (October 2025, via AllAfrica)
+- The Commission's screening of 481,201 women and girls, by type of violence reported
+- Share of women aged 15–49 who experienced gender-based violence, sexual violence and rape (Woldemichael et al., BMJ Global Health, 2023)
+- Incidents in medical records before and after the Pretoria agreement (Physicians for Human Rights and OJAH, 2023)
+- These sources measure different things and should not be added together. Western Tigray is not included in the Health Bureau estimate or the survey.
+
+### 3. Overview
 
 ![Tableau Overview dashboard](Tableau_Overview.png)
 
@@ -44,7 +55,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Fewer Working Health Facilities, Higher Medical Need (r = −0.98)
 - Correlation Between Humanitarian Indicators (n = 6 zones)
 
-### 3. Displacement
+### 4. Displacement
 
 ![Tableau Displacement dashboard](Tableau_Displacement.png)
 
@@ -53,7 +64,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Share of displaced people in sites where the largest group is from Western Tigray (IOM, July–August 2024)
 - Source: IOM DTM Site Assessment Round 37. Western Tigray has no surveyed sites in this data, which does not mean zero.
 
-### 4. Food & Markets
+### 5. Food & Markets
 
 ![Tableau Food and Markets dashboard](Tableau_Food_Markets.png)
 
@@ -61,7 +72,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - Fewer Functioning Markets, Higher Food Need (r = −0.94)
 - More Access Constraints, Higher Food Need (r = 0.95)
 
-### 5. Health & Access
+### 6. Health & Access
 
 ![Tableau Health and Access dashboard](Tableau_Health_%20Access_Constraints.png)
 
@@ -69,7 +80,7 @@ The story walks through the five dashboards in order. Each story point has a cap
 - More Access Constraints, Fewer Working Health Facilities (r = −0.95)
 - Access Constraints vs Severity Index (r = 0.98). Access is one of the five components of the Severity Index, so part of this relationship is built into the index.
 
-### 6. Interactive Map
+### 7. Interactive Map
 
 ![Tableau Interactive Map dashboard](Tableau_Interactive_Map.png)
 
@@ -83,6 +94,8 @@ The story walks through the five dashboards in order. Each story point has a cap
 ## How It Was Built
 
 - **Data:** [`Tigray_Tableau_Data.xlsx`](Tigray_Tableau_Data.xlsx) is a Tableau-ready copy of the zone-level data and calculated values from [`Tigray_Zone_Statistics.xlsx`](../Tigray_Zone_Statistics.xlsx), with one row per zone. Its Displacement and Origin sheets are totals from the 654 Tigray site records in IOM DTM Site Assessment Round 37 (July–August 2024).
+- **Mortality data:** [`Tigray_Mortality_Data.xlsx`](../../mortalities/Tigray_Mortality_Data.xlsx) holds the UCDP zone totals, the published death toll estimates and the airstrike study tables. See [Tigray Mortality Estimates](../../mortalities/Tigray-Mortality-Estimated.md).
+- **Sexual violence data:** [`Tigray_Sexual_Violence_Data.xlsx`](../../Sexual-Violence/Tigray_Sexual_Violence_Data.xlsx) holds the figures from the four published sources. See [Sexual Violence in the Tigray War](../../Sexual-Violence/sexual-violence.readme.md).
 - **Boundaries:** Ethiopia admin-level-2 (zone) boundaries, related to the data on zone name and filtered to Tigray.
 - **Calculated fields:**
   - `Top Hosting Zones`: highlights Northwestern and Central on the displacement chart
@@ -100,6 +113,8 @@ statistics/tableau/
 ├── README.md
 ├── Tigray Tableau Dashboards.twbx
 ├── Tigray_Tableau_Data.xlsx
+├── Tableau_Mortality.png
+├── Tableau_Sexual_Violence.png
 ├── Tableau_Overview.png
 ├── Tableau_Displacement.png
 ├── Tableau_Food_Markets.png
