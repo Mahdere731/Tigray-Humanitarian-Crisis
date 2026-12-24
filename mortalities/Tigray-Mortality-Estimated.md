@@ -18,7 +18,7 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 **Notes**
 
 - Ghent's data covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much higher as the war was not contained within Tigray but was also dragged out to neighboring regions such as the Amhara and Afar regions.
-- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). Which is still believed to be lower than the true count of mortalities according to Ghent University's 2023 estimate and is not the final figure for the entirety of the war.
+- Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). According to Ghent is not the final figure for the entirety of the war.
 - The "up to 800,000" figures match Ghent University's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
 
 ---
