@@ -166,6 +166,10 @@
 
 ---
 
+- ### [Physicians for Human Rights – _Physicians for Human Rights and the Organization for Justice and Accountability in the Horn of Africa (August 2023)_](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia)
+
+---
+
 ## **Omna Tigray**
 
 - ### [Omna Tigray – _Western Tigray Land Annexation_ (2021)](https://omnatigray.org/wp-content/uploads/2021/08/Western-Tigray-Land-Annexation.pdf)
@@ -195,6 +199,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [Omna Tigray – _How the African Union failed Tigray_](https://omnatigray.org/slide-deck/the-african-union-failed-tigray/)
+
+---
+
+- ### [Omna Tigray – _Tigray Regional Health Bureau (February 2022), as reported by Omna Tigray_](https://omnatigray.org/omna-tigray-calls-on-the-international-community-to-take-a-stand-and-demand-justice-for-tigrayan-women-and-girls-this-international-womens-day)
 
 ---
 
@@ -487,6 +495,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **Discover Mental Health**
 
 - ### [Discover Mental Health – _Post-traumatic stress disorder symptoms among internally displaced persons: unveiling the impact of the war of Tigray_ (2024)](https://doi.org/10.1007/s44192-024-00069-2)
+
+---
+
+- ### [Discover Mental Health – _Woldemichael et al., _BMJ Global Health_ (2023)_](https://doi.org/10.1136/bmjgh-2022-010270)
 
 ---
 
@@ -2386,3 +2398,9 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
+
+## Needs Review
+
+- ### [Commission of Inquiry on Tigray Genocide (October 2025), as reported by AllAfrica](https://allafrica.com/stories/202510210021.html)
+
+---
