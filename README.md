@@ -56,7 +56,7 @@ Included below is a full written assessment analyzing humanitarian conditions in
 
 ### Sexual Violence
 
-Data on conflict-based sexual violence in Tigray from the Tigray Regional Health Bureau, a regional commission of inquiry,as well as peer-reviewed survey and medical records, with notes on what each figure measures.
+Data on conflict-based sexual violence in Tigray from the Tigray Regional Health Bureau, a regional commission of inquiry, as well as peer-reviewed survey and medical records, with notes on what each figure measures.
 
 - ### [Sexual Violence in the Tigray War](./Sexual-Violence/sexual-violence.readme.md)
 
