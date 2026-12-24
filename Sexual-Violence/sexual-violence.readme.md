@@ -38,7 +38,7 @@ From [Woldemichael et al., _BMJ Global Health_ (2023)](https://doi.org/10.1136/b
 
 From [Physicians for Human Rights and the Organization for Justice and Accountability in the Horn of Africa (August 2023)](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia/), a review of more than 300 randomly selected medical records from health facilities in Tigray, covering November 2020 to June 2023:
 
-- Physicians for Human Rights found that **128** incidents in the medical records from after the signing of the Pretoria Agreement. Compared to **169** incidents before the agreement. The Pretoria Agreement did not end any sexual violence in Tigray.
+- Physicians for Human Rights found that **128** incidents in the medical records from after the signing of the Pretoria Agreement, compared to **169** incidents before the agreement. The Pretoria Agreement did not end any sexual violence in Tigray.
 
 ---
 
