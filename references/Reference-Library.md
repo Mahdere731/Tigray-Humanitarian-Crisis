@@ -152,6 +152,10 @@
 
 ---
 
+- ### [Human Rights Watch – _(Human Rights Watch)_](https://hrw.org/news/2022/04/06/crimes-against-humanity-and-ethnic-cleansing-ethiopias-western-tigray-zone])
+
+---
+
 ## **Physicians for Human Rights**
 
 - ### [Physicians for Human Rights – _“You Will Never Be Able to Give Birth”: Conflict-Related Sexual and Reproductive Violence in Ethiopia_ (2025)](https://phr.org/our-work/resources/you-will-never-be-able-to-give-birth-conflict-related-sexual-and-reproductive-violence-in-ethiopia/)
@@ -1169,6 +1173,10 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [UN News – _UN voices grave concern as fighting spreads across northern Ethiopia_ (2026)](https://news.un.org/en/story/2026/09/1168450)
+
+---
+
+- ### [UN News – _(International Commission of Human Rights Experts on Ethiopia, September 2022)_](https://news.un.org/en/story/2022/09/1127481])
 
 ---
 
