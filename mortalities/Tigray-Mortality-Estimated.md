@@ -17,9 +17,9 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 **Notes**
 
-- Ghent's figure covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much much higher as the war was not contained within Tigray but was also dragged out to neighboring regions.
+- Ghent's statistics covers **civilian deaths in Tigray only**. It does not include civilian victims in Afar or Amhara, or combatant deaths, so the full toll of the war is much much higher as the war was not contained within Tigray but was also dragged out to neighboring regions.
 - Ghent's 2023 update replaces its earlier estimates (for example, up to 600,000 deaths to August 2022). Which is still believed to be lower than the true count of mortalities.
-- The "up to 800,000" figures match Ghent's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
+- The "up to 800,000" amount match Ghent University's upper estimate of 808,000. The _Political Geography_ article gives the figure without its own source.
 
 ---
 
@@ -27,12 +27,12 @@ All sources are also listed in the [Reference Library](../references/Reference-L
 
 From [McGowan et al. (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12096794/):
 
-- **Cause of death:** of 310 war-period deaths reported inside Tigray, 224 (**72.3%**) were from intentional injuries and 64 (**20.6%**) from starvation or disease.
+- **Cause of death:** of the 310 war-period related deaths reported within Tigray, 224 (**72.3%**) were from intentional acts of violence by perpetrators (Invading forces) and 64 (**20.6%**) from starvation or disease attributed to lack of access to medical care.
 - **Older adults (60+):** a death rate of **45.1** per 1,000 person-years during the war, compared with **22.8** in 2010 – October 2020.
 
 From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s13031-024-00614-4):
 
-- **Under-five mortality doubled** compared with the pre-war period (community survey, October 2020 – May 2022, 189,087 households).
+- **Under-five mortality doubled** compared to the pre-war period (community survey, October 2020 – May 2022, 189,087 households).
 
 ---
 
@@ -40,9 +40,9 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 
 - [Ghent University – Ethiopia Tigray War database](https://www.ethiopiatigraywar.com): **478 incidents** with **8,946 – 16,291** victims (as of December 2026). These are documented civilian victims, so they are far below the estimated total.
 - [Uppsala Conflict Data Program (UCDP) – Georeferenced Event Dataset](https://ucdp.uu.se/downloads/) and [ACLED – Ethiopia data](https://acleddata.com/country/ethiopia): event-level datasets of **reported** conflict deaths by date and location. These are minimum counts that mostly miss deaths from famine and disease.
-- **UCDP GED v26.1, Tigray only:** 697 events located in Tigray during the war (3 Nov 2020 – 2 Nov 2022), with **39,019** reported deaths (best estimate; range 37,395 – 64,250). UCDP's split of these deaths:
-  - **Combatants:** 20,364 on the Ethiopian government side and 4,623 on the TPLF side. One event alone (3 Nov – 31 Dec 2020) records 19,254 battle deaths in Tigray without a zone.
-  - **Civilians:** 7,927, including 6,892 killed in one-sided violence (the intentional killing of civilians).
+- **UCDP GED v26.1, Tigray only:** 697 events found in Tigray during the war (3 Nov 2020 – 2 Nov 2022), with **39,019** reported deaths (best estimate; range 37,395 – 64,250). UCDP's split of these deaths:
+  - **Combatants:** 20,364 on the Ethiopian army side and 4,623 on the Tigray defense force side. One event alone (3 Nov – 31 Dec 2020) records 19,254 deaths directly accredited to battle in Tigray without a zone.
+  - **Civilians:** 7,927, which includes 6,892 killed in one-sided violence (the intentional killing of civilians).
   - **Status unknown:** 6,105.
   - Data: [zone totals](data/UCDP_Tigray_Zone_Deaths_War_Period.csv), [all events](data/UCDP_Tigray_Events_2020_2025.csv).
 
@@ -50,7 +50,7 @@ From [Abreha et al., _Conflict and Health_ (2024)](https://doi.org/10.1186/s1303
 
 ## Civilian deaths and injuries: evidence from inside Tigray
 
-These studies were carried out by researchers in Tigray after the fighting stopped. They cover the six accessible zones; Western Tigray could not be reached, Western Tigray was subject to extreme ethnic violence and extrajudicial killings.
+The studies presented were carried out by researchers in Tigray after a ceasefire was implemented. They cover six out of the seven zones; Western Tigray the seventh zone could not be accessed, civilans residing in Western Tigray were subject to extreme ethnic violence and extrajudicial killings pre 2026.
 
 - [Gebregziabher et al., _Population Health Metrics_ (2025)](https://doi.org/10.1186/s12963-025-00373-1): health facility records from June 2021 to October 2022 list **1,143 civilian casualties from airstrikes** (**385 killed**, 758 injured) across six zones. Almost a third of the victims (28.3%) were children.
 
@@ -64,13 +64,13 @@ These studies were carried out by researchers in Tigray after the fighting stopp
   | Eastern      | 0      | 3       |
 
 - [Civilian family members' deaths and perceived causes in war-torn Tigray](https://pmc.ncbi.nlm.nih.gov/articles/PMC13377969/): a household survey from March to June 2023 found that **5%** of 13,915 participants had lost a civilian family member to the war.
-- [Haileselassie et al., _BMC Public Health_ (2024)](https://doi.org/10.1186/s12889-024-20932-9): in nine districts and 53 displacement sites, **2,694 deaths** were recorded between 2 November 2022 and 30 August 2023, after the Pretoria agreement. The study found that **starvation remained the leading cause of death**.
+- [Haileselassie et al., _BMC Public Health_ (2024)](https://doi.org/10.1186/s12889-024-20932-9): in nine districts and 53 displacement sites, **2,694 deaths** were recorded between 2 November 2022 and 30 August 2023, after the signing of the Pretoria agreement. The study showed that **starvation remained the leading cause of death**.
 
 ---
 
 ## Data limitations
 
-- **Western Tigray** was excluded from the community surveys for security reasons, and access to areas bordering Eritrea was limited.
+- **Western Tigray** was excluded from the community surveys for security/access reasons, and access to areas bordering Eritrea was limited due to occupation by Eritrean forces.
 - The zone breakdown in McGowan et al. (2025) shows where deaths among respondents' families occurred. It reflects who took the survey, so it is **not** a map of where deaths were concentrated.
 - Communication blackouts and the siege during the war limited reporting, so every count here is likely to be an undercount.
 - UCDP data in this folder runs to December 2025, so it does not include the renewed fighting in Tigray in 2026.
