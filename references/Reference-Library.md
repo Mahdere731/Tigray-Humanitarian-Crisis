@@ -498,7 +498,7 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [Discover Mental Health – _Woldemichael et al., _BMJ Global Health_ (2023)_](https://doi.org/10.1136/bmjgh-2022-010270)
+- ### [Discover Mental Health – _Woldemichael et al., *BMJ Global Health* (2023)_](https://doi.org/10.1136/bmjgh-2022-010270)
 
 ---
 
