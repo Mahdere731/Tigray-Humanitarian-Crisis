@@ -2,28 +2,28 @@
 
 ## Table of Contents
 
-- Overview
-- How to Use This Library
-- Part 1: Browse by Source
-  - Human Rights & Humanitarian Organizations
-  - Research, Data & Mapping
-  - International News & Media
-  - Podcasts & Multimedia
-- Part 2: Browse by Event
-  - Historical Background (Before 2020)
-  - Massacres & Killings
-  - Airstrikes & Drone Strikes
-  - Sexual & Reproductive Violence
-  - Ethnic Cleansing & Western Tigray
-  - Detentions, Disappearances & Persecution
-  - Hunger, Famine, Health & Humanitarian Access
-  - Displacement & Refugees
-  - Attacks on Aid Workers
-  - Looting & Destruction
-  - Genocide Findings, Accountability & Justice
-  - Political & Military Developments
-- Repository Expansion
-- Repository Note
+- [Overview](#overview)
+- [How to Use This Library](#how-to-use-this-library)
+- [Part 1: Browse by Source](#part-1-browse-by-source) (252 sources)
+  - [Human Rights & Humanitarian Organizations](#human-rights--humanitarian-organizations) (77)
+  - [Research, Data & Mapping](#research-data--mapping) (47)
+  - [International News & Media](#international-news--media) (127)
+  - [Podcasts & Multimedia](#podcasts--multimedia) (1)
+- [Part 2: Browse by Event](#part-2-browse-by-event)
+  - [Historical Background (Before 2020)](#historical-background-before-2020) (11)
+  - [Massacres & Killings](#massacres--killings) (30)
+  - [Airstrikes & Drone Strikes](#airstrikes--drone-strikes) (23)
+  - [Sexual & Reproductive Violence](#sexual--reproductive-violence) (10)
+  - [Ethnic Cleansing & Western Tigray](#ethnic-cleansing--western-tigray) (10)
+  - [Detentions, Disappearances & Persecution](#detentions-disappearances--persecution) (6)
+  - [Hunger, Famine, Health & Humanitarian Access](#hunger-famine-health--humanitarian-access) (30)
+  - [Displacement & Refugees](#displacement--refugees) (18)
+  - [Attacks on Aid Workers](#attacks-on-aid-workers) (3)
+  - [Looting & Destruction](#looting--destruction) (2)
+  - [Genocide Findings, Accountability & Justice](#genocide-findings-accountability--justice) (10)
+  - [Political & Military Developments](#political--military-developments) (78)
+- [Repository Expansion](#repository-expansion)
+- [Repository Note](#repository-note)
 
 ---
 
@@ -47,6 +47,8 @@
 ---
 
 # Part 1: Browse by Source
+
+[Back to top](#table-of-contents)
 
 # Human Rights & Humanitarian Organizations
 
@@ -402,6 +404,8 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Research, Data & Mapping
 
 Geospatial resources, conflict datasets, academic research, government reports, and independent analysis relevant to the Tigray humanitarian crisis.
@@ -639,6 +643,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_ (2021)](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # International News & Media
 
@@ -1202,6 +1208,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Podcasts & Multimedia
 
 ## **The Daily (The New York Times)**
@@ -1210,9 +1218,13 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Part 2: Browse by Event
 
 <!-- SOURCES:START -->
+
+[Back to top](#table-of-contents)
 
 # Historical Background (Before 2020)
 
@@ -1275,6 +1287,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [World Peace Foundation – _The Tigray-Amhara Boundary Should be Resolved by Constitutional Means_ (2021)](https://worldpeacefoundation.org/blog/the-tigray-amhara-boundary-should-be-resolved-by-constitutional-means/)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # Massacres & Killings
 
@@ -1436,6 +1450,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Airstrikes & Drone Strikes
 
 ## **ACLED (Armed Conflict Location & Event Data Project)**
@@ -1554,6 +1570,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Sexual & Reproductive Violence
 
 ## **AllAfrica**
@@ -1607,6 +1625,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [Refugees International – _Scars of War and Renewed Risks for Women in Tigray_](https://www.refugeesinternational.org/events-and-testimony/scars-of-war-and-renewed-risks-for-women-in-tigray/)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # Ethnic Cleansing & Western Tigray
 
@@ -1664,6 +1684,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Detentions, Disappearances & Persecution
 
 ## **Al Jazeera**
@@ -1697,6 +1719,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [Reuters – _In Ethiopia's civil war, thousands of jailed Tigrayans endured squalor and disease_ (2022)](https://reuters.com/investigates/special-report/ethiopia-conflict-prisoners)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # Hunger, Famine, Health & Humanitarian Access
 
@@ -1858,6 +1882,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Displacement & Refugees
 
 ## **Addis Standard**
@@ -1958,6 +1984,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Attacks on Aid Workers
 
 ## **Médecins Sans Frontières (Doctors Without Borders)**
@@ -1976,6 +2004,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+[Back to top](#table-of-contents)
+
 # Looting & Destruction
 
 ## **Frontiers in Public Health**
@@ -1989,6 +2019,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [The Sentry – _New Investigative Report: Eritrean Leaders Orchestrated Industrial-Scale Looting Operations in Tigray, Alongside Atrocities_ (2025)](https://thesentry.org/2025/06/30/80762/new-investigative-report-eritrean-leaders-orchestrated-industrial-scale-looting-operations-in-tigray-alongside-atrocities)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # Genocide Findings, Accountability & Justice
 
@@ -2047,6 +2079,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 - ### [UN News – _Ethiopia: Victims ‘left in limbo’ as rights probe mandate ends_ (2023)](https://news.un.org/en/story/2023/10/1142297)
 
 ---
+
+[Back to top](#table-of-contents)
 
 # Political & Military Developments
 
@@ -2418,6 +2452,8 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 <!-- SOURCES:END -->
 
+[Back to top](#table-of-contents)
+
 # Repository Expansion
 
 As this repository continues to develop, additional resources may be incorporated to further support research, education, humanitarian analysis, and historical documentation.
@@ -2446,3 +2482,5 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
+
+[Back to top](#table-of-contents)
