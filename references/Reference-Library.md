@@ -158,6 +158,10 @@
 
 ## **Physicians for Human Rights**
 
+- ### [Physicians for Human Rights – _Broken Promises: Conflict-Related Sexual Violence Before and After the Cessation of Hostilities Agreement in Tigray, Ethiopia_ (2023)](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia)
+
+---
+
 - ### [Physicians for Human Rights – _“You Will Never Be Able to Give Birth”: Conflict-Related Sexual and Reproductive Violence in Ethiopia_ (2025)](https://phr.org/our-work/resources/you-will-never-be-able-to-give-birth-conflict-related-sexual-and-reproductive-violence-in-ethiopia/)
 
 ---
@@ -167,10 +171,6 @@
 ---
 
 - ### [Physicians for Human Rights – _Physicians for Human Rights_](https://phr.org/countries/ethiopia/)
-
----
-
-- ### [Physicians for Human Rights – _Physicians for Human Rights and the Organization for Justice and Accountability in the Horn of Africa (August 2023)_](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia)
 
 ---
 
@@ -190,6 +190,10 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 
 ---
 
+- ### [Omna Tigray – _Omna Tigray Calls on the International Community to Take A Stand and Demand Justice for Tigrayan Women and Girls this International Women's Day_ (2022)](https://omnatigray.org/omna-tigray-calls-on-the-international-community-to-take-a-stand-and-demand-justice-for-tigrayan-women-and-girls-this-international-womens-day)
+
+---
+
 - ### [Omna Tigray – _OMNA TIGRAY – NOVEMBER 2023 QUARTERLY SITUATION REPORT_ (2023)](https://omnatigray.org/omna-tigray-november-2023-quarterly-situation-report/)
 
 ---
@@ -203,10 +207,6 @@ Omna Tigray is a global, nonpartisan nonprofit organization founded by internati
 ---
 
 - ### [Omna Tigray – _How the African Union failed Tigray_](https://omnatigray.org/slide-deck/the-african-union-failed-tigray/)
-
----
-
-- ### [Omna Tigray – _Tigray Regional Health Bureau (February 2022), as reported by Omna Tigray_](https://omnatigray.org/omna-tigray-calls-on-the-international-community-to-take-a-stand-and-demand-justice-for-tigrayan-women-and-girls-this-international-womens-day)
 
 ---
 
@@ -508,10 +508,6 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
-- ### [Discover Mental Health – _Woldemichael et al., *BMJ Global Health* (2023)_](https://doi.org/10.1136/bmjgh-2022-010270)
-
----
-
 ## **World Bank Data**
 
 - ### [World Bank Data – _Geospatial, demographic, and socioeconomic datasets for Ethiopia_](https://data.worldbank.org/country/ethiopia)
@@ -521,6 +517,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ## **BMC Public Health**
 
 - ### [BMC Public Health – _Starvation remains the leading cause of death in Tigray, northern Ethiopia, after the Pretoria deal: a call for expedited action_ (2024)](https://doi.org/10.1186/s12889-024-20932-9)
+
+---
+
+## **BMJ Global Health**
+
+- ### [BMJ Global Health – _War-related sexual and gender-based violence in Tigray, Northern Ethiopia: a community-based study_ (2023)](https://doi.org/10.1136/bmjgh-2022-010270)
 
 ---
 
@@ -825,6 +827,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 ---
 
 - ### [Al Jazeera – _Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray_ (2026)](https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray)
+
+---
+
+## **AllAfrica**
+
+- ### [AllAfrica – _Ethiopia: New Report Uncovers 'Genocidal Sexual Violence' Affecting Over 280,000 Women and Girls in Tigray_ (2025)](https://allafrica.com/stories/202510210021.html)
 
 ---
 
@@ -1548,6 +1556,12 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 # Sexual & Reproductive Violence
 
+## **AllAfrica**
+
+- ### [AllAfrica – _Ethiopia: New Report Uncovers 'Genocidal Sexual Violence' Affecting Over 280,000 Women and Girls in Tigray_ (2025)](https://allafrica.com/stories/202510210021.html)
+
+---
+
 ## **Amnesty International**
 
 - ### [Amnesty International – _Ethiopia: “I don’t know if they realized I was a person”: Rape and sexual violence in the conflict in Tigray, Ethiopia_ (2021)](https://amnesty.org/en/documents/afr25/4569/2021/en)
@@ -1558,7 +1572,23 @@ Geospatial resources, conflict datasets, academic research, government reports, 
 
 ---
 
+## **BMJ Global Health**
+
+- ### [BMJ Global Health – _War-related sexual and gender-based violence in Tigray, Northern Ethiopia: a community-based study_ (2023)](https://doi.org/10.1136/bmjgh-2022-010270)
+
+---
+
+## **Omna Tigray**
+
+- ### [Omna Tigray – _Omna Tigray Calls on the International Community to Take A Stand and Demand Justice for Tigrayan Women and Girls this International Women's Day_ (2022)](https://omnatigray.org/omna-tigray-calls-on-the-international-community-to-take-a-stand-and-demand-justice-for-tigrayan-women-and-girls-this-international-womens-day)
+
+---
+
 ## **Physicians for Human Rights**
+
+- ### [Physicians for Human Rights – _Broken Promises: Conflict-Related Sexual Violence Before and After the Cessation of Hostilities Agreement in Tigray, Ethiopia_ (2023)](https://phr.org/our-work/resources/medical-records-sexual-violence-tigray-ethiopia)
+
+---
 
 - ### [Physicians for Human Rights – _“You Will Never Be Able to Give Birth”: Conflict-Related Sexual and Reproductive Violence in Ethiopia_ (2025)](https://phr.org/our-work/resources/you-will-never-be-able-to-give-birth-conflict-related-sexual-and-reproductive-violence-in-ethiopia/)
 
@@ -2416,9 +2446,3 @@ As this repository continues to develop, additional resources may be incorporate
 This reference library is designed to be an ever-changing archive. New reports, peer-reviewed articles, humanitarian evaluations, datasets, satellite image reviews, and investigative journalism will be added as they are available and the documentation will continue to grow along with the evolution of the situation.
 
 the goal is to have an organized, visible, and accessible collection of resources that can be used to help with research, education, humanitarian awareness, and historical documentation related to the humanitarian & conflict crisis in Tigray.
-
-## Needs Review
-
-- ### [Commission of Inquiry on Tigray Genocide (October 2025), as reported by AllAfrica](https://allafrica.com/stories/202510210021.html)
-
----
